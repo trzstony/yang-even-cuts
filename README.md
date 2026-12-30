@@ -11,7 +11,7 @@ The manuscript gives a proof of the exact Yang bound for a family of growing eve
 $$
 \lambda_{\max}(\gamma_\rho^{(K)})
 \le \frac{\binom nk\binom{m-n+k}{k}}{\binom mk},
-\qquad \operatorname{Tr}\gamma_\rho^{(K)}=\binom NK.
+\qquad \mathrm{Tr}(\gamma_\rho^{(K)})=\binom NK.
 $$
 
 Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex exterior-product inequality and its common-frame equality condition. Corollary 1.2 gives the density-matrix statement, using $h$ for the half-particle number denoted by $n$ here.
