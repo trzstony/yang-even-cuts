@@ -1,6 +1,6 @@
 # Sharp Yang bounds for growing even fermionic cuts
 
-**Tianrun Zhao and Nengkun Yu** · Preprint v1 · 30 December 2026
+Preprint v1 · 30 December 2026
 
 [Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
 
