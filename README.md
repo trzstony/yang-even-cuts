@@ -4,6 +4,8 @@ Preprint v1 · 30 December 2026
 
 [Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
 
+[Explore the research archive](#research-materials-for-exploring-yangs-conjecture)
+
 ## Result
 
 The manuscript gives a proof of the exact Yang bound for a family of growing even cuts. In a complex one-particle space of dimension $M=2m$, put $N=2n$ and $K=2k$ with $2\le k<n<m$. Sort $(k,n-k,m-n)$ as $r\le s\le t$. Fix any $C>0$. If $r$ is sufficiently large depending on $C$ and $s\le Cr^2$, then for every density operator on the $N$-fermion space,
@@ -17,6 +19,23 @@ $$
 Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex exterior-product inequality and its common-frame equality condition. Corollary 1.2 gives the density-matrix statement, using $h$ for the half-particle number denoted by $n$ here.
 
 There is no upper bound on $t$. In particular the proof covers the case where the cut size, the remaining particle count and the number of holes are all at least a fixed positive fraction of the orbital dimension, for all sufficiently large even sizes. This is partial progress. The argument gives no numerical cutoff, no odd-cut result and no classification of mixed maximizers.
+
+## Research materials for exploring Yang’s conjecture
+
+We’ve made our [research archive](https://github.com/trzstony/yang-even-cuts/releases/tag/data-v1) publicly available to anyone who wants to continue exploring Yang’s conjecture. It contains 5,593 files across eight ZIP archives, including proof notes, supporting lemmas, scripts, certificates, numerical data and unsuccessful approaches.
+
+**[Download the proof notes and scripts](https://github.com/trzstony/yang-even-cuts/releases/download/data-v1/research-01.zip)** (144 MB). You can open this ZIP on its own. To explore the balanced cases over the **real** numbers, start in `workflow/pharos/research/`.
+
+| Half-degrees | Start with |
+|---|---|
+| (13, 13, 13) | `balanced_thirteen.md` |
+| (14, 14, 14) | `balanced_fourteen_complete.md` |
+| (15, 15, 15) | `balanced_fifteen_complete.md` |
+| (16, 16, 16) | `balanced_sixteen_complete.md` |
+
+These finite cases are separate from the preprint’s asymptotic theorem over the complex numbers. The archive also preserves exploratory drafts and failed proof attempts. Some internal references are unavailable in the public snapshot.
+
+For the numerical arrays and compressed JSON data, see the [full release and extraction instructions](https://github.com/trzstony/yang-even-cuts/releases/tag/data-v1). You can also [browse the file manifest](https://github.com/trzstony/yang-even-cuts/releases/download/data-v1/MANIFEST.sha256) before downloading. We welcome questions, corrections and extensions through [GitHub Issues](https://github.com/trzstony/yang-even-cuts/issues).
 
 ## Review and AI use
 
