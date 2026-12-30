@@ -1,0 +1,41 @@
+# Sharp Yang bounds for growing even fermionic cuts
+
+**Tianrun Zhao and Nengkun Yu** · Preprint v1 · 30 December 2026
+
+[Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
+
+## Result
+
+The manuscript gives a proof of the exact Yang bound for a family of growing even cuts. In a complex one-particle space of dimension $M=2m$, put $N=2n$ and $K=2k$ with $2\le k<n<m$. Sort $(k,n-k,m-n)$ as $r\le s\le t$. Fix any $C>0$. If $r$ is sufficiently large depending on $C$ and $s\le Cr^2$, then for every density operator on the $N$-fermion space,
+
+$$
+\lambda_{\max}(\gamma_\rho^{(K)})
+\le \frac{\binom nk\binom{m-n+k}{k}}{\binom mk},
+\qquad \operatorname{Tr}\gamma_\rho^{(K)}=\binom NK.
+$$
+
+Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex exterior-product inequality and its common-frame equality condition. Corollary 1.2 gives the density-matrix statement, using $h$ for the half-particle number denoted by $n$ here.
+
+There is no upper bound on $t$. In particular the proof covers the case where the cut size, the remaining particle count and the number of holes are all at least a fixed positive fraction of the orbital dimension, for all sufficiently large even sizes. This is partial progress. The argument gives no numerical cutoff, no odd-cut result and no classification of mixed maximizers.
+
+## Review and AI use
+
+OpenAI models were used extensively for literature searches, mathematical discovery, proof development, drafting and error analysis. The broader project used ChatGPT Pro and Codex, including the Danus and Pharos research workflows. Separate Codex sessions running gpt-6-astra through Pharos proposed and checked intermediate arguments. Codex reconstructed the complex proof, checked the translation to B26 and prepared the LaTeX. Eleven separate AI reviewers examined the original manuscript and five fresh AI reviewers checked the revision by section. These reviews can share errors. There is no formal proof certificate or independent human referee report.
+
+The proof is self-contained and uses no computational certificates. Section 1 gives the normalizations and related work. The main estimates are Proposition 5.1, the neighboring-degree comparison in §7, the inverse estimate in §8 and the two rigidity arguments in §12. Corrections are welcome through repository issues. Please cite the version and the relevant section or equation.
+
+## Reproduction
+
+With a standard TeX Live installation, run the following commands from the repository root. The first checks the distributed files. The second builds the paper in a separate directory. PDF metadata can vary between builds.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+mkdir -p build
+latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build Yang-B26.tex
+```
+
+The output is a 33-page PDF. The bibliography is embedded in the standalone LaTeX source.
+
+## Citation
+
+Tianrun Zhao and Nengkun Yu. *Sharp Yang bounds for growing even fermionic cuts*. Preprint, version 1, 30 December 2026. [Versioned release](https://github.com/trzstony/yang-even-cuts/releases/tag/v1).

@@ -1,0 +1,1101 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.04in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,xcolor}
+\definecolor{ink}{HTML}{144565}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdfauthor={Tianrun Zhao and Nengkun Yu},pdftitle={Sharp Yang bounds for growing even fermionic cuts}]{hyperref}
+\usepackage{bookmark}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathcal F}
+\newcommand{\W}{\mathcal W}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\ee}{\varepsilon}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\la}{\langle}
+\newcommand{\ra}{\rangle}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\eps}{\epsilon}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\Span}{\operatorname{span}}
+\title{\color{ink}Sharp Yang bounds for growing even fermionic cuts\\[4pt]
+\large The range in which the middle half-degree grows at most quadratically in the smallest}
+\author{Tianrun Zhao and Nengkun Yu}
+\date{Preprint v1 \enspace$\cdot$\enspace 30 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the largest eigenvalue of a fermionic reduced density matrix on a finite complex one-particle space. For even particle, orbital and cut sizes let $r\le s\le t$ be half the three degrees of the associated exterior volume form, in increasing order. For each fixed $C_0>0$ we give an argument for Yang's exact bound and pairing rigidity when $r$ is sufficiently large and $s\le C_0r^2$, uniformly in $t$. In particular this includes all sufficiently large proportional even cuts. We give no numerical threshold. A rotation estimate forces large primitive correlations at an intermediate order. A comparison of normally ordered products then detects a common two-form. We compare nearby degrees, recover a power of a two-form and exclude the remaining transverse directions at a maximum.
+\end{abstract}
+\setcounter{tocdepth}{1}\tableofcontents
+\section{The statement and the reduction to three factors}\label{intro}
+Write $V=\C^{2n}$. The increasing coordinate wedges are orthonormal. The inner product is linear in the second argument. Products are exterior, $[\,\cdot\,]$ takes the coefficient of a chosen unit volume, and $J$ is antiunitary complementation, so $[uJv]=\la v,u\ra$ in equal degrees. Put
+\[
+ Y(r,s,t)=\frac{(r+s)!(s+t)!(t+r)!}{r!s!t!\,n!},\qquad n=r+s+t.
+\]
+For a two-form $w$ write $Q_j(w)=w^j/\|w^j\|$ when defined. In a unitary frame $e_1,\ldots,e_{2n}$ put $f_h=e_{2h-1}e_{2h}$. A flat pairing form is $\omega=\sum_{h=1}^n f_h$. Then $\omega^j/j!$ is the sum of the $\binom nj$ corresponding products of plane areas.
+\begin{theorem}\label{yang}
+For each $C_0>0$ there is $r_0(C_0)$ such that if $r_0\le r\le s\le t$ are integers and $s\le C_0r^2$, then
+\[
+ \max_{\|x_i\|=1,\ \deg x_i=2r_i}|[x_1x_2x_3]|^2=Y(r,s,t),
+ \qquad (r_1,r_2,r_3)=(r,s,t).
+\]
+Equality holds precisely at the $Q_{r_i}(\omega)$ in one frame, up to separate phases. In any permutation $(i,j,k)$ of these half-degrees, the squared norm of multiplication on unit inputs of degrees $2i,2j$ has the same maximum, with the corresponding common-frame equality condition.
+\end{theorem}
+Indeed the last assertion follows from Hodge duality by optimizing the third input, since $J$ complements flat powers up to phase. The lower bound follows by counting the $n!/(r!s!t!)$ ordered partitions of the planes. Write $F$ for the maximum on the left. At a maximizing triple each product of two inputs equals $\sqrt F$ times the complement of the third up to phase. We will always maximize over complex inputs.
+
+\begin{corollary}[Even part of B26 in this range]\label{b26}
+Let $M=2m$, $N=2h$, $K=2k$, $2\le k<h<m$. Sort $(k,h-k,m-h)$ as $(r,s,t)$ and assume the hypotheses of Theorem~\ref{yang}. For every density operator $\rho$ on $\bigwedge^N\C^M$, let $\gamma^{(K)}_\rho$ be its partial trace over the last $N-K$ factors in the antisymmetric tensor realization, multiplied by $\binom NK$. Thus $\tr\gamma^{(K)}_\rho=\binom NK$. Then
+\[
+ \lambda_{\max}(\gamma^{(K)}_\rho)\le
+ \binom hk\binom{m-h+k}k\big/\binom mk.
+\]
+The state of $Q_h(\omega)$ attains the bound.
+\end{corollary}
+\begin{proof}
+For a unit pure state $\Psi$ the reduction is $AA^*$ with
+$A_{I,J}=\la e_I e_J,\Psi\ra$ in increasing determinant bases of degrees $K,N-K$. This follows by expanding the normalized antisymmetric tensor across the cut, with coefficient $A_{I,J}/\sqrt{\binom NK}$ before the trace rescaling. Thus
+$\la x,\gamma^{(K)}_\Psi x\ra=\sup_{\|y\|=1}|\la xy,\Psi\ra|^2$
+for unit $x$. By Cauchy--Schwarz and Theorem~\ref{yang} the last expression is bounded by
+\[
+ Y(k,h-k,m-h)=\frac{h!\,(m-k)!\,(m-h+k)!}{k!\,(h-k)!\,(m-h)!\,m!}
+ =\binom hk\binom{m-h+k}k\big/\binom mk .
+\] The estimate passes to mixtures by linearity on each test vector. For $\Psi=Q_h(\omega)$ take $x=Q_k(\omega)$ and $y=Q_{h-k}(\omega)$. Their product is a multiple of $\Psi$ of squared norm $Y$, proving attainment.
+\end{proof}
+
+\paragraph{Scope and related work.}
+Yang's two-particle theorem \cite{yang} motivates the general question in \cite[Conjecture 5.6]{reuvers} and \cite{b26}. For the exterior-product formulation see also \cite{luo}. Reuvers \cite[Theorem 8]{finetti} gives the leading term at fixed order with an additive $O_K(N^{\lfloor K/2\rfloor-1/2})$ error. In the notation $r\le s\le t$, the criterion of Zhang and Cui \cite{stencil} applies for $t>r$ and
+\[
+ \left(\max_{1\le j\le 2r} j^2(2r+1-j)\right)
+ \left(\frac{1}{2s}+\frac{1}{2(t-r)}\right)\le 2 .
+\]
+Nie \cite[Theorem 1.1]{nie} gives an explicit cubic sufficient condition in the even case and also treats other parities. Those conditions allow the first degree to stay fixed. Here the smallest half-degree must be large, the middle one can range from $r$ to $C_0r^2$, and the largest one has no upper restriction.
+
+The entropy estimate $F\le W$ below occurs in Kuprel \cite[Theorem A]{kuprel}. For proportional cuts Nie \cite[Theorem 36.1]{nie} obtains an upper bound $O_\eta(M^{49/200})$ times the paired value, including parities outside this paper. Several ideas bear comparison with that work, in particular rotations of multiple copies, the selection of quadratic observables and the use of a critical pair function to control unpaired components. We prove the estimates we use, including the weighted version for sums of degrees. In the even proportional case the present conclusion gives the paired value exactly. For $K,N-K,M-N\ge\eta M$ with fixed $\eta>0$, the hypotheses eventually hold since $r\ge\eta M/2$ and $s\le M/2$. We give no specific finite cutoff, no result for odd cuts in this paper, and no classification of mixed maximizers.
+
+\paragraph{Plan.}
+We first prove weighted bounds and an intermediate-order lower bound on the middle marginal. The next task is to rule out such a large marginal in the absence of a common pair direction. To see the scale of the argument, let $R_i=r_i(1-r_i/n)$ and let $\iota_w$ be the adjoint of multiplication by $w$. The first conclusion, in Section~\ref{mode}, is the existence of a unit two-form $w$ for which $\|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})$ simultaneously at a maximum. This controls a two-particle observable. The exact proof also needs a norm approximation to $x_1$. Shifting the three degrees and applying an inverse estimate to an inhomogeneous volume functional bridges that gap. The last step uses stationarity and an estimate on the part transverse to the manifold of powers. All estimates are along arbitrary sequences in the stated range. Implicit constants may depend on $C_0$ and on any additional parameters explicitly fixed in a lemma. In particular they are uniform in $t$. Sections~\ref{weight}--\ref{mode} show where the restriction on $s$ suffices. The comparison in Section~\ref{transport} uses this range also for finitely many neighboring triples with an enlarged constant. Sections~\ref{inverse}--\ref{rigidity} require no further bound on $s/r^2$.
+\section{Weighted multiplication}\label{weight}
+Use $d=2n$, $\F=\bigwedge\C^d$, and $L_u,\iota_u=L_u^*$ for multiplication and removal. In a coordinate basis put $\ee_j=L_{e_j}$, $\iota_j=\iota_{e_j}$. These satisfy $\iota_j\ee_k+\ee_k\iota_j=\delta_{jk}$ and the two same-type anticommutators vanish. For a list $I$ let $e_I$ be its ordered wedge and $\iota_I=\iota_{e_I}$. We write $x_I=\la e_I,x\ra$ and $b_I=\prod_{i\in I}b_i$ for a vector of weights $b$. Let $D_A$ multiply $e_I$ by $\prod_{i\in I} A_i$, with a scalar standing for a constant list.
+\begin{lemma}\label{dilate}
+For positive lists $u,v$ with $uv<1$ componentwise, put
+\[
+ g=\sqrt{1+u^2},\quad h=\sqrt{1+v^2},\quad T=u+v,\quad A^2=g/h,\quad B^2=T/h .
+\]
+For arbitrary sums of even forms,
+\begin{equation}\label{mult}
+ \|(D_A x)(D_B y)\|^2\le\Big(\prod_i g_i\Big)\|x\|^2\|y\|^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Start with real homogeneous inputs. In the ordinary tensor square put $C(w)=\sum_i w_i\iota_i\otimes\iota_i$, $U(w)=C(w)^*$ and $\Delta_b=D_b\otimes D_b$. For real homogeneous $f$ of degree $p$ and $b=(1+w^2)^{-1/4}$,
+\begin{equation}\label{rotate}
+ \|\exp(\pm C(w))\Delta_b(f\otimes f)\|^2\le\|f\|^4 .
+\end{equation}
+Indeed, up to a sign depending only on $j$, the coefficient at $I,J$ of size $j$ is
+\[
+ b_I b_J\sum_{|K|=p-j}(wb^2)_K f_{KI}f_{KJ}.
+\]
+A concatenation uses its wedge sign and a repeated coordinate gives zero. Other bidegrees vanish. Its squared sum is the inner product of $f(e)f(e')$ on two copies with its rotation by
+$e_i\mapsto w_i b_i^2 e_i+b_i^2 e'_i$,
+$e'_i\mapsto w_i b_i^2 e'_i-b_i^2 e_i$.
+Indeed the exchange of the $j$ moved entries from each factor, including the rotation signs, gives $(-1)^{2pj-j^2+j}=1$, and the four coefficients are $f_{KI}f_{LJ}f_{KJ}f_{LI}$. This proves \eqref{rotate} by unitarity.
+
+For real homogeneous $X,Y$ of even degrees $p,q$,
+\[
+ \|XY\|^2=\sum_j(-1)^j\Big\|\frac{C(1)^j}{j!}(X\otimes Y)\Big\|^2.
+\]
+To see this, move the annihilators in $L_X^* L_X$ past the creators using the anticommutators. More explicitly, for increasing $p$-sets $I,J$ the term contracting $S\subset I\cap J$ in $\iota_I L_{e_J}$ is
+$(-1)^{p-|S|}\operatorname{sgn}(S,I\setminus S)\operatorname{sgn}(S,J\setminus S)
+ L_{e_{J\setminus S}}\iota_{e_{I\setminus S}}$.
+Moving the contracted indices first in both lists gives the two shuffle signs, then the remaining blocks cross with sign $(-1)^{(p-|S|)^2}$. Sum against $X_I X_J$ and test on $Y$. For $j=p-|S|$ the residual sum without the sign is
+$\sum_{S,L}(\sum_{|I'|=j} X_{SI'}Y_{I'L})^2$, precisely the indicated squared norm.
+
+Set $X=D_Ax$, $Y=D_By$. Expanding over the remaining $j$ indices shows that the last alternating sum is
+\[
+ \la e^{C(1/T)}\Delta_{\sqrt T}X^{\otimes2},
+ e^{-C(T)}\Delta_{1/\sqrt T}Y^{\otimes2}\ra .
+\]
+The residual weights cancel and $(-1)^{q-j}=(-1)^j$. Move $e^{-C(u)}$ to the left. For $\xi=(1-uv)/T$ we have
+\[
+ e^{-U(u)} e^{C(1/T)}
+ =O e^{C(\xi)}\Big(\prod_i g_i\Big)\Delta_{1/g}
+\]
+with $O$ orthogonal. On the empty and double states in one coordinate this reads
+\[
+ \begin{pmatrix}1&1/T\\-u&1-u/T\end{pmatrix}
+ =g^{-1}\begin{pmatrix}1&u\\-u&1\end{pmatrix}
+ \begin{pmatrix}g&\xi/g\\0&1/g\end{pmatrix}
+\]
+up to conjugating by a diagonal sign matrix. Single states are fixed and different coordinates commute. Now $(A\sqrt T/g)^2=T/(gh)=(1+\xi^2)^{-1/2}$ and $(B/\sqrt T)^2=1/h$. Apply \eqref{rotate} on both sides and Cauchy--Schwarz.
+
+Splitting into real and imaginary parts and summing over pairs of degrees costs at most $4(d+1)^2$ in the squared estimate, by Cauchy--Schwarz. Apply this estimate once to the products of $m$ copies on mutually orthogonal blocks with repeated weights. All components are even, so the squared norms on both sides multiply exactly. Taking $m$th roots removes $4(md+1)^2$ in the limit.
+\end{proof}
+
+For positive $X,Y,Z$ satisfying the three strict triangle inequalities on their squares define
+$H=X^2+Y^2-Z^2$, $\Delta=4X^2Y^2-H^2$. Taking $u=H/\sqrt\Delta$ and $v=(Y^2+Z^2-X^2)/\sqrt\Delta$ gives $1-uv=2Y^2(X^2+Z^2-Y^2)/\Delta>0$ and
+\begin{equation}\label{triangle}
+ A^2=X/Z,\quad B^2=Y/Z,\quad g=2XY/\sqrt\Delta .
+\end{equation}
+Write $v(a)=[a(1-a)]^{1/4}$. For positive fractions $a_i$ summing to one and even, possibly inhomogeneous inputs, we obtain
+\begin{equation}\label{many}
+ |\W(x_1,\ldots,x_m)|:=
+ \frac{|[\prod_i D_{v(a_i)}x_i]|}{\prod_i(1-a_i)^{d/4}}\le\prod_i\|x_i\|,\qquad m\ge3 .
+\end{equation}
+Here $\W$ itself retains the complex phase. For three fractions $a,b,c$ take $X,Y,Z=v(a)^2,v(b)^2,v(c)^2$ respectively. Then $\Delta=4abc$, $g^2=(1-a)(1-b)/c$. Use the complementary pairing of norm one after extracting $v(c)^d$. To merge fractions $a,b$ into $a+b$ define $D_{v(a+b)}w=(D_{v(a)}x)(D_{v(b)}y)$. Testing against a unit third factor with fraction $1-a-b$ bounds $\|w\|$ by $[(1-a)(1-b)/(1-a-b)]^{d/4}\|x\|\|y\|$, proving the induction.
+
+For $\mathbf r=(r_1,r_2,r_3)$ write $a_i=r_i/n$, $R_i=r_i(1-a_i)$ and
+\[
+ W=\prod_i\left(\frac{(1-a_i)^{1-a_i}}{a_i^{a_i}}\right)^n,\qquad
+ Y\le F\le W,\qquad W/Y\asymp \sqrt r .
+\]
+The upper bound uses \eqref{many} on homogeneous inputs. Stirling's formula gives the last comparison since $nrst/[(r+s)(r+t)(s+t)]\asymp r$. For a zero slot the three quantities are one by continuity of $W$ and complementary pairing. At a positive triple put
+\begin{equation}\label{K}
+ K_*=\max_{i\ne j,\,0\le h\le r_j}
+ (R_i/R_j)^h F(\mathbf r+h\mathbf e_i-h\mathbf e_j)/F(\mathbf r)
+ \le W/F\lesssim\sqrt r ,
+\end{equation}
+where $h$ is integral. Along this transfer $\log W$ is concave, with derivative at zero $\log(R_j/R_i)$. Indeed at $(A,B,C)$ the derivative for transfer from $B$ to $A$ is $\log(B/(B+C))-\log(A/(A+C))$, decreasing under the transfer. This also covers the endpoint by continuity.
+
+\paragraph{A one-body test.}
+Let $x$ be the maximizing middle slot. In this paragraph $a=s/n,b=r/n,c=t/n$ and $\gamma^2=b(1-b)/(c(1-c))\le1$. For Hermitian $H$ set $\widehat H=\sum H_{ij}\ee_i\iota_j$. Then
+\begin{equation}\label{onetest}
+ \|\exp(\widehat H-a\tr H)x\|^2\le (W/F)\exp(16\|H\|_{\HS}^2/\gamma^2).
+\end{equation}
+Diagonalize $H$ unitarily. In \eqref{mult} start at $u_0=\sqrt{ab/c},v_0=\sqrt{bc/a}$ and in each coordinate keep $B^2=\gamma$ fixed while setting $A=A_0 e^\theta$ for the corresponding eigenvalue $\theta$. Write $z=v/h$, $u=h(\gamma-z)$, $w=A^4=1-2\gamma z+\gamma^2$ for $0<z<\gamma$. Then $L=\log g=\tfrac12\log(w/(1-z^2))$ has
+\[
+ L'=2-\frac{2wz}{\gamma(1-z^2)},\quad L'(0)=2a,\quad
+ L''=-\frac{8wz}{\gamma(1-z^2)}
+ +\frac{4w^2(1+z^2)}{\gamma^2(1-z^2)^2}\le32/\gamma^2
+\]
+using $w\le2(1-z)$. The starting value is interior since $v_0/h_0<\gamma$. As $z$ decreases from $\gamma$ to zero, $w$ increases from $1-\gamma^2$ to $1+\gamma^2$, so $\theta$ ranges over an interval, unbounded below if $\gamma=1$. Extend at finite endpoints by tangents of slopes zero below and two above. This remains a bound after taking the supremum over the middle slot with the other factors fixed, since the squared functional norm in one coordinate has form $A'+B'e^{2\theta}$ with nonnegative coefficients. Below the interval this function cannot increase as $\theta$ decreases, and above it the growth is at most the factor $e^{2(\theta-\theta_{\rm end})}$. Apply successively in each coordinate. To see the normalization explicitly, fix the other maximizers $x_1,x_3$ and put $\ell_H(z)=[(D_Az)(D_B x_1)x_3]$ for $z$ of degree $2s$. Its untilted representative after removing scalar weights is a phase times $\sqrt F x$. Hence
+\[
+ \|\ell_H\|^2=F A_0^{4s}B_0^{4r}\|\exp(\widehat H)x\|^2,\qquad
+ \frac{g_0^d}{A_0^{4s}B_0^{4r}}=W.
+\]
+The inequality $L(\theta)\le L(0)+2a\theta+16\theta^2/\gamma^2$ now proves \eqref{onetest}.
+
+\section{Rotation returns and a primitive correlation}\label{window}
+Put $p=2r,q=2s,l=2t$, $d=p+q+l$ and denote the maximizing inputs by $x,y,z$ in that order. For a unit form $f$ of degree $k$, let $G_j(f)$ be its $j$-particle matrix, with quadratic form $\|\iota_u f\|^2$ at $u$ and entries $\la\iota_J f,\iota_I f\ra$ in row $I$, column $J$. Put $S_j=\|G_j\|_{\HS}^2$. On two spatial copies let $U_f(\theta)$ be the expectation in $f(e)f(e')$ of the real rotation generated by $e_i\mapsto-e'_i,\ e'_i\mapsto e_i$. For homogeneous even $f$ the expansion of \eqref{rotate} with conjugation on the two bra factors gives
+\begin{equation}\label{ret}
+ U_f(\theta)=\sum_j S_j\sin^{2j}\theta\cos^{2k-2j}\theta .
+\end{equation}
+The coefficient is $\sum_{I,J}|\sum_K f_{KI}\overline{f_{KJ}}|^2$. Transposing the split matrix gives $S_j=S_{k-j}$. Thus the return is unchanged by interchanging sine and cosine, or by replacing $f$ with $Jf$ since the real rotation commutes with doubled complementation.
+
+\paragraph{A starting angle.}
+For $0\le u<1$ put $h_u=\sqrt{1-u^2}$ and
+\[
+ P_f(u)=h_u^{d-k}\exp\left((u/h_u)\sum_j e_j e'_j\right) f(e)\bar f(e').
+\]
+The second copy here is conjugated. In the squared norm the $j$th divided power of the sum contributes the squared Hilbert--Schmidt norm of the Gram of $(e_I f)_{|I|=j}$, which is $S_j(Jf)$ by complementation. Degrees are orthogonal, so $\|P_f(u)\|^2=U_f(\arcsin u)$.
+Use $(a_1,a_2,a_3)=(a,b,c)=(p,q,l)/d$, $w_i=\sqrt{a_i(1-a_i)}$ and $u_3=u$, $u_i=u\sqrt{a_i c/((1-a_i)(1-c))}$ for $i=1,2$. In \eqref{triangle} use $X,Y,Z=w_i h_{u_i}$ in order. Since $w_1 u_1+w_2 u_2=w_3 u$, the squared triangle differences are $2ab+2w_1w_2u_1u_2$, $2ac h_u^2$, $2bc h_u^2$, and $\Delta=4abc h_u^2$. For $f=xy/\sqrt F$ we have
+\[
+ (D_A P_x(u_1))(D_B P_y(u_2))
+ =F A^{2p}B^{2q}h_{u_1}^{d-p} h_{u_2}^{d-q}h_u^{-l}P_f(u).
+\]
+Apply \eqref{mult} in dimension $2d$. The $h$ powers cancel since $g=w_1w_2h_{u_1}h_{u_2}/(\sqrt{abc}\,h_u)$. The remaining factor before squaring is
+$(w_1w_2/\sqrt{abc})^d(w_3/w_1)^p(w_3/w_2)^q=W$. Hence
+\[
+ (F/W)^2 U_z(\arcsin u)\le U_x(\arcsin u_1)U_y(\arcsin u_2).
+\]
+At $u=1$ use continuity, $U_z(\pi/2)=1$, and $U_x\le1$. With $\nu=ql/[(p+q)(p+l)]$ and $\sin^2\theta=\min(\nu,1-\nu)$, we obtain
+\begin{equation}\label{start}
+ U_y(\theta)\gtrsim p^{-1},\qquad p/4\le P:=q\sin^2\theta\le 2p .
+\end{equation}
+Indeed $\nu\ge1/4$ and $q(1-\nu)=pqd/[(p+q)(p+l)]$.
+
+\paragraph{A many-copy estimate.}
+We will also need returns of inhomogeneous unit even vectors. Introduce the $2d$ Hermitian Majorana operators $c_{2j-1}=\ee_j+\iota_j$, $c_{2j}=\ii(\ee_j-\iota_j)$. They anticommute in distinct labels and square to one. Ordered products $c_I$ form an orthogonal matrix basis of squared norm $2^d$ since conjugation by a suitable label negates any nonidentity product. On a real label space of dimension $2d$ define
+\[
+ m_I(f)=\ii^{|I|/2}\la f,c_I f\ra,\quad
+ B_f=\sum_{|I|\ {\rm even}}m_I(f)e_I,\quad
+ P_f^*(z)=\sum_{|I|\ {\rm even}}m_I(f)^2 z^{|I|}.
+\]
+Here the $e_I$ belong to the label space. The moments are real since $(c_I)^*=(-1)^{|I|/2}c_I$ at even sizes, odd moments vanish, and expansion of rank-one projectors gives $2^{-d}\la B_f,B_g\ra=|\la f,g\ra|^2$. With ordinary degree operator $N$, the two copies act by $c_j^{(1)}=c_j\otimes I$ and $c_j^{(2)}=(-1)^N\otimes c_j$. The rotation generator is $\tfrac12\sum c_j^{(1)}c_j^{(2)}$. The summands commute, and regrouping an even subset into two copies gives a sign $(-1)^{|I|/2}$ canceled by the moment phases. Thus
+\begin{equation}\label{maj}
+ 0<U_f(\theta)=(1+z^2)^{-d}P_f^*(z)\le1,\qquad z=\tan(\theta/2),\quad 0\le\theta\le\pi/2 .
+\end{equation}
+For an orthogonal mixing of at least two copies with first row $(h_i)$ and inputs $f_i$, the probability of projecting the first output on $f$ is
+\begin{equation}\label{manyret}
+ 2^{-d}\la B_f,\prod_i D_{h_i} B_{f_i}\ra
+ \le\prod_i U_{f_i}(2\arcsin(|h_i|/\sqrt2))^{1/2}.
+\end{equation}
+Indeed pulling back each output label gives $\sum_i h_i c_j^{(i)}$. Terms with odd blocks vanish, the remaining signs are exterior shuffles, and the phases multiply. This proves the equality by expansion of the output density matrix. Apply \eqref{many} in label dimension $2d$ to $*B_f$ and $D_{h_i v(1/2)/v(b_i)}B_{f_i}$ at fractions $1/2,b_i=h_i^2/2$, where $*$ is real Hodge complementation in the label space. The common dilation contributes $2^{-d}$. Indeed $\|B_f\|=2^{d/2}$ cancels the first weight. As $(h_i v(1/2)/v(b_i))^2=\sqrt{b_i/(1-b_i)}$, the remaining squared norms are $P_{f_i}^*(\sqrt{b_i/(1-b_i)})$. This proves the inequality by \eqref{maj}, with zero row entries handled by continuity.
+
+Compress the rotation at $\theta$ against $y$ in the second copy. The resulting operator $A$ on the first even space is self-adjoint since parity on the second copy reverses the angle. For even $m$, $\la y,A^m y\ra\ge U_y(\theta)^m$ by convexity. This is the amplitude for retaining all copies after rotating the first successively against $m$ fresh copies of $y$, each used once. To see the amplitude identity, project each fresh copy back onto $y$ immediately after its rotation, which commutes with all later operations on the other copies. Its squared modulus is bounded by the probability of obtaining $y$ on the first output alone. The first row has moduli $\cos^m\theta$ and $\sin\theta\cos^j\theta$, $0\le j<m$. Squaring \eqref{manyret} and dropping the first factor yields, for any unit even $y$,
+\[
+ U_y(\theta)^{4m}\le\prod_{j=0}^{m-1} U_y(2\arcsin(\sin\theta\cos^j\theta/\sqrt2)).
+\]
+Take $\log^3(p+2)\le L\le p^{1/3}$, $h=-2\log\cos\theta\in(0,\log2]$, and the least even $m\ge(\log(P/L)+4)/h$. There are at least $2/h$ indices with $e^{-4}L\le P e^{-jh}\le L$. Their number is $\gtrsim m/\log p$. By \eqref{start} one resulting angle $\phi$ satisfies
+\begin{equation}\label{smallangle}
+ U_y(\phi)\ge e^{-C\log^2 p},\qquad e^{-4}L\le q\sin^2\phi\le2L .
+\end{equation}
+
+\paragraph{Removing traces.}
+At matrix level $j$ put $C(A)=\sum\iota_h A\ee_h$, $U=C^*$, $\Pi_j$ the projection onto $\ker C$, and
+\[
+ E_j=\frac{\|\Pi_j G_j(y)\|_{\HS}^2}{\binom qj(1-b)^j},\qquad s_j=\frac{S_j(y)}{\binom qj}.
+\]
+Then for some $i\asymp L$, $i\le3L$,
+\begin{equation}\label{primitive}
+ E_i\ge e^{-C\log^2 p}.
+\end{equation}
+To prove it, the coordinate relations give $[C,U]=d-2j$ and $CG_j=(q-j+1)G_{j-1}$. Thus on a primitive matrix at level $i$ the divided power $U^k/k!$ multiplies squared norms by $\binom{d-2i}k$, by commuting one lowering at a time. More explicitly $CU^k v=k(d-2i-k+1)U^{k-1}v$ for $Cv=0$ at level $i$. The raised primitive spaces are mutually orthogonal by adjointness and span by iterating $\ker C\oplus\operatorname{ran} U$. Since $q<d/2$, lowering $j-i$ times and projecting gives
+\[
+ s_j=\sum_{i\le j}\binom ji(1-b)^i
+ \frac{\binom{q-i}{j-i}}{\binom{d-2i}{j-i}} E_i
+ \le\sum_{i\le j}\binom ji(1-b)^i b^{j-i}E_i.
+\]
+Indeed the coefficient before raising $\Pi_i G_i$ is the displayed binomial ratio, bounded factorwise by $b^{j-i}$.
+
+By \eqref{ret} the return is a binomial average of $s_j$. Choosing mean $j$ gives $s_j\lesssim\sqrt{1+j}$, since the mode has probability $\gtrsim(1+\mathrm{variance})^{-1/2}$ by Chebyshev. A binomial variable of mean $\mu$ has probability $\le2e^{-\mu/12}$ outside $[\mu/2,3\mu/2]$ by exponential Markov with multipliers $1/2,3/2$, using $\E z^X\le e^{\mu(z-1)}$ for a binomial $X$ and $z>0$. Hence by Cauchy--Schwarz the tail in \eqref{smallangle} is $O(\sqrt{1+\mu}\,e^{-\mu/24})$. Some $j\asymp L$, $j\le3L$, has $s_j\ge e^{-C\log^2 p}$. For $i\le j$ use the exact expansion at $k=\lfloor i/(1-b)\rfloor\le2i$. The ratio there is at least $b^{k-i}\exp(-2k^2/q)$ by bounding each numerator below by $q-k$. Since $i$ is a mode at parameters $(k,1-b)$, $E_i\lesssim(1+i)e^{8i^2/q}$. Now localize the second binomial average at mean $j(1-b)\ge j/2$. On the two retained intervals we have $i\ge j/4\ge e^{-4}L/8$ and $i\le j\le3L$. Its tail is $O((1+j)e^{-j/24})$, giving \eqref{primitive}. Both tails are negligible since $L\ge\log^3(p+2)$.
+
+\section{Concentration at a maximum}\label{concentration}
+Here and below, a unit two-form $w$ has a unitary frame in which $w=\sum b_j f_j$ with $f_j=e_{2j-1}e_{2j}$, $b_j\ge0$ and $\sum b_j^2=1$. Indeed choose a pair maximizing the coefficient in modulus, fix its phase and vary each vector in orthogonal directions with real and imaginary parameters. All cross coefficients vanish, so induction on the complement applies. With $A=\iota_w$ one has $J_0=[A,A^*]=\sum b_j^2(1-N_j)$, where $N_j$ counts occupied coordinates in plane $j$. In particular $\|J_0\|\le1$. Polarization gives $\|[\iota_v,L_w]\|\le 2\|v\|\|w\|$.
+
+\begin{lemma}[Ordered powers]\label{ordered}
+Let $D=(A^*A+1)^{1/2}$. For $T=A$ or $A^*$ and $0\le u\le c$ with $c>0$ absolute,
+\[
+ \tfrac14 e^{uD}\preceq H_T(u):=\sum_{h\ge0}
+ \frac{u^{2h}(T^*)^h T^h}{(2h)!}\preceq 2e^{uD}.
+\]
+\end{lemma}
+\begin{proof}
+We compare the differential equation for $H_T$ with that for $\cosh(uD)$. First we need a uniform commutator estimate across the spectral bands of $D$.
+
+Write $N=A^*A$, $P_j=\one_{[j,j+1)}(D)$, $j\ge1$. Call $A,A^*$ letters. A commutator of $J_0$ iterated with $h$ letters has norm at most $2^h$ by the commuting planes and $\sum b_j^{2+h}\le1$. We give the details controlling the dimension dependence. For words $V$ of $s$ letters,
+$\|VP_j\|\le(j+1+4s)^s$.
+Indeed $[N,A]=-J_0 A$, $[N,A^*]=A^*J_0$. Assuming the word bounds through $s$ and putting $b=j+1+4s$, move the one inserted $J_0$ to the left in each term of $[N,V]$. Choosing $h$ consumed letters costs at most $\binom sh 2^h b^{s-h}$. Thus $\|[N,V]P_j\|\le s(b+2)^s\le2s b^s$. As $T^*T\preceq D^2$, commuting $D^2$ through $V$ gives $\|TVP_j\|^2\le((j+1)^2+2s)b^{2s}$, as required.
+
+After $h\ge1$ commutations of $T$ with $N$, there are at most $2^h h!$ terms with $h+1$ factors, at most $h$ letters, and the remaining factors iterated commutators of $J_0$ of total order at most $h-1$. This follows by the product rule and $[N,X]=A^*[A,X]+[A^*,X]A$. Moving $v\le h$ letters to the right, starting with the rightmost, a letter can be consumed at any of at most $h+1$ bounded factors. Thus each term on $P_j$ costs at most $4^h(j+1+4h+h+1)^v$, and
+\[
+ \|(\operatorname{ad}_N)^h(T)P_j\|\le40^h h!(j+1+h)^h .
+\]
+For $l=|k-j|\ge2$, the $N$ spectra are separated by $(l-1)(k+j+1)$. Inverting the block commutator $h$ times divides the bound by at least this gap to power $h$. Indeed for $k>j$ the inverse is $Y\mapsto\int_0^\infty e^{-sN_k}Ye^{sN_j}\dd s$, with reversed signs and a minus for $k<j$. Taking $h=\lfloor l/400\rfloor$ for $l\ge800$, and $h=1$ otherwise, gives $\|P_kTP_j\|\le Ce^{-c_1 l}$. For the chosen large-$l$ value, $h!\le h^h$, $j+1+h\le k+j+1+h\le 2(k+j+1)$, so the ratio is bounded by $(80h/(l-1))^h$. Thus $P_k[D,T]P_j$ decays exponentially too, at cost $l+2$ after subtracting $j$ from $D$. For adjacent and equal bands invert $D[D,T]+[D,T]D=[N,T]$ at cost $1/(k+j)$ by the corresponding decaying integral. The right block is bounded by $j+1$ for $A$, $k+1$ for $A^*$.
+
+Let $G=\cosh(uD)$ and $E=G^{1/2}TG^{-1/2}-T$. Integrating the exponential commutator gives
+$\|P_k[G,T]P_j\|\le Cu e^{u(1+\max(k,j))}e^{-c_2 l}$.
+Solve for $[G^{1/2},T]$ by the same sum inverse, using $G_j^{1/2}\succeq e^{uj/2}/\sqrt2$, and multiply by $G_j^{-1/2}$. For small $u$ this gives $\|P_kEP_j\|\le Cu e^{-c_2 l/2}$. Summing by band offsets (orthogonal domains and ranges at fixed offset) gives
+\[
+ \|E\|+\|D^{1/2}ED^{-1/2}\|\lesssim u,\qquad
+ \|D^{-1/2}TD^{-1/2}\|\lesssim1.
+\]
+For the first two norms the extra ratio is at most $\sqrt{l+2}$. For the last norm use the exponential bound at distance two or more, and for nearby bands use $\|TP_j\|\le j+1$. Hence $Q=(T+E)^*(T+E)$ satisfies
+$-C(1+uD)\preceq Q-D^2\preceq C(1+uD)$, using $\|T^*T-D^2\|\le2$. For example $D^{-1/2}T^*ED^{-1/2}$ factors into $D^{-1/2}T^*D^{-1/2}$ and $D^{1/2}ED^{-1/2}$.
+
+Now $H_T''=T^*H_T T$ with initial data $(I,0)$. The functions $g_\pm G$, $g_\pm=1\pm K(u+u^2)$, bound this solution above and below for $K$ large and $u$ sufficiently small. Indeed their differential residuals conjugated by $G^{-1/2}$ are
+$g_\pm(D^2-Q)\pm2K[1+(1+2u)D\tanh(uD)]$,
+of the required signs since $\tanh(uD)\succeq u/2$ and $1/2\le g_\pm\le2$. The initial derivatives are $\pm KI$. Integrate twice and iterate the positive integral map $Z\mapsto\int_0^u(u-v)T^*Z(v)T\dd v$ on the differences. This terminates since $T$ is nilpotent. Comparing $\cosh$ and the exponential proves the lemma.
+\end{proof}
+
+For unit $w$ put $A_i=\iota_w/\sqrt{R_i}$, $B_i=A_i^*A_i$, $D_i=(B_i+1/R_i)^{1/2}$ and $\sigma=(1+\log K_*)/\sqrt r$. Define $\mathcal G_i=G_2(x_i)/R_i$ and $b_i(w)=\|A_i x_i\|$.
+\begin{lemma}\label{conc}
+At a complex maximizing triple, with $m=\frac13\sum_i\la x_i,D_i x_i\ra$,
+\[
+ \la x_i,e^{c|D_i-m|/\sigma}x_i\ra\le C,\qquad
+ |b_i(w)-m|\le C\sigma,\qquad \lambda_2(\mathcal G_i)\le C\sigma^2 .
+\]
+\end{lemma}
+\begin{proof}
+Normalize the volume phase to be positive. On the underlying real spaces let $(u,T_{ij}v)_{\R}=\Re[u v x_k]/\sqrt F$ for distinct indices. Each $T_{ij}$ is a contraction taking $x_j$ to $x_i$ with adjoint $T_{ji}$. On their direct sum put $S_{ij}=T_{ij}/2$ off the diagonal, zero otherwise. This self-adjoint contraction has top unit eigenvector $\xi=(x_i)/\sqrt3$. The other eigenvalues are at most $1/2$. On the span of the three real slot lines $\R x_i$ the other two are $-1/2$, and on its real orthogonal complement, which includes the phase directions $\ii x_i$, the second-order coefficient of the normalized real volume at $(x_i+\tau u_i)/\|x_i+\tau u_i\|$ is $(u,Su)_\R-\|u\|^2/2\le0$.
+
+Moving the even multiplier $w^h$ across the volume gives
+$T_{ij}(A_j^*)^h=(R_i/R_j)^{h/2}A_i^h T'_{ij}$,
+with $T'$ formed at the shifted degrees in \eqref{K} and the original denominator. Consequently $T_{ij}(A_j^*)^h A_j^h T_{ji}\preceq K_* A_i^h(A_i^*)^h$, also when $h>r_j$ since then the left side vanishes. Sum with weights $u^{2h}/(2h)!$ and apply Lemma~\ref{ordered} at $u/\sqrt{R_i}$ or $u/\sqrt{R_j}$. As $\min R_i\ge2r/3$, this yields $S e^{uD} S\preceq C K_* e^{uD}$ for $D=\bigoplus D_i$, $0\le u\le c\sqrt r$, by convexity of squared norms. In detail the comparison first bounds $T_{ij}e^{uD_j}T_{ji}$ by $8K_*e^{uD_i}$. Average the two maps in each row applied to a test vector and sum the squared weighted norms over rows.
+
+On the complexification of this real direct sum the top eigenvalue remains simple. Here $S(z)=e^{zD}Se^{-zD}$ thus has norm at most $\sqrt{CK_*}$ on $|\Re z|\le c\sqrt r/2$, by adjoints on the opposite side, and at most one on the imaginary axis. The three-lines inequality on scalar matrix elements bounds it by an absolute constant on $|\Re z|\le c'/\sigma$. By Cauchy's estimate $\|S(z)-S\|\le1/8$ on a smaller disk of radius $c''/\sigma$. On the circle of radius $1/4$ about one the resolvent has norm at most eight, so the conjugated top projection has norm at most two. For real $z=c''/\sigma$ this gives
+$\la\xi,e^{2z(D-m)}\xi\ra\la\xi,e^{-2z(D-m)}\xi\ra\le4$.
+Both factors are at least one by Jensen. This proves the exponential bound and the norm comparison follows by the second moment and $\|D_i-\sqrt{B_i}\|\le1/\sqrt{R_i}$.
+
+By the fourth moment and factoring a difference of squares, for arbitrary $w$ and $A_w=\iota_w/\sqrt{R_i}$, $x=x_i$,
+\[
+ \|(A_w^*A_w-\|A_wx\|^2)x\|\lesssim\sigma\|w\|\|A_wx\|+\sigma^2\|w\|^2.
+\]
+If $\lambda_2/\sigma^2$ were unbounded, take two top orthonormal eigenforms divided by their respective square-root eigenvalues along a diverging subsequence. Their operators $A,B$ have orthonormal images of $x$, commute, and all commutators with adjoints are $o(1)$ in norm by the two-form commutator bound. The last display and complex polarization, using $\iota_{v+\ii w}=\iota_v-\ii\iota_w$, give $A^*Ax,B^*Bx=x+o(1)$ and $A^*Bx=o(1)$. But
+$\|A^*Bx\|^2=\|ABx\|^2+o(1)=\la A^*Ax,B^*Bx\ra+o(1)=1+o(1)$
+by commuting one adjoint at a time. In the second equality write $\|ABx\|^2=\la BAx,ABx\ra$ and commute $A^*$ through $B$ between $Ax$ and $Bx$, which have norm one. This avoids multiplying the commutator error by possibly large operator norms. This is impossible.
+\end{proof}
+
+\section{A high-order estimate from quadratic tests}\label{wick}
+The aim is to bound the primitive matrix from Section~\ref{window} by a power of the largest pair occupation. We first bound all normally ordered tests after subtracting contractions at a reference occupation. In the induction it is essential to sum a whole family of directions perpendicular to the leading pair. Bounding each direction by its norm alone loses a factor growing with the order.
+
+We work along the sequences of Theorem~\ref{yang}, with $r\to\infty$. The input $y$ below is the middle slot of a maximizing triple. Set $b=q/d$, $S=q(1-b)/2$, $J=\lfloor q^{1/1000}\rfloor$, $m=\lfloor q^{1/20}\rfloor$. Here $J$ is an integer, unrelated to complementation. Let $w_0$ be a unit leading eigenform of $G_2(y)$, and let $\mu=\|\iota_{w_0}y\|^2/S$. For any unit two-form, plane coordinates and Cauchy--Schwarz give $\|\iota_w y\|^2\le q/2$ by counting full planes. Thus $0\le\mu\le2$.
+\begin{proposition}\label{wickbound}
+With $\tau=\max(1/2,\sqrt\mu,\mu)+q^{-1/100}$, for $1\le j\le J$,
+\[
+ \|\Pi_j G_j(y)\|_{\HS}^2\le (2S\tau)^j/j! .
+\]
+\end{proposition}
+
+\subsection{Coefficient algebra}
+Use an auxiliary space with $2d$ orthonormal labels $e_i,f_i$, acting by $c(e_i)=\ee_i,c(f_i)=\iota_i$ and linear extension. Define $D(e_i,f_h)=b\delta_{ih}$, $D(f_i,e_h)=(1-b)\delta_{ih}$, zero on like labels. For an exterior coefficient $v$ let $W(v)$ be the following Wick operator (distinct from the scalar entropy bound). On a word sum over partial matchings. Each pair in original order contributes $-D$, remaining labels act in order, and the sign moves pairs to the front in consecutive blocks. In the sum of the two orders of adjacent labels, assignments pairing one of the two labels to a third label cancel by the shuffle sign. The unpaired and mutually paired terms then cancel by $c(t)c(u)+c(u)c(t)=(D(t,u)+D(u,t))I$. Thus the expression is alternating. Reversal and label exchange with conjugation define $v^\sharp$, giving $W(v^\sharp)=W(v)^*$.
+Write $\partial_u$ for the adjoint of exterior multiplication by the coefficient $u$, antilinear in $u$. For instance $W(e_i f_j)=\ee_i\iota_j-b\delta_{ij}I$.
+
+The product $W(v)W(u)$ equals a sum of Wick operators on the concatenation with extra cross pairs of weight $+D$ and exterior signs. Indeed expanding these operators cancels each nonempty set of cross pairs by the alternating subset sum. The inverse expansion expresses $W(vu)$ by products with weights $-D$. More explicitly order each chosen subset of $h$ labels of the first factor increasingly. Each label forces its unique exchanged partner on the other side. For $v,u$ of degrees $a,c$, write $I^*$ for the list of partners of $I$ in the same order, without sorting it again. The forward summand is
+\[
+ (-1)^{h(a-h)+h(h-1)/2}
+ \Big(\prod_{t\in I}D(t,t^*)\Big)
+ W\big((\partial_I v)(\partial_{I^*}u)\big).
+\]
+The two exponents move the partners across the remaining left labels and interleave the two lists. In the inverse formula insert $(-1)^h$ and apply $W$ separately to the two residual factors. There is no $h!$ since the subset and the forced partners specify the matching. At loss $h$ labels on each side of degrees $a,c$ the sum of products of residual coefficient norms is at most
+$\sqrt{\binom ah\binom ch}\|v\|\|u\|$,
+by pairing increasing subsets with their exchanged subsets, Cauchy--Schwarz and $\sum_{|I|=h}\|\partial_I v\|^2=\binom ah\|v\|^2$. Thus for degrees at most $2J$, after a forward and inverse expansion, the total such cost at loss $h$ is at most $(8J)^h\|v\|\|u\|$ (sum over the $h+1$ divisions of the loss).
+
+Two consequences are useful. In a commutator with one even degree the zero-loss terms cancel. It is a sum of two-factor products at losses $h\ge1$ with the above cost doubled. For odd degree $a$,
+\begin{equation}\label{oddwick}
+ \{W(v)^*,W(v)\}=\sum_t W(\partial_t v)^*W(\partial_t v)+\mathcal E .
+\end{equation}
+Here $t$ ranges over all labels and the error consists of products of degrees $a-h,a-h$, $h\ge2$, costing at most $2(8J)^h\|v\|^2$. Indeed the exterior terms anticommute, while after one pairing the two remaining even lists commute in the exterior algebra. The two weights sum to one, and $\partial_{t^*}v^\sharp=(\partial_t v)^\sharp$ for odd degree with $t^*$ the exchanged label. Returning to adjoint-first products gives the stated error bound by the two expansions.
+
+\subsection{Stable classes of test vectors}
+Set $E_w=(1+L_w\iota_w)^{1/2}$, $Z_H=\widehat H-b\tr H$, and test all Hermitian $H$ of Hilbert--Schmidt norm one and all unit $w$ equal or perpendicular to $w_0$. Put $d(w_0)=\sqrt{S\mu}$, $d(w)=0$ on the perpendicular. With $\alpha=c_0 q^{-1/4}/\log(q+2)$ for sufficiently small fixed $c_0=c_0(C_0)>0$ we have
+\begin{equation}\label{tests}
+ \|e^{\alpha Q}y\|\le q^2,\qquad Q=Z_H\ \text{or}\ E_w-d(w).
+\end{equation}
+Indeed \eqref{onetest} applies as $\gamma^2\ge r/(2s)$ and $\alpha^2s/r=O_{C_0}(1)$. Here $S=R_2$ and $E_w=\sqrt S\,D_2$ on the middle slot. By Lemma~\ref{conc} the center for $E_w$ differs from $d(w)$ by $O(\sqrt S\,\sigma)$, including on the perpendicular by the second eigenvalue bound. Now $\alpha\sqrt S\,\sigma\lesssim c_0 q^{1/4}/\sqrt r=O_{C_0}(c_0)$, so $2\alpha\sqrt S\,\sigma\le c$ in that lemma for sufficiently small $c_0$, proving \eqref{tests}. This is where the quadratic restriction enters.
+
+For $1\le j\le J$ define $\mathcal A_j$ to be the unit vectors $\xi$ of ordinary degrees within $6mJ(J-j)$ of $q$, satisfying \eqref{tests} with right side $\exp(L_j)$ where $L_j=q^{1/14}(1-j/(2J))$. Here a restriction on degrees means a restriction on the support, allowing sums of degrees. We have $\mathcal A_j\subseteq\mathcal A_{j-1}$ for $j\ge2$, and every class contains $y$. Let $\theta=e^{-q^{1/15}}$. We use the following stability property for $2\le j\le J$.
+\begin{quote}
+If $\xi\in\mathcal A_j$ and $V$ is a linear combination of words of length at most $3m$ in $W(v)$ with homogeneous $\|v\|\le1$ of degree at most $2J$, and total absolute scalar weight at most one, then $V\xi/\|V\xi\|\in\mathcal A_{j-1}$ whenever $\|V\xi\|\ge\theta$.
+\end{quote}
+Here and below the empty word is allowed. To verify this, on inputs of degrees at most $2q$ we have $\|W(v)\|\le q^{Ca}\|v\|$ for coefficient degree $a\le2J$. Let $W_0$ denote the prescription at $b=0$, which places all creators before removals. Consider one component of $v$ with $h$ creation and $a-h$ removal labels and put the creation labels first. Against a unit test vector $\eta$ and a unit input $\xi$, with degrees at most $3q$ and $2q$ respectively, the component contributes at most
+\[
+ \|v\|\left(\sum_{|I|=h,\,|K|=a-h}
+      |\la\iota_I\eta,\iota_K\xi\ra|^2\right)^{1/2}
+ \le \|v\|\sqrt{\binom{3q}h\binom{2q}{a-h}} .
+\]
+The test may be so restricted because $a\le2J$. With $\Omega=\sum_i e_i f_i$ on the label space the matching rule gives $W(v)=W_0(\exp(-b\partial_\Omega)v)$, by separating the pairs contributed by the change in $D$. This formula can first be read on words with all creation labels first. The factor $1/h!$ removes the order of the $h$ selected pairs. Since $b\sqrt d\le\sqrt q$, one contraction by $b\Omega$ costs at most $\sqrt{q\binom a2}$. Summing gives the crude bound independently of $d$.
+
+For $B=\widehat H$ or $\iota_w$, $[B,c(t)]=c(Mt)$ with $\|M\|_{\HS}\le\sqrt2$ by the coordinate relations (blocks $H,-H^T$ or the conjugated skew matrix of $w$). Write $\widehat M$ for its additive action on exterior coefficients and $t_1,\ldots,t_{2d}$ for the ordered coordinate labels. Define the bilinear form $D'(t,u)=D(Mt,u)+D(t,Mu)$. Commuting through a Wick product gives
+\[
+ [B,W(v)]=W(\widehat M v)+W(\mathcal D v),\qquad
+ \mathcal D=\sum_{\alpha<\beta}D'(t_\alpha,t_\beta)
+              \partial_{t_\beta}\partial_{t_\alpha}.
+\]
+Indeed $\widehat M$ differentiates both the unpaired labels and the matched scalars $-D$. Only the former are differentiated by the commutator, so the latter must be canceled with a plus sign. The two removals have precisely the sign of moving the chosen pair to the front. With our antilinear contraction convention, the coefficient vector for $\mathcal D$ has entries $\overline{D'(t_\alpha,t_\beta)}$. Commuting $B$ through the anticommutator of two labels gives skewness of $D'$, and $\|D'\|_{\HS}\le2\sqrt2$ since $\|D\|_{\op}\le1$. On the sum of coefficient norms in degrees through $a$ this operation costs $Ca$ by the contraction-list identity. Hence the $h$-fold commutator costs $q^{Ca}(Ca)^h\|v\|$ on the same input range.
+It follows that
+\[
+ \|e^{\alpha Q} W(v)\xi\|\le e^{CJ\log q}\|v\|\|e^{\alpha Q}\xi\| .
+\]
+For $Z_H$ expand the conjugation series. For $E_w$ use Lemma~\ref{ordered} to compare the norm with the $\ell^2$ norm of $( (2\alpha)^h\|\iota_w^h\xi\|/\sqrt{(2h)!})_h$. Moving $\iota_w^h$ past $W(v)$ by the binomial rule gives a convolution with weights at most $(2\alpha Ca)^l/l!$ besides the crude factor, since $\binom hl\sqrt{(2h-2l)!/(2h)!}\le1/l!$. Removals preserve the degree upper bound. The scalar center cancels. The class assertion follows since $6mJ^2=o(q^{1/3})$ and
+$CmJ\log q+q^{1/15}<L_{j-1}-L_j$ eventually.
+
+Let $Z$ be the two-dimensional coefficient space spanned by the unit creation coefficient of $w_0$ and its sharp, with this basis denoted $z_1,z_2$. On every class,
+\begin{equation}\label{base}
+ \sum_{i=1}^2\|W(z_i)\xi\|^2\le2S(\mu+q^{-1/6}),\qquad
+ \|W(u)\xi\|\le q^{1/3}\|u\|\quad(u\perp Z,\ \deg u=2).
+\end{equation}
+Indeed the spectral tails for $|Z_H|$ and $(E_w-d(w))_+$ are bounded by $2e^{2q^{1/14}-2\alpha t}$ at $t$, by using both signs of $H$. Integrating above $2q^{1/14}/\alpha$ gives root mean squares $\le4q^{1/14}/\alpha=O(q^{9/28}\log q)=o(q^{1/3})$. Both creation and removal norms are bounded by $\|E_w\xi\|$. The mixed coefficient block acts by $Z_H$ extended linearly to general matrices, which split into two Hermitian parts. This proves \eqref{base}, since $S\asymp q$.
+
+\subsection{Induction and an estimate for positive families}
+Set $B=2S\tau$, $T_{2j}=(B^j/j!)^{1/2}$, $T_{2j-1}=3J T_{2j-2}$. We prove
+\[
+ \|W(v)\xi\|\le T_a\|v\|,\qquad \xi\in\mathcal A_j,\quad a=2j-1,2j .
+\]
+Degree one follows by the anticommutator and degree two by \eqref{base} and Cauchy--Schwarz, since $2S q^{-1/6}+q^{2/3}<2S q^{-1/100}$. At step $j\ge2$ call $W(v)/T_a$ for $\|v\|\le1$, $a\le2j-2$, a preceding letter. Any word in preceding letters of length at most $3m$ applied to $\xi\in\mathcal A_j$ has norm at most one. The letter of degree zero has $T_0=1$. All preceding letters and their adjoints are covered by the induction hypothesis on $\mathcal A_{j-1}$. In fact for any average $V$ as in the class assertion using preceding letters, and any continuation $E$ by preceding letters within the length bound,
+\begin{equation}\label{continue}
+ \|EV\xi\|\le\|V\xi\|+\delta,\qquad \delta=e^{-q^{1/16}} .
+\end{equation}
+Until the norm crosses below $\theta$, each normalized intermediate vector belongs to $\mathcal A_{j-1}$ by applying the class assertion to the entire expression, since $T_a\ge1$. After a crossing the final norm is at most $\theta e^{CmJ\log q}\le\delta$ by the crude bound. For a single word starting from the empty prefix, each letter therefore keeps the norm at most one up to the first crossing. If a crossing occurs the terminal norm is at most $\delta<1$. This gives the asserted bound of one.
+
+Swapping two preceding letters with one even degree costs a sum of preceding products of total absolute weight at most $q^{-2/5}$. Indeed, for positive degrees $a,c\le2J$ with one even,
+\[
+ 2\sum_{h=1}^{\min(a,c)}(8J)^h T_{a-h}T_{c-h}/(T_aT_c)\le q^{-2/5}.
+\]
+The one-step ratios from even and odd degrees are $3J\sqrt{j'/B}$ at $2j'$ and $1/(3J)$ at $2j'-1$. The first terms are $O(J^4/q+J^{3/2}/\sqrt q)$, the second $O(J^3/q)$, and every further pair of drops costs $O(J^3/q)$.
+
+Put $T=T_{2j-2}$. For $H=\sum g_i v_i v_i^*\succeq0$ on coefficient degree $2j-2$ with orthonormal $v_i$, we claim
+\begin{equation}\label{family}
+ \sum_i g_i\|W(v_i)\xi\|^2\le 8e T^2(\|H\|_{\op}+\tr H/m).
+\end{equation}
+The case $H=0$ is immediate. Otherwise normalize $\sum g_i=1$, put $\lambda=\max g_i$, $A_i=W(v_i)/T$, $\beta=4e(\lambda+1/m)$. For $s$ independent indices with law $g$ let $V_I$ average the $s!$ orderings of their letters. For $1\le s\le m$,
+\[
+ \E\|V_I\xi\|^2\le[e(\lambda+1/s)]^s .
+\]
+Indeed expand the $s$th power of $\sum\sqrt{g_i}\zeta_i A_i$ for independent standard circular complex Gaussians. The expected squared norm on $\xi$ equals $s!\E\|V_I\xi\|^2$ by the factorial moments of multiplicities. For multiplicities $(n_i)$ the word sum is $(s!/\prod n_i!)V_I$, while Gaussian integration makes different multiplicities orthogonal with squared monomial norm $\prod n_i!$. The Gaussian combination divided by $\sqrt R$ is itself a preceding letter by orthonormality of the $v_i$. By the word bound the moment is at most $\E R^s$ for $R=\sum g_i|\zeta_i|^2$. Integration by parts against the exponential densities gives, for integers $u\ge1$,
+\[
+ \E R^{u+1}=\E R^u+u\E\left[R^{u-1}\sum_i g_i^2|\zeta_i|^2\right]
+ \le(1+u\lambda)\E R^u .
+\]
+Start at $\E R=1$ and use $s!\ge(s/e)^s$.
+
+In any word of length at most $2m$ in preceding letters mark $s\le m$ pairs $A_i^*,A_i$ in arbitrary locations. Draw the index of each pair independently from $g$, keeping the unmarked letters fixed. We claim the averaged expectation on $\xi$ has modulus at most $2^m\beta^s$.
+
+Induct on $s$, starting from the word bound. Fix a permutation of the marked adjoints on the left and a separate permutation of the marked direct letters on the right. Sort into these orders by at most $4m^2$ adjacent swaps without interchanging unmarked letters. Choose the swaps by position, independently of sample values. In the telescoping difference each term has exactly one commutator. At least one of the two letters in it is marked, hence even. Condition on the samples of the one or two touched pairs, leaving both occurrences of each such pair unmarked. This conditioning leaves the other pair samples independent, even if some drawn indices coincide. Expanding the commutator gives words of the same length with total absolute weight at most $q^{-2/5}$. Induction on the remaining pairs bounds the total relative error by
+\[
+ 4m^2 q^{-2/5}\max(\beta^{-1},\beta^{-2})=o(1)
+\]
+since $\beta\ge4e/m$.
+
+Average the two orders independently. The sorted expectation becomes $\E\la V_I\xi,E V_I\xi\ra$ for the fixed unmarked subword $E$. By \eqref{continue} and $\|V_I\xi\|\le1$ its modulus is at most $\E\|V_I\xi\|^2+\delta$. Dividing by $2^m\beta^s$ gives at most
+\[
+ 2^{-m}(m/s)^s+2^{-m}\delta m^m=o(1)
+\]
+uniformly for $1\le s\le m$, since $(m/s)^s\le e^{m/e}$ and $m\log m=o(q^{1/16})$. Together the two bounds close the induction. For $P=\sum g_i A_i^*A_i$, expand $\la \xi,P^m\xi\ra$ with all $m$ pairs marked. Jensen gives $\la\xi,P\xi\ra\le2\beta$, proving \eqref{family} after rescaling.
+
+\subsection{Closing the induction}
+For odd $a=2j-1$, \eqref{oddwick} gives
+\[
+ \|W(v)\xi\|^2+\|W(v)^*\xi\|^2\le
+ \sum_t\|W(\partial_t v)\xi\|^2+q^{-2/5} T^2\|v\|^2.
+\]
+Indeed $2\sum_{h\ge2}(8J)^h T_{a-h}^2/T^2=O(J^5/q)$ over valid indices by the ratios above. This proves the odd step by $\sum_t\|\partial_t v\|^2=a\|v\|^2$, since $a+q^{-2/5}\le(3J)^2$. Consequently the expectation of the commutator of two degree-$2j$ Wick operators with unit coefficients costs at most $q^{-2/5}T_{2j}^2$ by the same swap calculation and Cauchy--Schwarz on the residual factors.
+
+Let $v$ be a unit top right singular vector of $u\mapsto W(u)\xi$ on degree $2j$, with norm value $F_0>T_{2j}$, seeking a contradiction. Let $L$ weight a monomial by $(1-b)$ per creation and $b$ per removal, additively. Then
+\[
+ W(Lv)=\sum_t R_t W(\partial_t v),\quad
+ R_{e_i}=(1-b)\ee_i,\quad R_{f_i}=b\iota_i,\qquad
+ L v^\sharp=((2j-L)v)^\sharp.
+\]
+The zero-pair terms count each present label with its weight. The one-pair corrections are a sum of contractions $b(1-b)(\partial_{f_i}\partial_{e_i}+\partial_{e_i}\partial_{f_i})$ and vanish. Test this identity against $W(v)\xi$ and also use $v^\sharp$ in place of $v$. The sum of the real parts on the left is $2j F_0^2(1+O(q^{-2/5}))$ by moving the adjoints in the second term with the commutator bound, then using the singular vector equation. In detail, writing $V'=W(v)$ and $H'=W((2j-L)v)$, the second inner product is $\la (V')^*\xi,(H')^*\xi\ra$. After commuting $V'$ and $(H')^*$ its real part becomes $\Re\la V'\xi,H'\xi\ra$ up to $O(jq^{-2/5}T_{2j}^2)$, since $\|(2j-L)v\|\le2j$. The same bound with unit coefficients gives $\|W(v^\sharp)\xi\|^2=F_0^2(1+O(q^{-2/5}))$. On both outputs $\sum R_tR_t^*=(1-b)^2 N+b^2(d-N)=2S+O(q^{1/3}+2J)$, with $N$ ordinary degree. Cauchy--Schwarz on both lists and the odd estimate on each derivative give
+\begin{equation}\label{Euler}
+ j^2 F_0^2\le 2S(1+O(q^{-2/5}))
+ \left(\sum_{a}\|W(\partial_a v)\xi\|^2+jq^{-2/5}T^2\right)
+\end{equation}
+where $a$ ranges over an orthonormal two-label basis. Indeed $\partial_{t^*}v^\sharp=-(\partial_t v)^\sharp$ in even degree, so the two derivative lists give the two terms on the odd left side, and each unordered pair occurs twice. Thus the first squared Cauchy--Schwarz factor is at most $4S F_0^2(1+O(q^{-2/5}))$ and the second is at most twice the parenthesis on the right. The sum is invariant under unitary basis change.
+
+For unit $a$ of degree two and unit $u$ of degree $2j-2$, the inverse product rule gives
+$\|W(ua)\xi\|\le T(\|W(a)\xi\|+q^{1/4})$.
+For the leading product, use \eqref{continue} with $V=W(a)/T_2$ and $E=W(u)/T$, giving a bound $T(\|W(a)\xi\|+T_2\delta)$. For each contraction term use the word bound after normalization. Their total cost is at most $(8J)T_{2j-3}T_1+(8J)^2T_{2j-4}=o(T)$. Since $T_2\delta=o(1)$ this suffices. The singular vector equation gives $\la W(v)\xi,W(ua)\xi\ra=F_0^2\la v,ua\ra$. Optimizing over $u$ now gives
+\[
+ F_0\|\partial_a v\|\le T(\|W(a)\xi\|+q^{1/4}).
+\]
+By \eqref{base}, $M_0=\sum_{i=1}^2\|\partial_{z_i}v\|^2\le 2S T^2(\mu+O(q^{-1/6}))/F_0^2$, and the squared norm of the antilinear map $a\mapsto\partial_a v$ on $Z^\perp$ is $O(jq^{-1/3})$. Use a basis starting with $z_1,z_2$. For the remaining vectors let $H$ be the sum of outer products of $\partial_a v$. It has this same operator norm bound and trace at most $\binom{2j}2$. In fact it is $D_0D_0^*$ where the columns of $D_0$ are these contracted vectors. Applying $D_0$ to conjugated coordinates represents the antilinear contraction. The trace follows by summing squared contraction norms. The sum of squared output norms against these columns is unchanged on replacing them by the eigenvectors of $H$ scaled by square roots of eigenvalues, by linearity of $u\mapsto W(u)\xi$. By \eqref{family} their contribution in \eqref{Euler} is $O(T^2(jq^{-1/3}+j^2/m))\le T^2 q^{-1/25}$. The first two contribute at most $T^2 M_0$. Thus for $u_0=j F_0^2/(2S T^2)>\tau$,
+\[
+ u_0\le(1+O(q^{-2/5}))\left((\mu+O(q^{-1/6}))/u_0+O(q^{-1/25})\right).
+\]
+This first bounds $u_0$, then gives $u_0^2\le\mu+O(q^{-1/25})$, contradicting $\tau^2\ge\mu+q^{-1/50}$. The induction is complete.
+
+Finally send a level-$j$ matrix $M$ isometrically to $\Phi(M)=\sum M_{I,K} e_I f_{k_j}\cdots f_{k_1}$. The matching contraction $\sum\partial_{f_i}\partial_{e_i}$ sends it to $\Phi(CM)$ by the reversed order. For $CM=0$ all positive matching sums therefore vanish, and $W(\Phi(M))=\sum M_{I,K}\ee_I\iota_K$. Its expectation on $y$ is $\tr(MG_j(y))$. Duality over $M$ of unit Hilbert--Schmidt norm in $\ker C$, closed under adjoints, gives Proposition~\ref{wickbound}.
+
+\section{Locating the common pair}\label{mode}
+Take $L=p^{1/1000}/20$ in \eqref{primitive}. At the resulting index $j\asymp p^{1/1000}$, $j\le J$, Proposition~\ref{wickbound} gives
+\[
+ e^{-C\log^2 p}\le E_j\le\tau^j q^j/\fall qj\le\tau^j e^{j^2/q},
+\]
+where $\fall qj=q(q-1)\cdots(q-j+1)$. Here $3L\le J$ eventually since $p\le q$, and $-\log(1-h/q)\le2h/q$ for $0\le h<j$. Thus $\log\tau\ge-C(\log^2 p)/j-j/q$. If $\mu<1$, the maximum defining $\tau-q^{-1/100}$ must eventually equal $\sqrt\mu$. We obtain $\mu\ge1-O(r^{-1/1100})$ since $p^{-1/1000}\log^2 p=O(r^{-1/1100})$. Lemma~\ref{conc} then gives, for $w=w_0$,
+\begin{equation}\label{pairmode}
+ \|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})\qquad(i=1,2,3).
+\end{equation}
+
+We record the sharp two-form bound with its two supporting affine estimates. In the plane frame of unit $w$ put $\widehat H=\sum b_j^2 N_j$, $g=\la u,\widehat H u\ra$, $\lambda=\|\iota_w u\|^2$ for unit $u$ of degree $2m$. Then
+\begin{equation}\label{affine}
+ \lambda\le(n-m+1)g/2,\qquad
+ \lambda\le m-(m-1)g/2,\qquad
+ \lambda\le\kappa_m:=m(n-m+1)/n.
+\end{equation}
+At $m=0$ we have $\lambda=g=0$. For $m\ge1$ use $2w=\sum e_j(\iota_j w)$. The list of contractions on $u$ by $\iota_j w$ has squared norm $g$. The map summing the subsequent coordinate contractions has squared norm $2(n-m+1)$ by composing with its adjoint. The creation list has squared norm $2-g$ and the summing creation map has squared norm $2m+2$ (or is zero beyond top degree). Since $\|wu\|^2=\lambda+1-g$ the second inequality follows. Intersect the affine bounds. In particular multiplication from $2m$ has squared norm at most $\kappa_{m+1}$ by adjunction, with zero at the last step.
+
+Put $\epsilon=r^{-1/1200}$ and $\Pi_i'=\one_{[1-\epsilon,1+\epsilon]}(B_i)$ in the three central degrees. By \eqref{affine}, \eqref{pairmode}, and Lemma~\ref{conc}, the common center differs from one by $o(\epsilon)$ since $R_i\ge 2r/3$. On the discarded spectrum $|D_i-m|\ge\epsilon/8$ for large $r$, where $m$ here denotes that center. Thus the normalized projections $X_i=\Pi_i'x_i/\|\Pi_i'x_i\|$ satisfy
+$\|X_i-x_i\|=O_A(r^{-A})$ for every fixed $A$ by the tail $\exp(-c\epsilon/\sigma)$. Indeed $\sigma\lesssim(\log r)/\sqrt r$ by \eqref{K}, so $\epsilon/\sigma$ grows faster than $\log r$.
+
+\section{Transport across degrees}\label{transport}
+Write $D(\mathbf r)=\sqrt{Y(\mathbf r)}$, $\rho(\mathbf r)=\sqrt F/D(\mathbf r)$ and $K=20\sqrt{\log r}$. Let $\rho_*$ be the largest $\rho$ at triples $\mathbf r+\ell$ with $\sum\ell_i=0$ and $|\ell_i|\le10K\sqrt{R_i}$. Use the polar partial isometry $U_{i,h}$ of $P_i=L_w/\sqrt{R_i}$ from half-degree $r_i+h$ to the next, zero on its kernel. Let $V_{i,l}$ compose these maps from layer zero to $l$, using adjoints for negative shifts. Define, on the central windows,
+\[
+ g_i(l)^2=\binom n{r_i+l} a_i^{r_i+l}(1-a_i)^{n-r_i-l},\qquad
+ Y_i(u)=\sum_{|l|\le3K\sqrt{R_i}}g_i(l)V_{i,l} B_i^{\ii u/2} X_i ,
+\]
+with positive square roots. Each norm is at most one by orthogonality. For a centered real Gaussian $u$ with covariance $\Sigma_{ij}=r_i\delta_{ij}-r_i r_j/n$, $\sum u_i=0$, we will show
+\begin{equation}\label{transportest}
+ \left|\E\W(Y_1(u_1),Y_2(u_2),Y_3(u_3))
+ -[X_1 X_2 X_3]/D(\mathbf r)\right|
+ \lesssim (K\sqrt\epsilon+r^{-1/4})\rho_* .
+\end{equation}
+
+\subsection{The one-step estimate}
+Suppress the slot index. Write $b=r_i$, $R=R_i$, $\sigma_0=1-2b/n$, $P_h$ the restriction of $P$ to layer $h$, $B_h=P_{h-1}P_{h-1}^*$ there, $C'=1-\widehat H$ as in \eqref{affine}. Thus $B_0$ denotes the central block and $P^*P=B_h+C'/R$ on layer $h$. All estimates below have domain restricted to the central window when composed with $V_l$. Throughout $|h|\le12K\sqrt R$, $R\le\min(b,n-b)\le2R$ and the layers are interior. The polar identity
+$B_{h+1}U_h=U_h(B_h+C'/R)$
+and its adjoint give $\|B_lV_l-V_lB_0\|\le |l|/R$.
+
+For $E_h=1+C K/\sqrt R-B_h$ with $C$ sufficiently large we have
+$E_h\succeq0$, $\|E_h\|=O(1)$ and $-C_1 E_h\preceq C'-\sigma_0\preceq C_1 E_h$. Indeed for $m=b+h$ the first two inequalities of \eqref{affine} bound the two sides of $g-2m/n$ by twice the deficit $\kappa_m-\lambda$ divided respectively by $n-m+1$ or $m-1$. Both denominators are $\gtrsim R$ and $\kappa_m/R=1+O(K/\sqrt R)$. Here $|2m/n-2b/n|\lesssim K/\sqrt R$. The first intertwining bound and the central window give
+\[
+ \|E_l V_l\|\le \epsilon+CK/\sqrt R+|l|/R=O(\epsilon).
+\]
+A self-adjoint operator between $\pm C_1 E_l$ factors through $E_l^{1/2}$ on both sides with middle norm at most $C_1$ (regularize by adding $\eta I$ and let $\eta\downarrow0$). Thus, with $C'_l$ the restriction of $C'$ to layer $l$,
+\[
+ \|(C'_l-\sigma_0)V_l\|^2\le
+ C_1^2\|E_l\|\,\|V_l^*E_l V_l\|=O(\epsilon).
+\]
+In particular the estimate does not require commutation with $B_l$. Write $Z_l=B_lV_l-V_l(B_0+\sigma_0 l/R)$. With $Z_0=0$, the two recurrences are
+\[
+ \begin{aligned}
+ Z_{h+1}&=U_h Z_h+U_h(C'_h-\sigma_0)V_h/R &&(h\ge0),\\
+ Z_h&=U_h^* Z_{h+1}-(C'_h-\sigma_0)V_h/R &&(h<0).
+ \end{aligned}
+\]
+Iterating gives
+\[
+ \|B_l V_l-V_l(B_0+\sigma_0 l/R)\|\lesssim |l|\sqrt\epsilon/R .
+\]
+On negative steps the error acts on $U_h^*V_{h+1}=V_h$, as needed.
+
+It follows that
+\begin{equation}\label{onestep}
+ \|PV_l-c_l V_{l+1}\sqrt{B_0}\|\lesssim K\sqrt\epsilon/\sqrt R,\qquad
+ c_l^2=\frac{(b+l+1)(n-b-l)}{b(n-b)} .
+\end{equation}
+For $l\ge0$ use $PV_l=U_l(B_l+C'/R)^{1/2}V_l$, and for $l<0$ use $PV_l=P_lU_l^*V_{l+1}=B_{l+1}^{1/2}V_{l+1}$, which holds even on the polar kernel. Compare with the square root of $D'=B_0+\sigma_0(l+1)/R\succeq I/2$. For $A\succeq0$ the norm of $\sqrt A T-T\sqrt{D'}$ is bounded by $\sqrt2\|AT-TD'\|$ by the sum inverse used in Lemma~\ref{ordered}. Finally $c_l^2=1+(\sigma_0 l+1-b/n)/R-(l^2+l)/(nR)$, so $\|D'-c_l^2B_0\|\lesssim1/R+K\epsilon/\sqrt R+K^2/R$, within the stated error.
+
+\subsection{An interpolation with cancellation}
+For $l=(l_1,l_2)$ put $\ell=(l_1,l_2,-l_1-l_2)$. Define $F_l(f)$ by expanding the three $X_i$ in spectral projections of $\tfrac12\log B_i$ with eigenvalues $z_i$, applying $V_{i,\ell_i}$ to each component and summing the volumes with multiplier $f(v)$, $v=(z_1-z_3,z_2-z_3)$, divided by $D(\mathbf r+\ell)$. For $f$ on the spectral arguments let $\|f\|_{\mathcal A}$ denote the infimum of the total variation over finite complex Borel measures on $\R^2$ representing it there by $\int e^{\ii u\cdot v}\dd\mu(u)$. Then $|F_l(f)|\le\rho_*\|f\|_{\mathcal A}$ inside the shift bounds, since exponentials separate into three unitary factors. Products of symbols cost at most products of norms by convolution.
+
+For $|l_i|\le3K\sqrt{R_i}+2$ all shifts are within those bounds since $R_1\le R_2\le R_3$. For $i=1,2$ we have
+\begin{equation}\label{diff}
+ |F_{l+\mathbf e_i}(f)-F_l(e^{-v_i}f)|
+ \lesssim \rho_* K\sqrt\epsilon\,\|f\|_{\mathcal A}/\sqrt{R_i}.
+\end{equation}
+Indeed start at $\mathbf r+\ell-\mathbf e_3$ and move $L_w$ from slot $i$ to slot three. In \eqref{onestep} the scalar factors $\sqrt{R_i}c_{l_i}$ and $\sqrt{R_3}c_{\ell_3-1}$ times the respective $D$ agree, by the ratio
+\[
+ \frac{D(\mathbf r+\ell+\mathbf e_i-\mathbf e_3)}{D(\mathbf r+\ell)}
+ =\sqrt{\frac{(r_3+\ell_3)(n-r_3-\ell_3+1)}
+ {(r_i+\ell_i+1)(n-r_i-\ell_i)}} .
+\]
+Use $B_i^{-1/2}$ on the central input in slot $i$, bounded on its window. This leaves $e^{z_3-z_i}$ on the other side. Apply first to separated exponentials and integrate. The errors use the norms at the two actual output triples. After division by the common scalar, $c_l\asymp1$ gives a combined bound
+\[
+ C\rho_*K\sqrt\epsilon\left(1/\sqrt{R_i}+1/\sqrt{R_3}\right)
+ \|f\|_{\mathcal A} .
+\]
+This yields \eqref{diff} since $R_3\ge R_i$.
+
+Clamp the two lattice coordinates independently at $\pm\lfloor2K\sqrt{R_i}\rfloor$ and use piecewise bilinear interpolation $F(x,f)$ on $\R^2$. Let $\Sigma'$ be the leading covariance block. Its absolute correlation is $\sqrt{rs/((s+t)(r+t))}\le1/2$. For $0<z\le1$ put
+\[
+ f_z(v)=e^{-z^2 v^\top\Sigma' v/2},\qquad
+ L_i(z)=\min(\epsilon,1/(z\sqrt{R_i})).
+\]
+For $f=f_z$ or $v_j f_z$ put $a_f=1$ or $L_j(z)$ respectively. Off cell boundaries put $\mathcal E_i(x,f)=\partial_i F(x,f)+F(x,v_i f)$. We claim
+\[
+ |\mathcal E_i(x,f)|
+ \lesssim\rho_* a_f
+ \left(\frac{K\sqrt\epsilon}{\sqrt{R_i}}+L_i^2+
+ L_i\one_{\{|x_i|\ge K\sqrt{R_i}\}}\right).
+\]
+The characteristic function of a Gaussian gives a representing probability measure for $f_z$, so $\|f_z\|_{\mathcal A}\le1$. We need the more general estimate
+\[
+ \|v_{i_1}\cdots v_{i_h} f_z\|_{\mathcal A}\lesssim
+ \prod_{\nu=1}^h L_{i_\nu},\qquad 0\le h\le3.
+\]
+In the spectral window $|v_i|\le\frac12\log((1+\epsilon)/(1-\epsilon))\le2\epsilon$. Each factor paid at scale $\epsilon$ may therefore be replaced by $\epsilon\,\psi(v_i/\epsilon)$, with a fixed smooth compactly supported $\psi$ equal to the identity on $[-3,3]$. Its representing measure has variation $O(\epsilon)$ by Fourier rescaling. For all remaining factors change variables to $z\sqrt{R_i}v_i$ in both coordinates of the Gaussian. Its rescaled quadratic form has diagonal one and off-diagonal bounded by $1/2$ in modulus. Polynomial multiples through degree three have uniformly integrable Fourier transforms by differentiation, giving the other factors $1/(z\sqrt{R_i})$. Combine the two representations by convolution. The two functions $(e^{-v_i}-1)/v_i$ and $(e^{-v_i}-1+v_i)/v_i^2$ with a fixed smooth cutoff have bounded Fourier norms. Thus \eqref{diff} gives the asserted derivative estimate by a forward difference, replacing $e^{-v_i}-1$ by $-v_i$, and using a second forward difference estimate on the symbol $v_i f$ to interpolate the lower endpoint. For example, on an edge in direction $i$ the derivative plus the value on $v_i f$ equals
+\[
+ F_l((e^{-v_i}-1+v_i)f)+t\big(F_{l+\mathbf e_i}(v_i f)-F_l(v_i f)\big)
+ +O(\rho_* a_f K\sqrt\epsilon/\sqrt{R_i})
+\]
+for position $0<t<1$ on the edge. The second difference here costs $O(\rho_* a_f (L_i^2+L_i K\sqrt\epsilon/\sqrt{R_i}))$ by \eqref{diff}. Average in the other coordinate. In a clamped direction the derivative vanishes.
+
+For $X$ Gaussian with covariance $\Sigma'$ put $I(z)=\E F(zX,f_z)$. Differentiation and Gaussian integration by parts give
+\[
+ I'(z)=\E\sum_i X_i\mathcal E_i(zX,f_z)
+ -z\sum_{ij}\Sigma'_{ij}\E\mathcal E_j(zX,v_i f_z).
+\]
+Indeed the term $-\E X_i F(zX,v_i f_z)$ produces the spatial derivative in the second sum, and the symbol derivative supplies its remaining term. The interpolation is Lipschitz at fixed dimension and the spectral sum is finite. For $z>0$ cell edges have Gaussian probability zero, justifying differentiation and weak integration by parts. One may first integrate on $[z_0,1]$ with $z_0>0$, then use continuity at zero, where $f_0=1$. Using $z\sqrt{R_i}L_i\le1$ and Gaussian tails bounds $|I'|$ by a constant times
+\[
+ \rho_*\left(K\sqrt\epsilon+\sum_i\sqrt{R_i}
+ (L_i^2+L_i e^{-K^2/(4z^2)})\right).
+\]
+The two integrals with $\sqrt{R_i}$ are at most $2\epsilon$ and $O(e^{-K^2/4})$ by splitting at $1/(\epsilon\sqrt{R_i})$ and using $1/z$ in the tail integral. Thus $I(1)=F_0(1)+O(\rho_* K\sqrt\epsilon)$.
+
+\subsection{Matching the lattice weights}
+In the left expectation of \eqref{transportest} the characteristic function gives exactly $f_1$ since $u_3=-u_1-u_2$. The weight of $F_l(f_1)$ at $h_i=r_i+\ell_i$ within the cutoffs is
+\[
+ D(\mathbf h)\prod_i\frac{g_i(\ell_i)v(a_i)^{2h_i}}{(1-a_i)^{n/2}}
+ =\frac{n!}{\prod h_i!}\prod_i a_i^{h_i}.
+\]
+Indeed $D(\mathbf h)\prod_i\sqrt{\binom n{h_i}}=n!/\prod_i h_i!$ and the powers of $1-a_i$ cancel. These are centered multinomial probabilities. In $I(1)$ the weights are instead Gaussian rounding probabilities with linear interpolation in each coordinate, followed by clamping. Outside $|l_i|\le K\sqrt{R_i}$ for $i=1,2$, either law has mass $O(r^{-2})$ by the exponential moment bound for binomial marginals ($R_i\ge r_i/2$ for these two) and Gaussian tails with the lattice threshold reduced by one to allow for rounding. Inside, the third shift has $|\ell_3|\le2K\sqrt{R_3}$, so all three cutoffs hold. Stirling's formula gives multinomial mass
+\[
+ \frac{e^{-l^\top(\Sigma')^{-1}l/2}}{2\pi\sqrt{\det\Sigma'}}
+ (1+O(K^3/\sqrt r)).
+\]
+Indeed $\det\Sigma'=rst/n$, $l^\top(\Sigma')^{-1}l=\sum\ell_i^2/r_i$, and the log error is $O(1/r+\sum_i(|\ell_i|/r_i+|\ell_i|^3/r_i^2))$. In particular $\sum_i|\ell_i|^3/r_i^2=O(K^3/\sqrt r)$ since $R_i\le r_i$, even for the third shift. The binomial tail with $u=K\sqrt{R_i}$ follows by applying the generating function bound from Section~\ref{window} at $z=1\pm u/r_i$ to give $2\exp(-u^2/(3r_i))$ for $u/r_i$ small. Each rounding hat, the product of $(1-|x_i-l_i|)_+$ in the two coordinates, integrates to one, and the log density varies by $O(K/\sqrt r)$ on its support. Multiplying the total error by $\rho_*$ proves \eqref{transportest}.
+
+\subsection{Closing the neighboring comparison}
+Using \eqref{many} and telescoping the projection errors (with $\rho\lesssim r^{1/4}$), we have
+\[
+ \rho(\mathbf r)\le1+C r^{-1/4000}\rho_* .
+\]
+Iterate along maximizing neighbors for 1100 steps, sorting after each step. While the minimum is between $r/2$ and $2r$, each coordinate changes relatively by at most $200\sqrt{2\log(2r)/r}$, also after sorting by monotonicity of order statistics. Since the number of steps is fixed, induction keeps all sorted coordinates within ten percent of the starting values for large $r$. Indeed $s'/r'^2\le1.1C_0/(0.9)^2<2C_0$ throughout. Using the comparison with that enlarged constant, every factor in the iteration is bounded by $a=C(2C_0) r^{-1/4000}$ after adjusting for the drift of the minimum. Hence
+\[
+ \rho(\mathbf r)\le\sum_{j=0}^{1099} a^j + O(a^{1100}r^{1/4})
+\]
+by the original entropy bound at the terminal triple. The exponent of $r$ in the last error is $-1/40$, so
+\begin{equation}\label{near}
+ 1\le\rho(\mathbf r)\le1+O_{C_0}(r^{-1/4000}).
+\end{equation}
+Applying this conclusion with $2C_0$ to the first neighbors gives $\rho_*\le2$ eventually. By \eqref{transportest} the expectation has modulus $\ge1-O(r^{-1/4000})$. Multiply the scalar integrand by a phase making its expectation positive. The nonnegative deficit of the real part from one then has mean $O(r^{-1/4000})$. The event $|u_i|\le4\sqrt{R_i}$ for all $i$ has probability at least $13/16$ by Chebyshev. At some such point the absolute volume $\left|\W(Y_1,Y_2,Y_3)\right|$ and each norm are at least $1-O(r^{-1/4000})$. Fix these $Y_i$ from now on.
+
+\section{Near equality in the weighted volume}\label{inverse}
+We prove the needed inverse estimate. Write $a=r/n,b=s/n,c=t/n,\lambda=r/s$. Let $X,Y,Z$ be unit even forms with $|\W(X,Y,Z)|\ge1-O(r^{-\eta})$ for fixed $\eta>0$, $\la Y,NY\ra=O(s)$, and $X$ supported in ordinary degrees $[r,3r]$, where $N$ is ordinary degree. Then for some unit two-form $v=\sum\sqrt{t_i} f_i$ in a unitary plane frame, scalar $T>0$ and phase $\zeta$,
+\begin{equation}\label{inverseconcl}
+ \left\|X-\zeta\frac{\exp(Tv)}{\|\exp(Tv)\|}\right\|=o(1),\qquad
+ rs\sum_i(t_i-1/n)^2=o(1).
+\end{equation}
+
+\subsection{Signed factorization}
+Take $u=\sqrt{ab/c}$, $w=\sqrt{bc/a}$, $Q=u+w$ and $g,h,A,B$ as in Lemma~\ref{dilate} with $w$ in place of its $v$. Optimizing the third slot gives $\mathcal L(X,Y)=g^{-n}\|(D_A X)(D_B Y)\|$. Take $0\le\phi\le\pi/2$. For $\sigma=\sin\phi$, $\tau=\cos\phi$, define
+\[
+ H_\phi(Y)_{I,J}=\sigma^{(|I|+|J|)/2}\sum_K \tau^{|K|}\overline{Y_{KI}}Y_{KJ}.
+\]
+For even inputs the Hilbert--Schmidt product of $H_\phi(Y),H_\phi(G)$ is the rotation expectation on $Y(e)G(e')$, and in particular $\|H_\phi(Y)\|_{\HS}^2=U_Y(\phi)$. Indeed the exchange of sets $I,J$ leaving $K,L$ has sign $(-1)^{j+j(i+l)+il}$ including the rotation, where $i,j,l$ are the sizes of $I,J,L$. They have equal parity in nonzero terms so the sign is positive. The inverse angle gives the same result.
+
+With $\widetilde X=\bar X\otimes X$ and the operators of Lemma~\ref{dilate}, we have
+\[
+ g^{2n}\mathcal L(X,Y)^2=
+ \la e^{-uU(1)}e^{C(1)/Q}\Delta_{A\sqrt Q}\widetilde X,
+ e^{-wC(1)}\Delta_{B/\sqrt Q}\widetilde Y\ra .
+\]
+Indeed moving the first exponential to the right and expanding gives terms
+\[
+ (-1)^{|L|} A^{2|K|+|I|+|J|} B^{2|L|+|I|+|J|}
+ X_{KI}\overline{X_{KJ}}\,\overline{Y_{LI}}Y_{LJ}.
+\]
+These terms, summed over increasing sets $K,L,I,J$, are exactly the determinant expansion of the squared product norm. In that expansion each term matches two concatenated lists by a permutation of equal coordinate labels, with its permutation sign. Group matched coordinates into $K,L$ matched within the same factor and $I,J$ matched across factors. The shuffle from $KILJ$ to $KJLI$ has sign $(-1)^{ij+(i+j)l}=(-1)^l$ since the three sizes have the same parity. Repeated coordinates across factors are included with their cancelling matchings.
+
+By the two-by-two factorization of Lemma~\ref{dilate}, the first vector divided by $g^{2n}$ is a unitary image of $H_{\phi'}(X)$ with sine $Q/(gh)$ and cosine $(1-uw)/(gh)$. The second is $H_\phi(Y)$ with row sign $(-1)^{|I|}$, for $\sigma=1/h,\tau=w/h$. Indeed the remaining labels contribute $h^{-(|I|+|J|)/2}$ and the removed ones $(-w/h)^{|K|}$, where $|K|\equiv|I|\pmod 2$. This factorization retains the conjugation in $\widetilde X$ even for inhomogeneous inputs. Hence
+\[
+ U_Y(\phi)\ge\mathcal L(X,Y)^4=1-O(r^{-\eta}),\qquad
+ |\mathcal L(X,Y)^2-\mathcal L(X,G)^2|\le\|H_\phi(Y)-H_\phi(G)\|_{\HS}.
+\]
+
+\subsection{An inverse lemma for rotations}
+Let $\mathcal U$ be the compact closure of the group generated by unitary mode changes, toggles $\ee_i+\iota_i$ and plane rotations $\exp(t(\ee_i\ee_j-\iota_j\iota_i))$, $i\ne j$. Each element preserves or reverses parity. The simultaneous action preserves rotation expectations on two vectors of the same fixed parity. For mode changes this follows by commutation. The sum of the two plane generators is invariant under rotations of the two copies. The two corresponding Majoranas in the graded tensor product anticommute and square to one, so their ordered product transforms by the determinant of the mixing matrix, equal to $+1$ for a rotation. This product implements the two toggles on $f\otimes g$ up to the sign $(-1)^\varepsilon$, where $\varepsilon\in\{0,1\}$ is the parity of $f$. Passing to limits proves the assertion.
+
+For even unit $Y$ and $0<B_0\le1/2$, set
+\[
+ P(z)=\max_{R\in\mathcal U}\la RY,e^{-zN} RY\ra,\quad
+ \Delta=1-P(B_0),\quad M=\la Y,NY\ra .
+\]
+If $\Delta>0$, we claim
+\begin{equation}\label{invangle}
+ 1-U_Y(\arcsin\sqrt{B_0})\gtrsim
+ \Delta/(1+\log(2+B_0 M/\Delta))^3 .
+\end{equation}
+For any fixed-parity vector $f$, also odd or unnormalized, the exchange expansion gives, with $0\le\phi<\pi/2$, $h=\tan^2\phi$ and $\gamma=\cos\phi$,
+\[
+ U_f(\phi)=\sum_{j\ge0} h^j\|M_j(\gamma^{N/2}f)\|_{\HS}^2,\quad
+ M_j(v)_{I,J}=\sum_K\overline{v_{KI}}v_{KJ},\quad |I|+|J|=2j .
+\]
+Here $M_j$ has the indicated entries on the specified sizes and is zero elsewhere. The exchange sign is still positive since $i,j'$ for the two exchanged sizes have equal parity in $j'+j'(i+l)+il$. The term $j=0$ equals $\|\gamma^{N/2}f\|^4$.
+
+Take $0<z\le B_0$ with $P=P(z)\ge1/2$, $D=P(z)-P(2z)>0$, $f=RY$ for a maximizing $R$, $T=e^{-zN/2}f$, $m=\la T,NT\ra$. In a basis diagonalizing the one-body Gram of $T$, toggling a coordinate of occupation $g_i$ changes the objective to $e^z g_i+e^{-z}(P-g_i)$, so $g_i\le P/(1+e^z)\le P/2$. Also $\la T,\ee_i\ee_j T\ra=0$ by stationarity. Indeed the rotation mixes the empty and full coefficients $a_K,d_K$ on the plane, and the derivative is $-2(1-e^{-2z})\Re\sum_K e^{-z|K|}\bar a_K d_K$. Conjugate by a plane phase for the imaginary part. The pair moment is $e^{-z}$ times the conjugate of the sum in the derivative. The two blocks of $M_1$ of sizes $(2,0),(0,2)$ therefore vanish. The $(1,1)$ block has squared norm $\sum g_i^2\le Pm/2$, so $\|M_1(T)\|_{\HS}^2\le Pm/2$. Testing the same frame at $2z$ and using $1-e^{-x}\le x$ gives $D\le zm$. Jensen gives $P(2z)\ge P^2$ and thus $D\le P-P^2\le\Delta$.
+
+For $0<h\le z$ put $f'=(e^{-z}/\gamma)^{N/2}f$. The simultaneous contraction commutes with the copy rotation since it depends on total degree. Applying it to the displacement under rotation gives
+$1-U_Y(\phi)\ge\|f'\|^4-U_{f'}(\phi)$.
+Indeed $\gamma=(1+h)^{-1/2}\ge e^{-z}$ and $1-U$ on a unit input is half the squared displacement. At $h=z$ the positive expansion of the latter return has total at most one and constant $P^2$. At smaller $h$ the same coefficients apply, hence the part $j\ge2$ is at most $2\Delta(h/z)^2$. Since $\|f'\|^2\ge P+\frac12\log(1+h)m$, we obtain
+\[
+ 1-U_Y(\phi)\ge Pmh/4-2\Delta(h/z)^2
+ \ge (h/z)D/8-2\Delta(h/z)^2.
+\]
+Here $\log(1+h)\ge3h/4$.
+
+Write $L=1+\log(2+B_0 M/\Delta)$, $\delta=\min(\Delta,1/2)$. Since $1-P(z)\le zM$, doubling from $\delta/(4M)$ until $1-P$ first reaches $\delta$ takes $O(L)$ steps. Some starting point of a step has $P\ge1/2$, $z\le B_0$, $D\gtrsim\Delta/L$. Apply the fresh-copy argument of Section~\ref{window} to the original even $Y$ with $\sin^2\theta=B_0$. The optimizing $f$ can be odd and is used only to estimate individual deficits. Set $a_0=-\log(1-B_0)$ and choose the least even number of steps at least $\log(1024 B_0\Delta/(zD))/a_0=O(L/a_0)$, using $z\ge\Delta/(8M)$ and $D\gtrsim\Delta/L$. At least $(\log2)/a_0$ indices have
+\[
+ zD/(1024\Delta)\le u_j=B_0 e^{-ja_0}\le zD/(256\Delta).
+\]
+For the corresponding angles $h_j=(2u_j-u_j^2)/(1-u_j)^2\in[u_j,8u_j]$, so $D/(1024\Delta)\le h_j/z\le D/(32\Delta)$. The lower bound above gives at least $(h_j/z)D/16\ge D^2/(16384\Delta)$ per deficit. There are $O(L/a_0)$ factors in the full product, so these indices alone give a fraction $\gtrsim 1/L$ of them. Take negative logarithms of the product bound and use $-\log(1-x)\le2x$ for $x\le1/2$ (larger initial deficits already suffice). This proves \eqref{invangle}.
+
+\paragraph{The vacuum orbit.}
+Every parity-preserving $R\in\mathcal U$ takes the vacuum to a product
+$\prod_i(\sqrt{1-p_i}+\sqrt{p_i}f_i)$, $0\le p_i\le1$, in a unitary plane frame, up to phase. Here are details to cover possible filled planes. These products form the compact closure of normalized bivector exponentials up to phase, by the two-plane normal form. The set is invariant under mode changes and plane rotations. Indeed write the exponent as $Z_0+e_i u+e_j v+c e_i e_j$ with $Z_0,u,v$ on the other modes. For cosine $C$, sine $S$ and $h=C-Sc\ne0$ the rotated exponential is
+\[
+ h\exp\big(Z_0+(S/h)uv+(e_i u+e_j v)/h+((S+Cc)/h)e_i e_j\big)
+\]
+by expanding the empty, single and full sectors. Use continuity at $h=0$. Mode changes and plane rotations conjugate $\ee_u+\iota_u$ into another such operator for unit $u$, since the commutators with quadratic generators preserve linear Majorana combinations and the square is one. Thus toggles can be grouped in pairs in a preserving word. In a frame with $u=e_i,v=\lambda e_i+\beta e_j$, $\beta\ge0$, the product of toggles for $u,v$ acts on the even and odd plane bases by
+$\left(\begin{smallmatrix}\lambda&-\beta\\\beta&\bar\lambda\end{smallmatrix}\right)$ and
+$\left(\begin{smallmatrix}\bar\lambda&\beta\\-\beta&\lambda\end{smallmatrix}\right)$.
+Here the two ordered bases are $(1,e_ie_j)$ and $(e_i,e_j)$. Both matrices are in $\mathrm{SU}(2)$. The odd action alone is a determinant-one mode change. The even action alone is generated by real plane rotations and diagonal opposite phases, obtained by a common phase on the two modes up to a global phase. Left and right diagonal phases give the two arbitrary entry phases. This proves invariance for pairs and hence the closure assertion, since parity types are closed and disjoint.
+
+\subsection{Recovering the first factor}
+Return to $\sigma,\tau$ of the signed factorization. Here $\sigma^2=\lambda/(\lambda+c)$, $\tau^2\ge1/4$. The identical even return is symmetric in sine and cosine since a quarter turn fixes the two-copy input. Use $B_0=\min(\sigma^2,\tau^2)$, $B_0 M=O(r)$ in \eqref{invangle}. Either $\Delta<r^{-\eta/2}$ or the logarithm is $O(\log r)$, so $\Delta=O(r^{-\eta/2})$. A parity-reversing optimizer forces $\Delta\ge1-e^{-B_0}$ and composing with one toggle costs at most $B_0\le2\Delta$. We can thus use a preserving $R$ at cost $O(r^{-\eta/2})$. Since $-\log\tau\lesssim B_0$, the mixed return with $G=R^*1$ is
+$\la RY,\tau^N RY\ra=1-O(r^{-\eta/2})$
+by simultaneous invariance and the vacuum test. Hence $\|H_\phi(Y)-H_\phi(G)\|_{\HS}=O(r^{-\eta/4})$ and $\mathcal L(X,G)^2\ge1-O(r^{-\eta/4})$.
+
+Exchange the inputs, now writing $w=\sqrt{ac/b}=\sqrt{\lambda c}$, $h=\sqrt{1+w^2}$, $A^2=g/h$, $B^2=(u+w)/h$. With $G$ in the product form above the map $X\mapsto g^{-n}(D_A G)(D_B X)$ factors into planes. Each local factor of $G$ is even, so no reordering sign occurs even on locally odd components of $X$. Before division by $g$ a plane of parameter $p$ has even block
+\[
+ M(p)=\begin{pmatrix}\sqrt{1-p}&0\\ A^2\sqrt p&B^2\sqrt{1-p}\end{pmatrix}
+\]
+and odd block $B\sqrt{1-p}\,I$. Since $u\le w$, $A^4\le1$, and $u^2+2uw\le3a\le1$ gives $B^4\le1$. The ratio $B^2/g^2$ is bounded by an absolute $\kappa<1$ by continuity on $0\le\lambda\le1,0\le b\le1/(2+\lambda)$, using $u=\sqrt\lambda b/\sqrt c$ and noting $B^4=1$ requires $a=b=c=1/3$, $g^2=4/3$. This bounds the odd squared singular values and the smaller even one after normalization. Direct expansion gives
+\[
+ \det(g^2 I-M^*M)=
+ [g^2 w p-u(1-uw)(1-p)]^2/h^2=B^4(p-b)^2,
+\]
+since the bracket equals $(u+w)(p-b)$ and $B^4=\lambda(1-a)/(c(1+\lambda))\ge\lambda/2$. Indeed the even Gram matrix has diagonal $1-p+A^4p,B^4(1-p)$ and off-diagonal $A^2B^2\sqrt{p(1-p)}$. Both diagonal deficits are nonnegative. Thus all local maps are contractions after division, and the largest squared singular value in the even block has deficit at least $c_1\lambda(p-b)^2$. Let $\mathcal T$ denote the normalized product map. Since $\|\mathcal T X\|\to1$, each local leading squared singular value is eventually greater than $\kappa$, so every leading line is even and simple. Taking logarithms of the product of the leading values gives $\lambda\sum_i(p_i-b)^2=o(1)$. Let $q_*$ be the tensor product of their unit right vectors. Every other squared singular value of the product contains a factor at most $\kappa$, so
+\[
+ 1-\|\mathcal T X\|^2\ge(1-\kappa)(1-|\la q_*,X\ra|^2).
+\]
+Thus $X$ is within $o(1)$ of $q_*$ up to phase.
+
+Write those lines as $(1,z(p))$. With $D=(1-B^4)(1-p)+A^4p$, $J=A^4 B^4p(1-p)$, one has
+\[
+ z(p)^2=4J/(D+\sqrt{D^2+4J})^2 .
+\]
+Indeed $A^4=(1-b)/(c(1+\lambda))$, so $D(b)=(1-b)(1-2a)/(c(1+\lambda))\ge1/12$ and $D'=2a/(c(1+\lambda))\le2\lambda$. Thus $D$ stays uniformly positive along all segments from $b$ to $p_i$ since $\lambda\max_i|p_i-b|=o(1)$. Since $J,|J'|=O(\lambda)$ and the top line at $b$ is $(\sqrt{1-a},\sqrt a)$, we get
+$z_i^2=O(\lambda)$ and $|z_i^2-a/(1-a)|\lesssim\lambda|p_i-b|$.
+The half-degree distribution of the product is a Bernoulli sum with parameters $z_i^2/(1+z_i^2)$. Its mass in $[r/2,3r/2]$ tends to one by the support of $X$, so its mean is comparable to $r$ by Chebyshev (variance at most the mean). Hence $T^2=\sum z_i^2\asymp r$. Put $t_i=z_i^2/T^2$. The normalized product of the top vectors is the normalized exponential of $\sum z_i f_i$, since each $f_i^2=0$ and they commute. Minimizing the sum of squared deviations at the mean gives $rs\sum(t_i-1/n)^2\lesssim\lambda\sum(p_i-b)^2=o(1)$, proving \eqref{inverseconcl}.
+
+\section{Returning to a single degree}\label{return}
+Apply \eqref{inverseconcl} to $Y_i/\|Y_i\|$ with $\eta=1/4000$. The cutoffs give ordinary degrees in $[r,3r]$ for slot one and at most $3s$ for slot two. In particular $Y_1$ itself is $o(1)$ from the indicated phase times the normalized exponential. Call a unit two-form $v$ with plane weights $t_i$ diffuse along the sequence if
+\[
+ \delta_v:=\|t-\one/n\|_2=o(1/r).
+\]
+The $v$ just found is diffuse since $s\ge r$.
+
+\subsection{Subset estimates}
+Write $e_j(t)=\sum_{|I|=j}\prod_{i\in I}t_i$, $e_j^\circ=\binom nj n^{-j}$. For any probability list with $n\ge4$ and $0\le j\le n$,
+\begin{equation}\label{subset}
+ 0\le1-e_j/e_j^\circ\le C j^2\delta_v^2.
+\end{equation}
+Averaging entries $a,b$ increases $e_j$ by $(a-b)^2 e_{j-2}(\text{remaining})/4$ and decreases the squared deviation by $(a-b)^2/2$. Repeatedly average a largest and smallest entry. The range tends to zero by summability of its square. This proves the upper bound on $e_j$, also for lists of total mass at most one. On the remaining list the resulting bound divided by $e_j^\circ$ is
+$j(j-1)n(n/(n-2))^{j-2}/(n-1)\lesssim j^2$.
+Summing the increases proves \eqref{subset}, trivially also for $j=0,1$.
+
+When $e_j>0$ use the law on $j$-sets proportional to the product of their weights. Denote inclusion indicators and probabilities by $N_i,\pi_i$. For $i\ne h$, let $a,b,c$ be the elementary polynomials of degrees $j,j-1,j-2$ with both entries omitted, using zero outside the range. Then
+\[
+ \pi_i-\pi_h=(t_i-t_h)b/e_j,\qquad
+ \operatorname{Cov}(N_i,N_h)=t_i t_h(ac-b^2)/e_j^2\le0 .
+\]
+Indeed adjoining a weight $t$ sends a log-concave sequence $a_j$ without internal zeros to $a_j+t a_{j-1}$, still log-concave. The cross term uses $a_ja_{j-1}\ge a_{j-2}a_{j+1}$ by decreasing ratios. Start with the constant polynomial one. Covariance row sums vanish, so
+\begin{equation}\label{var}
+ \Var\sum z_i N_i
+ =-\sum_{i<h}\operatorname{Cov}(N_i,N_h)|z_i-z_h|^2
+ \le2\sum_i\pi_i(1-\pi_i)|z_i|^2 .
+\end{equation}
+For diffuse $v$ and $j=O(r)$, \eqref{subset} gives $e_j/e_j^\circ=1+o(1)$, and $b/e_j\lesssim j$ by the same averaging bound on $n-2$ variables. Sum squared differences, using $\sum_{i<h}|z_i-z_h|^2=n\sum|z_i-\bar z_{\rm av}|^2$ with $\bar z_{\rm av}$ the mean. This gives
+\begin{equation}\label{incl}
+ \|\pi-(j/n)\one\|_2\lesssim j\delta_v=o(1).
+\end{equation}
+Also, uniformly after omitting any two entries, for $j=O(r)$, $j\le2n/3$,
+\begin{equation}\label{avoid}
+ \frac{e_j(t_{\ne i,h})}{e_j(t)}=(1+o(1))\frac{(n-j)(n-j-1)}{n(n-1)}.
+\end{equation}
+The remaining mass is $S=1-2/n+O(\delta_v)$ and after division by $S$ the deviation from its own mean is at most $\delta_v/S$. Apply \eqref{subset} twice and use $(S/(1-2/n))^j=1+o(1)$.
+
+\subsection{Undoing polar shifts}
+Put $q_j=Q_j(v)$, $R=R_1$. Its paired coefficients are $\sqrt{\prod_{i\in I}t_i/e_j}$. Uniformly for $|j-r|\le2\sqrt r+3$,
+\begin{align}
+ L_v q_{j-1}&=d_j q_j,\qquad d_j=j\sqrt{e_j/e_{j-1}}\sim\sqrt R,\nonumber\\
+ \|\iota_v q_j-d_j q_{j-1}\|^2
+ &=\frac{e_{j-1}}{e_j}\Var_{j-1}\Big(\sum t_i N_i\Big)
+ \lesssim r\delta_v^2=o(1/r).\label{contractpower}
+\end{align}
+Indeed contraction multiplies the coefficients of $q_{j-1}$ by $\sqrt{e_{j-1}/e_j}(1-\sum t_iN_i)$, with mean $d_j$. Use \eqref{var} after centering the weights.
+For unit $z\perp v$,
+\[
+ \|\iota_z q_j\|+\|L_z q_j\|\lesssim1.
+\]
+For the paired component $\sum z_i f_i$, replace $t_i$ in the random sum by $\overline{z_i}\sqrt{t_i}$, with total zero. Its variance is at most $2\max t_i=O(1/r)$ and its mean is $o(1/\sqrt r)$ by \eqref{incl}. Each cross-plane coordinate contraction leaves a different pattern of two surviving singles and has norm at most one. The assertion for creation follows from the commutator.
+
+In slot one write $X'=B_1^{\ii u_1/2}X_1$ and suppress the slot index on $g,V$. Across $|l|\le2\sqrt r$, the weights $g(l)^2$ have mass at least $3/4$ by Chebyshev. Let $h_j\ge0$ denote the component norms of the normalized exponential in half-degree $j$. By $\|Y_1\|\to1$, contractivity, orthogonality of degrees and the approximation of $Y_1$,
+\[
+ \sum_{|l|\le2\sqrt r}g(l)^2\left(
+ 1-\|V_l X'\|^2+
+ \left\|V_l X'-\zeta\frac{h_{r+l}}{g(l)}q_{r+l}\right\|^2
+ \right)=o(1).
+\]
+Both terms in parentheses are nonnegative. At some such $l$ their sum tends to zero, so $h_{r+l}/g(l)\to1$ and $V_lX'=\zeta q_{r+l}+o(1)$.
+
+In this paragraph index the slot-one blocks by actual half-degree $j$. Put $P_j=L_w/\sqrt R$ there, $B(j)=P_{j-1}P_{j-1}^*$, and let $U_j$ be the polar map of $P_j$. The initial intertwining estimate of Section~\ref{transport} gives $\la q_{r+l}, B(r+l)q_{r+l}\ra=1+o(1)$ since $|l|/R=o(1)$ and the block norms are bounded. Write $w=a v+z$, $z\perp v$. The preceding estimates give $|a|=1+o(1)$ and $\|z\|=o(1)$. Thus with $b_j=a d_{j+1}/\sqrt R$ we have uniformly
+\[
+ \|P_j q_j-b_j q_{j+1}\|+\|P_j^*q_{j+1}-\overline b_j q_j\|=o(r^{-1/2}).
+\]
+Multiplying through gives the same error for $P_j^*P_j$ and $B(j+1)$ on the respective vectors with scalar $|b_j|^2$. By $|\sqrt t-c|\le|t-c^2|/c$ for $c>0$ and the two polar identities, the displayed estimates hold for $U_j,U_j^*$ with phase $b_j/|b_j|$, including kernels. Telescope backwards with at most $2\sqrt r$ contractions. Taking the overlap with $X'$ shows $|\la q_r,X'\ra|=1-o(1)$. To undo the time, clip $\log$ constantly outside $[1/2,2]$. The function $\exp(-\ii u_1\log(\cdot)/2)$ so modified is $|u_1|$-Lipschitz. On $q_r$, replace $B(r)$ by $|b_{r-1}|^2$ with error $O(\sqrt r)o(r^{-1/2})=o(1)$. On the spectral support of $X'$ the clipped and original logarithms agree, so applying this unitary to $X'$ gives $X_1$. Therefore $x_1$ is $o(1)$ from a phase times $Q_r(v)$.
+
+\subsection{Optimizing over powers}\label{best}
+We may choose a diffuse $v$ maximizing $|\la Q_r(v),x_1\ra|$ over all defined powers. Here is the compactness argument. For any such power $Q$, its one-body matrix $\Gamma_Q=G_1(Q)$ has diagonal $\pi_i$ repeated twice in its own plane frame, and no other entries. For every Hermitian $H$,
+\[
+ \|(\widehat H-\tr(H\Gamma_Q))Q\|\le2\|H\|_{\HS}.
+\]
+For the diagonal use \eqref{var} with the sum of the two entries in each plane. Off-diagonal changes within a plane vanish, and for each pair of surviving singles at most two cross-plane entries contribute, each with coordinate operator norm one. These sectors are orthogonal. For two powers $Q,q$ subtract the expectations times $\la q,Q\ra$ by moving $\widehat H$ across the inner product. Both centered vectors are orthogonal to their own powers, hence
+\[
+ \|\Gamma_Q-\Gamma_q\|_{\HS}|\la q,Q\ra|
+ \le4\min_{|\zeta|=1}\|Q-\zeta q\| .
+\]
+This follows by subtracting the closest phase in each term and taking the supremum over $\|H\|_{\HS}=1$.
+
+Every power at least as good as the diffuse one just found is $o(1)$ from it modulo phase, uniformly. Thus $\|\pi-(r/n)\one\|_2=o(1)$ in the frame of each qualifying power. Indeed its one-body matrix is close in Hilbert--Schmidt norm to that of the original power, which differs from $(r/n)I$ by $o(1)$ in that norm by \eqref{incl}. Conversely, with $a,b$ the omitted polynomials above, $b\ge ra$ by adding an index of total available weight at most one. Hence $b/e_r\ge r(1-\pi_i-\pi_h)\ge r/4$ since $n\ge3r$. Summing squared differences gives $r\delta_v=o(1)$ for all qualifying powers. They therefore lie in the compact set of unit two-forms with $\max t_i\le1/(2r)$, where at least $2r$ weights are positive. The maximum weight is continuous as the squared operator norm of the skew coefficient matrix. The objective attains its maximum on this set, which consequently is global.
+
+At this maximizing $v$, differentiate the squared absolute overlap in arbitrary directions $u,\ii u$ before restricting to the sphere, using scale invariance. With $\alpha=\la Q_r(v),x_1\ra\ne0$, the first derivative is $2\Re(\bar\alpha\la r v^{r-1}u/\|v^r\|,x_1-\alpha Q_r(v)\ra)$. It follows that
+\begin{equation}\label{tangent}
+ x_1-\alpha Q_r(v)\perp T_r(v):=v^{r-1}\bigwedge^2 V .
+\end{equation}
+This remains true on projecting the residual off the paired subspace, or onto any individual single-coordinate pattern, since $T_r(v)$ splits into its paired part and parts with two specified singles.
+
+\section{Bounds with prescribed single occupancies}\label{sectors}
+In a fixed plane frame a monomial is paired if it uses only full and empty planes. A single is a plane with just one occupied coordinate. The singles index is half the number of singles. A pattern specifies their planes and their actual coordinates. Write
+\[
+ D_n(i,j)=\sqrt{Y(i,j,n-i-j)} .
+\]
+
+\subsection{One paired factor}
+For paired $X$ of half-degree $r$ and arbitrary $Y'$ of half-degree $s$, with $r,s\ge0$ and $r+s\le n$,
+\begin{equation}\label{paired}
+ \|XY'\|\le D_n(r,s)\|X\|\|Y'\|.
+\end{equation}
+First take both paired. Induct on $n$, with zero inputs or zero half-degrees immediate. Split at any plane $f$, writing $X=X_0+f X_1$, $Y'=Y_0+fY_1$. Scale their four norms, in this order, as
+$\sqrt{n-r}\,a,\sqrt r\, b,\sqrt{n-s}\,c,\sqrt s\,d$.
+For $m=r+s$, the induction hypothesis on $X_0Y_0$ and the triangle inequality on $X_0Y_1+X_1Y_0$ give
+\[
+ \|XY'\|^2/D_n(r,s)^2\le n(n-m)a^2c^2+(n/m)(s ad+r bc)^2 .
+\]
+Indeed the three squared constants relative to $D_n^2$ are $n(n-m)/((n-r)(n-s)),ns/(m(n-r)),nr/(m(n-s))$, with the first term zero for $m=n$. Subtraction from $\|X\|^2\|Y'\|^2$ gives
+\[
+ rs\big((ac-bd)^2+((n-m)/m)(ad-bc)^2\big).
+\]
+For equality on unit inputs assume $r,s>0$ and $t=n-m>0$. Then both squares vanish, forcing $a=b>0,c=d>0$ at every plane. Thus each inclusion probability is the uniform one. When $r=1$ this fixes every coefficient magnitude of $X$. For $r>1$, equality is necessary for the nonzero pair $X_1,Y_0$ in the induction, still with slack $t$. Thus by induction all coefficients of $X$ containing this plane have the same magnitude, fixed by $\|X_1\|=\sqrt{r/n}$. This works at every plane, and likewise for $Y'$.
+
+For a fixed pattern of $2k$ singles in $Y'$ on planes $S$, strip its single coordinates. Only $X_{\bar S}$, the part avoiding $S$, contributes. On $n-2k$ planes the bound on this block is
+\begin{equation}\label{block}
+ \sqrt{Y(r,s-k,t-k)}\,\|X_{\bar S}\|.
+\end{equation}
+An inadmissible block is zero. Outputs have the same patterns and are orthogonal. For $1\le b\le c$,
+\begin{equation}\label{decrement}
+ \frac{Y(r,b-1,c-1)}{Y(r,b,c)}
+ =\frac{b(r+b+c)}{(r+b)(b+c)}
+ \frac{c(r+b+c-1)}{(r+c)(b+c-1)}
+ \le 1-\frac{r}{2(r+b)} .
+\end{equation}
+The second factor is at most one and the first loses $rc/((r+b)(b+c))$. Use symmetry if $c<b$. This proves \eqref{paired} including the boundary by direct inspection of possible blocks. For positive $r,s,t$ equality requires $Y'$ paired.
+
+Assume now $r,s,t>0$. For a maximizing volume triple with one paired input attaining $D_n$, the third slot is a phase times the complement of the normalized product. All three are paired and have uniform magnitudes by the preceding argument applied cyclically. For any partition $I,J',K$ of the planes the product of their three coefficient phases is constant by equality in the triangle inequality. Exchanging $i,h$ between two slots shows that the corresponding ratios of phases for adjoining $i$ versus $h$ coincide whenever the base sets of sizes $r-1,s-1$ are disjoint off $i,h$. For two first-slot base sets differing by one exchange, the union has size $r$, leaving $s+t-2\ge s-1$ possible positions off $i,h$ for a common second base. By exchange connectivity the ratio is independent of the first base. Each second base has a disjoint first base. The same holds for the third slot. These common ratios satisfy $\rho_{ih}\rho_{hj}=\rho_{ij}$ by taking a first base avoiding all three. Thus $\rho_{ih}=\zeta_i/\zeta_h$ for plane phases $\zeta_i$. Connectivity again gives the three flat powers of $\sum\zeta_i f_i$ up to phases.
+
+\subsection{Three specified sectors}
+For $1\le r\le s\le t$, let $X,Y',W'$ have these half-degrees and singles indices $j,k,l$. The volume vanishes unless $|k-l|\le j\le k+l$. Indeed the numbers of planes matched by singles in slots $12,13,23$ must be $j+k-l,j+l-k,k+l-j$. When $j\ge1$ we claim
+\begin{equation}\label{three}
+ \frac{|[XY'W']|}{D_n(r,s)}
+ \le\left(C\sqrt{\frac{r(k+j)}{sj}}\right)^j\|X\|\|Y'\|\|W'\|
+\end{equation}
+with an absolute $C$.
+
+First let $u_i$ have only singles and empty planes, with indices $j_i=j,k,l$. Put $p_d=\omega^d/d!$, zero for negative $d$. For fractions $a_i>0$ summing to one,
+\[
+ |[p_{n-j-k-l}u_1u_2u_3]|
+ \prod_i(a_i/(1-a_i))^{j_i/2}\le\prod_i\|u_i\|.
+\]
+Indeed replace every empty plane in slot $i$ by $\sqrt{1-a_i}+\sqrt{a_i} f_h$ and use \eqref{many}. The replacements are isometries by the distinct single patterns. In the normalized volume a plane without singles sums to $\sum a_i=1$, and a single contributes $(a_i/(1-a_i))^{1/4}$ with the original wedge signs. Choose $a_1=j/(2(k+j))$ and $a_2=a_3=(1-a_1)/2$. Since $k+l\le 2k+j$ and $\log((1+a)/(1-a))\le3a$ on $[0,1/2]$, the inverse weight is at most $(C\sqrt{(k+j)/j})^j$.
+
+Color planes independently with two equally probable colors and let $D'$ be the first color. Retain matches $12$ only inside $D'$ and matches $13$ only outside. For each term let $F_i,S_i$ be its full and single plane sets. Define three labels, using the empty planes of $W'$ for the third,
+\[
+ P=F_X,\qquad A=F_{Y'}\cup(S_{Y'}\cap D'),\qquad
+ B=(F_{W'}\cup S_{W'})^c\cup(S_{W'}\cap D').
+\]
+Require also $|A|\le s+j$. Given the forced colors, $|A|$ has law $s-k+(j+k-l)+\operatorname{Bin}(k+l-j,1/2)$ of mean $\le s+j$. Thus the retention probability for every contributing term is $4^{-j}\Pr(\operatorname{Bin}(k+l-j,1/2)\le l)\ge4^{-j}/2$ by symmetry, since $k-l\le j$.
+
+For each retained contribution $B=P\sqcup A$. Group the three inputs by their labels and strip their full planes, to obtain pure-single forms $u_P,v_A,w_B$. In all slots keep the actual single coordinates and coefficients, including any signs already present in $W'$. The third label changes neither coordinates nor coefficients. This preserves the sum of squared norms in each slot since the full sets are recovered as $P,A\setminus S_{Y'},(B\cup S_{W'})^c$. For fixed $P,A,B$ with $B=P\sqcup A$, the scalar is exactly the pure-single volume above subject to the color rules. Indeed on a plane with no singles exactly one of $P,A,B^c$ is present. A $12$ match places the plane in $A,B$, a $13$ match in neither, and a $23$ match has equal membership in $A,B$ and excludes $P$. Thus no restored full plane overlaps singles. Moving full planes creates no signs. To enforce the colors without increasing the estimate, average over independent uniform fourth roots $\zeta$ per plane, multiplying single coordinates in the three slots by $(\zeta,\bar\zeta,\zeta)$ inside $D'$ and $(\zeta,\zeta,\bar\zeta)$ outside. Exactly the forbidden matches have mean zero.
+
+For fixed $q=|A|$ apply \eqref{paired} to the nonnegative arrays $\|u_P\|,\|v_A\|$ paired against $\|w_B\|$. The cost is $D_n(r-j,q)$ times their three Euclidean norms restricted to sizes $r-j,q,r-j+q$. For $a=r-j$ the consecutive ratio of $D_n(a,q)^2$ is
+$(a+q+1)(n-a-q)/((q+1)(n-q))$, at least one for $q<s$ and at most two for $q\ge s$. Also
+\[
+ \frac{D_n(r-j,s)^2}{D_n(r,s)^2}
+ =\prod_{i=0}^{j-1}\frac{(r-i)(n-r+i+1)}{(r+s-i)(t+i+1)}
+ \le (3r/s)^j .
+\]
+Hence the cost for $q\le s+j$ is at most $(6r/s)^{j/2}D_n(r,s)$. Sum by Cauchy--Schwarz on the last two arrays over $q$, average over colors, and divide by the retention probability. Together with the pure-single estimate this proves \eqref{three}.
+
+\section{Repeated multiplication by a diffuse two-form}\label{strings}
+In this local argument the ambient space is $V_N=\C^{2N}$, the sum of the $N$ planes under consideration. All multiplications, removals and orthogonality conditions are taken in its exterior algebra. For a unit two-form $v$ on $V_N$, put $\kappa_p=p(N-p+1)/N$ and $A_p=L_v/\sqrt{\kappa_{p+1}}$ on degree $2p$, $0\le p<N$. Write $A_{p,k}=A_{p+k-1}\cdots A_p$ and use the identity for $k=0$. These maps are contractions by \eqref{affine}. Let $c_j^2=e_j/e_j^\circ$ in this dimension. Since $\|v^j\|=j!\sqrt{e_j}$ and $\prod_{i=1}^k\kappa_{p+i}=(p+k)!(N-p)!/(p!(N-p-k)!N^k)$,
+\begin{equation}\label{string}
+ A_{p,k}=c_k L_{Q_k(v)}/D_N(k,p),\qquad
+ A_{p,k}Q_p(v)=(c_{p+k}/c_p)Q_{p+k}(v)
+\end{equation}
+whenever the indicated powers exist.
+
+\paragraph{The second singular value.}
+For $N\ge2$, $0\le p<N$, and $u\in\bigwedge^{2p} V_N$ with $u\perp v^p$ we have
+\[
+ \|L_v u\|^2\le \frac{p(N-p)}{N-1}\|u\|^2.
+\]
+At $p=0$ the input is zero. Otherwise normalize $u$, and put $z=\iota_v u\perp v^{p-1}$. By induction $\|z\|^4=|\la u,L_v z\ra|^2\le (p-1)(N-p+1)\|z\|^2/(N-1)$. With $a=\la u,\widehat H u\ra/2$ in the frame of $v$, \eqref{affine} and the commutator give
+\[
+ \|L_vu\|^2\le 1-2a+(N-p+1)\min(a,(p-1)/(N-1)).
+\]
+The maximum occurs at the breakpoint, as claimed. This complex argument works also for vanishing powers. The subspace has codimension at most one, so the second squared singular value of $A_p$ is at most $Np/((N-1)(p+1))$. Taking the second exterior power of the maps between Hilbert spaces of forms gives, for $p+k>0$,
+\[
+ \|\bigwedge\nolimits^2 A_{p,k}\|^2\le
+ B_N(p,k):=(N/(N-1))^k\,p/(p+k).
+\]
+Indeed its norm for one step is the product of the leading two singular values by a singular vector basis. If $c_p,c_{p+k}=1+o(1)$ and $e=Q_p(v)$, $T=A_{p,k}$, then $a'=\|Te\|^2=1-o(1)$. For unit $g\perp e$, positivity of $I-T^*T$ gives $|\la Tg,Te\ra|^2\le1-a'$. The squared area of $Tg,Te$ is $a'\|Tg\|^2-|\la Tg,Te\ra|^2$, so
+\begin{equation}\label{trans}
+ \|Tg\|^2\le B_N(p,k)+o(1),\qquad |\la Tg,Te\ra|=o(1)
+\end{equation}
+uniformly, since $k\le N$.
+
+Return to $n$ planes, the optimized diffuse $v$ and $m=r+s$. In this and the next section use $x=x_1$, $y=x_2$, $z=J^{-1}x_3$, so the volume is $\la z,xy\ra$. Put $D=D_n(r,s)$. Choose phases so $x=Q_r(v)+o(1)$ and $\la z,xy\ra=\rho D$. By the definition of the actual maximum, arbitrary inputs in these degrees satisfy
+\begin{equation}\label{actual}
+ |\la Z,XY'\ra|\le\rho D\|X\|\|Y'\|\|Z\|.
+\end{equation}
+The volume version allows all permutations. By \eqref{near} and \eqref{actual},
+$|\la z,Q_r(v)y\ra|/D\to1$.
+
+\paragraph{Comparable sizes.}
+If $r/s\ge\delta>0$, then $m=O_\delta(r)$, so $c_r,c_s,c_m\to1$ by \eqref{subset}. Also
+\[
+ \log B_n(s,r)\le r/n-r/(r+s)+o(1)
+ \le-\delta/6+o(1)
+\]
+since $n\ge r+2s$. By \eqref{string}, $|\la z,A_{s,r}y\ra|\to1$. Resolve $y$ along $Q_s(v)$ and perpendicular to it. By \eqref{trans} the perpendicular component tends to zero. Applying \eqref{string} again shows, up to phases,
+\begin{equation}\label{partners}
+ y=Q_s(v)+o(1),\qquad z=Q_m(v)+o(1).
+\end{equation}
+
+\paragraph{Two singles perpendicular to the tangent.}
+Let $E$ have half-degree $r$, exactly two singles and $E\perp T_r(v)$. For $k=s$ when $r/s\ge\delta$, or $k=Kr$ with $K$ a fixed positive integer when $r/s\to0$, we have
+\begin{equation}\label{deflate}
+ \frac{\|Q_k(v)E\|^2}{D_n(k,r)^2}
+ \le(1+o(1))\frac{r(n-k-r)}{(r+k)(n-r)}
+ \left(B_{n-2}(r-1,k)+o(1)\right)\|E\|^2 .
+\end{equation}
+Fix a pattern on planes $i,h$ and strip its singles. Here the local space $V_{n-2}$ is the orthogonal sum of the remaining planes. The remaining input is perpendicular to the $(r-1)$-st power of the normalized restriction of $v$ to the other planes, by testing against $v^{r-1}$ times that single-coordinate wedge. Only the avoiding part of $Q_k(v)$ acts. It is the corresponding normalized power times the square root of \eqref{avoid}. Apply \eqref{string} and \eqref{trans} there, with $p=r-1$. All three $c$ factors tend uniformly to one by the deletion argument for \eqref{avoid}. The ratio of squared constants is
+\[
+ \frac{D_{n-2}(k,r-1)^2}{D_n(k,r)^2}
+ =\frac{r(n-k-r)n(n-1)}{(r+k)(n-r)(n-k)(n-k-1)} .
+\]
+Sum over orthogonal outputs. At $k=s$, $B_{n-2}(r-1,s)\le e^{1/2+o(1)}/2$ since $s\le n/2$ and $r\le s$. At $k=Kr$ in the other regime both main factors tend to $1/(K+1)$.
+
+\paragraph{Extending a short interval of near equality.}
+Suppose $r/s\to0$, fix $K$ as above and write $q=Kr$, $Q=Q_q(v)$. We claim there exist unit $y',z'$ of half-degrees $s-q,m+q$ such that
+\begin{equation}\label{extend}
+ y=Qy'/D_n(q,s-q)+o_K(1),\qquad
+ z=\iota_Q z'/D_n(q,m)+o_K(1).
+\end{equation}
+For unit $u$ at $s-q\le p\le m+q$ put
+$F_+=\kappa_{p+1}-\|L_vu\|^2$, $F_-=\kappa_p-\|\iota_vu\|^2$.
+By \eqref{affine} and complementation, with $a$ as above,
+\[
+ F_-\ge(p-1)(a-p/n),\quad F_+\ge(n-p-1)(p/n-a),
+ \quad F_+-F_-=2(a-p/n).
+\]
+Thus $(n-p-1)F_-/(n-p+1)\le F_+\le (p+1)F_-/(p-1)$. Since $p,n-p\ge s/2$, the normalized losses $1-\|A_pu\|^2$ and $1-\|A_{p-1}^*u\|^2$ each bound the other up to $1+C/s$. A normalized step by a contraction $A$ has reverse loss at most the step loss because $\|A^*Au\|\ge\|Au\|^2$.
+
+By \eqref{string}, $|\la z,A_{s,r}y\ra|\to1$. Normalize after each step from $y$ to half-degree $m$. The sum of step losses is at most $-\log\|A_{s,r}y\|^2=o(1)$. At some index $a_0$ the forward loss is $o(1/r)$, hence so is the backward loss. Extend from there in both directions using normalized steps and adjoints down to $s-q$ and up to $m+q$. Every step loss stays $o_K(1/r)$ since the factor is at most $(1+C/s)^{(K+1)r}$. This ensures nonzero denominators and all partial products of norms tend to one.
+
+For clarity, let $u$ be the chosen intermediate state, $B=A_{s,a_0-s}$. Then $u=By/\|By\|$ and the descending state $v_s=B^*u/\|B^*u\|$ has overlap tending to one with $y$. With $U=A_{s-q,q}$ the lower endpoint is $y'=U^*v_s/\|U^*v_s\|$, so $Uy'=v_s+o_K(1)$ by contractivity and the overlap. At the upper end the state at $m$ is within $o(1)$ of $z$ up to phase. The same overlap argument for $A_{m,q}$ gives an endpoint $z'$ with $A_{m,q}^*z'=z+o_K(1)$ after adjusting phase. Since $c_q\to1$, \eqref{string} proves \eqref{extend}. No approximation of $c_s$ or $c_m$ is needed here.
+
+\section{Excluding a nonpaired maximum}\label{rigidity}
+We prove Theorem~\ref{yang}. Suppose along a sequence with $r\to\infty$ in the stated range we have maximizers failing its conclusion. Work in the frame of the optimized $v$. The norm of the off-paired part of $x$ tends to zero by Section~\ref{return}. If this part is zero, \eqref{paired}, $\rho\ge1$ and its equality argument give the conclusion. Pass to a subsequence on which it is always nonzero and either $r/s\ge\delta>0$ or $r/s\to0$.
+
+\subsection{Comparable sizes}
+In each volume slot write $x_i=P_i+E_i$, where $P_i$ is paired and $E_i$ is orthogonal to the paired subspace. Define
+\[
+ h_i=\|E_i\|,\qquad a_{ij}=\sqrt{r_i r_j/((n-r_i)(n-r_j))}.
+\] By \eqref{partners} all $h_i=o(1)$, and the paired parts approach $Q_r(v),Q_s(v),JQ_m(v)$ up to phases. We claim
+\begin{equation}\label{quadratic}
+ |[E_i E_j P_k]|/D\le (b_{ij}+o(1))h_i h_j,\qquad
+ b_{12}=a_{12},\quad b_{23}=a_{23},\quad b_{13}=\gamma a_{13},
+\end{equation}
+where $\gamma=\max(\sqrt{e^{1/2}/2},\sqrt{3/4})<1$. Replacing $P_k$ by its reference costs $o(h_i h_j)$ by \eqref{actual}.
+
+For a paired reference $R$ of half-degree $c$ and two partners of half-degrees $a,b$, complementary single patterns must match. By \eqref{block} the squared relative cost on index $d\ge1$ is bounded by
+\[
+ H_c(d)\max_{|S|=2d}\|R_{\bar S}\|^2,\qquad
+ H_c(d)=Y(c,a-d,b-d)/Y(c,a,b).
+\]
+Both factors are nonincreasing, using \eqref{decrement}. For $d=1$,
+\[
+ H_c(1)=\frac{ab\,n(n-1)}{(c+a)(c+b)(a+b)(a+b-1)}.
+\]
+Multiplying by the flat avoidance probability $(n-c)(n-c-1)/(n(n-1))$ gives $ab/((n-a)(n-b))$. For $Q_r,Q_s$ use \eqref{avoid}. For $JQ_m$, avoidance is joint inclusion in $Q_m$ and is at most $\pi_i\pi_h$ by nonpositive covariance. By \eqref{incl} this is at most $(m/n)^2+o(1)$ uniformly. The difference $(m/n)^2-m(m-1)/(n(n-1))=m(n-m)/(n^2(n-1))$ is $O(1/n)$. This additive control suffices since $H_c(1)\le1$. For the improved $13$ estimate when $d=1$ apply \eqref{deflate} with $k=s$ and \eqref{tangent}. When $d\ge2$ the second decrement at $(s,r-1,t-1)$ is at most $1-s/(2(s+r-1))\le3/4$. Sum using orthogonality and Cauchy--Schwarz to obtain \eqref{quadratic}.
+
+Let $A,B$ be symmetric with zero diagonal and respective entries $a_{ij},b_{ij}$. Then $A$ fixes the vector with entries $\sqrt{r_i(n-r_i)}$, and its spectral radius is one by conjugating to a row stochastic matrix. Also $a_{13}^2\ge r/(2(r+s))$, $a_{23}^2\ge1/4$. Thus in every limit the positive edges of $B$ connect all three vertices. A unit top eigenvector may be taken nonnegative by the variational principle and must then be positive by connectivity. Testing it against the limiting $A$ strictly increases its quotient. By compactness $\lambda_{\max}(B)\le1-\beta$ with $\beta>0$ depending only on $\delta$.
+
+Terms with just one off-paired input vanish. Use \eqref{paired} on the paired term, \eqref{quadratic} on the quadratic terms and \eqref{actual} on the cubic term. With $H=\sum h_i^2>0$,
+\[
+ 1\le\rho\le1-H/2+O(H^2)+(1-\beta+o(1))H/2+\rho H^{3/2}.
+\]
+This contradicts $H\to0$ and \eqref{near}.
+
+\subsection{Separated sizes}
+Put $\lambda=r/s\to0$ and write $x=a X+E$ with $X$ unit paired, $E$ off-paired, $h=\|E\|>0$, $a=\sqrt{1-h^2}$. Define $\Delta=1-\Re\la z,Xy\ra/D\ge0$ by \eqref{paired}. Since $\rho\ge1$ and $|\la z,Ey\ra|\le\rho D h$, we have $\Delta\to0$ and
+\begin{equation}\label{need}
+ h^2/2+a\Delta\le 1-a+a\Delta\le |\la z,Ey\ra|/D.
+\end{equation}
+Use subscripts $E_j,y_k,z_l$ for singles indices, extending absent blocks by zero. Put $w_k=\min(1,\lambda k)$. By \eqref{block}--\eqref{decrement} multiplication by $X$ divided by $D$ on index $k$ has norm at most $\exp(-\lambda k/8)\le1-c w_k$ for an absolute $c>0$. Pairing these blocks and bounding twice a product by the sum of squares gives
+\begin{equation}\label{weightedloss}
+ \begin{aligned}
+ 2\Delta&\ge\sum_k (1-e^{-\lambda k/8})(\|y_k\|^2+\|z_k\|^2)\\
+ &\ge c\sum_k w_k(\|y_k\|^2+\|z_k\|^2).
+ \end{aligned}
+\end{equation}
+If $\Delta=0$, both are paired, contradicting \eqref{need}. We show the right side of \eqref{need} is $o(h\sqrt\Delta)$.
+
+Set $\eta=\Delta^{1/4}+\sqrt\lambda$, $L=\lfloor\eta/\lambda\rfloor$. Then $\eta/2\le\lambda L\le\eta$ eventually. In the region $k,l>L$, apply \eqref{actual} to the two whole tails. By \eqref{weightedloss} the result after division by $D$ is $O(\rho h\Delta/\eta)=o(h\sqrt\Delta)$.
+For $\min(k,l)\le L$, \eqref{three} with the last slot complemented gives zero unless $|k-l|\le j\le k+l$, and otherwise
+\begin{equation}\label{shiftcost}
+ |\la z_l,E_j y_k\ra|/D
+ \le \left(C\sqrt{\lambda(k+j)/j}\right)^j\|E_j\|\|y_k\|\|z_l\|.
+\end{equation}
+Since $k\le L+j$ each factor is at most $\xi=C\sqrt{\eta+2\lambda}\to0$. One factor is also bounded by $C'(\sqrt{w_k}+\sqrt{w_l})$ using $(k+j)/j\le2(k+l)$, or $\xi\le1$ if a weight saturates. For each offset $l-k$, the sum of $(\sqrt{w_k}+\sqrt{w_l})\|y_k\|\|z_l\|$ is $O(\sqrt\Delta)$ by Cauchy--Schwarz. Hence the $j\ge2$ terms cost
+\[
+ O(h\sqrt\Delta)\sum_{j\ge2}(2j+1)\xi^{j-1}=o(h\sqrt\Delta).
+\]
+
+It remains to control $j=1$. Fix an arbitrary positive integer $K$, use \eqref{extend} with $q=Kr$, and by \eqref{tangent}, \eqref{deflate} put
+\[
+ \|Q E_1\|\le c_K D_n(q,r)h,\qquad c_K=1/(K+1)+o_K(1).
+\]
+Use the identity
+\begin{equation}\label{cocycle}
+ D_n(i,j)D_n(i+j,k)=D_n(j,k)D_n(i,j+k)
+\end{equation}
+by factorial cancellation for $i+j+k\le n$. For each fixed $K$ we eventually have $(2K+1)r\le s$, so $r+q\le s-q$ and $s-q\ge s/2$.
+
+If $l\ge1$, $|l-k|\le1$, $\min(k,l)\le L$, then $l\le L+1$, $k+1\le3l$ and $w_l=\lambda l$. Replace $y_k$ by $Q y'_k/D_n(q,s-q)$. In \eqref{shiftcost} the coefficient is $O(\sqrt{w_l})$. Let $e_k$ be the replacement error. Since $Q$ preserves patterns, $\sum_k\|e_k\|^2=o_K(1)$ by \eqref{extend}. For each of the three offsets $d=l-k$, the cost of the errors is bounded by
+\[
+ Ch\sum_k\|e_k\|\sqrt{w_{k+d}}\|z_{k+d}\|
+ \le Ch\Big(\sum_k\|e_k\|^2\Big)^{1/2}
+       \Big(\sum_l w_l\|z_l\|^2\Big)^{1/2}=o_K(h\sqrt\Delta),
+\]
+summing over admissible indices. Commute $Q$ past $E_1$. Apply \eqref{three} at $(r+q,s-q,t)$ and cancel the constants by \eqref{cocycle},
+\[
+ D_n(q,r)D_n(q+r,s-q)=D_n(q,s-q)D_n(r,s).
+\] Each resulting term divided by $D$ is bounded by
+\[
+ C\sqrt{\frac{(r+q)(k+1)}{s-q}}\ c_K h\|y'_k\|\|z_l\|
+ \le C'\sqrt{K+1}\sqrt{w_l}\, c_K h\|y'_k\|\|z_l\|.
+\]
+Thus this part costs at most $(C''/\sqrt{K+1}+o_K(1))h\sqrt\Delta$.
+
+If $l=0$ then $k=1$. Replace $z_0$ by $\iota_Q z'_0/D_n(q,m)$, costing $o_K(h\sqrt\Delta)$ by \eqref{shiftcost} and $\lambda\|y_1\|^2\lesssim\Delta$. The scalar becomes $\la z'_0,(Q E_1)y_1\ra/D_n(q,m)$. In volume form the half-degrees are $r+q,s,t-q$. If necessary exchange the last two, preserving singles counts under complementation. The first remains smallest and the other two are at least $s/2$. Apply \eqref{three} with indices $(1,1,0)$ or $(1,0,1)$ and use \eqref{cocycle} in the form
+\[
+ D_n(q,r)D_n(q+r,s)=D_n(q,r+s)D_n(r,s).
+\]
+After division by $D$ the bound is
+\[
+ C\sqrt{(K+1)\lambda}\ c_K h\|y_1\|\|z'_0\|
+ \le (C'/\sqrt{K+1}+o_K(1))h\sqrt\Delta .
+\]
+All leading constants are independent of $K$. Taking the limit superior of the ratio to $h\sqrt\Delta$ first, then sending $K$ to infinity, proves the required little-oh estimate. Since $a\to1$ and $2h\sqrt\Delta\le h^2+\Delta$, this contradicts \eqref{need}.
+
+Both alternatives are impossible. Any failure of the asserted threshold for fixed $C_0$ would supply just such a sequence. This proves Theorem~\ref{yang}, including the common-frame equality statement. \hfill$\square$
+
+\section*{Scope of verification and AI use}
+The proof concerns the even-cut range of Corollary~\ref{b26}. It is an asymptotic existence statement with an exact conclusion. It does not give the full conjecture. The arguments were developed with substantial use of OpenAI models, including Codex, in an iterative research workflow. AI assistance included literature searches, proposing arguments, checking signs and parameter ranges, and revising proofs. Model-based checks were used on intermediate results, including separate Codex sessions running the model \texttt{gpt-6-astra} through Pharos. Codex reconstructed the proof, drafted the text and checked it against the earlier arguments. Separate AI reviewers examined the manuscript for errors and rechecked the revised arguments. These checks can miss errors. This manuscript has no formal proof certificate or independent human referee report. No numerical experiment is used as a premise.
+
+\begin{thebibliography}{9}
+\bibitem{yang} C.~N. Yang, \emph{Concept of off-diagonal long-range order and the quantum phases of liquid He and of superconductors}, Rev. Mod. Phys. \textbf{34} (1962), 694--704. \href{https://doi.org/10.1103/RevModPhys.34.694}{doi:10.1103/RevModPhys.34.694}.
+\bibitem{reuvers} R.~Reuvers, \emph{An algorithm to explore entanglement in small systems}, \href{https://arxiv.org/abs/1711.07943}{arXiv:1711.07943}.
+\bibitem{b26} Open Quantum Problems, \href{https://openquantumproblems.com/p/B26}{B26, Yang's conjecture on the largest eigenvalue of fermionic reduced density matrices}.
+\bibitem{luo} Z.~Luo, \emph{On maximum norm of exterior product and a conjecture of C.~N. Yang}, \href{https://arxiv.org/abs/1409.3931}{arXiv:1409.3931}.
+\bibitem{finetti} R.~Reuvers, \emph{A quantitative de Finetti theorem for fermion pairs}, \href{https://arxiv.org/abs/2612.22877v1}{arXiv:2612.22877v1}.
+\bibitem{stencil} X.~Zhang and Z.~Cui, \emph{An exact Yang pairing bound at threshold two in every cut order}, \href{https://github.com/DelicateNorman/pc-90157/blob/f7add6c2b58acf867a8b34a35094869de9684c9b/stencil.md}{Physics Commons PC-90157, manuscript at revision f7add6c}.
+\bibitem{kuprel} B.~Kuprel, \emph{A bound at every size}, in \emph{Sharp bounds for fermionic reduced density matrices}, \href{https://github.com/Kuprel/oqm-b26/blob/a217db4d8600002361676c1fa807b57dbf223470/proofs/UNIFORM.md}{revision a217db4}.
+\bibitem{nie} Z.~Nie, \emph{Sharp cuts and a power saving for Yang's eigenvalue conjecture}, \href{https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/v6.0}{version 6.0, 27 December 2026}.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this preprint, please cite Tianrun Zhao and Nengkun Yu, version 1."
+title: "Sharp Yang bounds for growing even fermionic cuts"
+authors:
+  - family-names: Zhao
+    given-names: Tianrun
+  - family-names: Yu
+    given-names: Nengkun
+version: "1"
+date-released: 2026-12-30
+url: "https://github.com/trzstony/yang-even-cuts/releases/tag/v1"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Zhao
+      given-names: Tianrun
+    - family-names: Yu
+      given-names: Nengkun
+  title: "Sharp Yang bounds for growing even fermionic cuts"
+  year: 2026
+  version: "1"
+  url: "https://github.com/trzstony/yang-even-cuts/releases/tag/v1"
+  notes: "Preprint v1, 30 December 2026"
