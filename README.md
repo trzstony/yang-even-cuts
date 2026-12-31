@@ -1,6 +1,6 @@
 # Sharp Yang bounds for growing even fermionic cuts
 
-Preprint v1 · 30 December 2026
+Preprint v2 · 31 December 2026
 
 [Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
 
@@ -19,6 +19,11 @@ $$
 Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex exterior-product inequality and its common-frame equality condition. Corollary 1.2 gives the density-matrix statement, using $h$ for the half-particle number denoted by $n$ here.
 
 There is no upper bound on $t$. In particular the proof covers the case where the cut size, the remaining particle count and the number of holes are all at least a fixed positive fraction of the orbital dimension, for all sufficiently large even sizes. This is partial progress. The argument gives no numerical cutoff, no odd-cut result and no classification of mixed maximizers.
+
+## Revision history
+
+- **[v2](https://github.com/trzstony/yang-even-cuts/releases/tag/v2) · 31 December 2026.** Section 1 now explains which estimates adapt [Zirun Nie’s version 6.0](https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/paper.tex). It describes the one-body exponential moment, the rotation of multiple copies, the choice of a critical pair and the estimates for singly occupied planes. It also cites [Bero Roos’s subset convolution inequality](https://arxiv.org/abs/1906.06176v2). The theorem statements and proofs are unchanged.
+- **[v1](https://github.com/trzstony/yang-even-cuts/releases/tag/v1) · 30 December 2026.** Original preprint submitted as [partial progress on B26](https://github.com/jpbruneton/open_quantum_problems/issues/244).
 
 ## Research materials for exploring Yang’s conjecture
 
@@ -57,4 +62,4 @@ The output is a 33-page PDF. The bibliography is embedded in the standalone LaTe
 
 ## Citation
 
-Tianrun Zhao and Nengkun Yu. *Sharp Yang bounds for growing even fermionic cuts*. Preprint, version 1, 30 December 2026. [Versioned release](https://github.com/trzstony/yang-even-cuts/releases/tag/v1).
+Tianrun Zhao and Nengkun Yu. *Sharp Yang bounds for growing even fermionic cuts*. Preprint, version 2, 31 December 2026. [Versioned release](https://github.com/trzstony/yang-even-cuts/releases/tag/v2).

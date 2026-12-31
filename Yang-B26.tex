@@ -40,7 +40,7 @@
 \title{\color{ink}Sharp Yang bounds for growing even fermionic cuts\\[4pt]
 \large The range in which the middle half-degree grows at most quadratically in the smallest}
 \author{Tianrun Zhao and Nengkun Yu}
-\date{Preprint v1 \enspace$\cdot$\enspace 30 December 2026}
+\date{Preprint v2 \enspace$\cdot$\enspace 31 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -90,7 +90,12 @@ Yang's two-particle theorem \cite{yang} motivates the general question in \cite[
 \]
 Nie \cite[Theorem 1.1]{nie} gives an explicit cubic sufficient condition in the even case and also treats other parities. Those conditions allow the first degree to stay fixed. Here the smallest half-degree must be large, the middle one can range from $r$ to $C_0r^2$, and the largest one has no upper restriction.
 
-The entropy estimate $F\le W$ below occurs in Kuprel \cite[Theorem A]{kuprel}. For proportional cuts Nie \cite[Theorem 36.1]{nie} obtains an upper bound $O_\eta(M^{49/200})$ times the paired value, including parities outside this paper. Several ideas bear comparison with that work, in particular rotations of multiple copies, the selection of quadratic observables and the use of a critical pair function to control unpaired components. We prove the estimates we use, including the weighted version for sums of degrees. In the even proportional case the present conclusion gives the paired value exactly. For $K,N-K,M-N\ge\eta M$ with fixed $\eta>0$, the hypotheses eventually hold since $r\ge\eta M/2$ and $s\le M/2$. We give no specific finite cutoff, no result for odd cuts in this paper, and no classification of mixed maximizers.
+The entropy estimate $F\le W$ below occurs in Kuprel \cite[Theorem A]{kuprel}. For proportional cuts Nie \cite[Theorem 36.1]{nie} obtains an upper bound $O_\eta(M^{49/200})$ times the paired value, including parities outside this paper. In the even proportional case the present conclusion gives the paired value exactly. For $K,N-K,M-N\ge\eta M$ with fixed $\eta>0$, the hypotheses eventually hold since $r\ge\eta M/2$ and $s\le M/2$. We give no specific finite cutoff, no result for odd cuts in this paper, and no classification of mixed maximizers.
+
+\paragraph{Relation to Nie's version 6.0.}
+Our one-body estimate \eqref{onetest} adapts Nie's exponential moment bound at a maximizing triple \cite[\S36.1]{nie}. We keep the dependence on the degree ratios explicit so that the estimate applies outside the proportional regime. Section~\ref{window} uses Nie's Clifford coefficients and many-copy rotation method \cite[\S\S36.2 and 36.5]{nie}. Nie bounds the overlap of the entire rotated product with the input. In \eqref{manyret} we estimate the probability of projecting the first output onto a prescribed vector, which gives a product of bounds at different angles. Our use of quadratic observables in Sections~\ref{concentration}--\ref{wick} is related to Nie's simultaneous measurements and state selection \cite[\S\S36.7--36.8]{nie}. Here we obtain concentration at the original maximum and use it in an induction on the degree of Wick products.
+
+The stationarity argument in Section~\ref{best} adapts Nie's critical-pair argument \cite[\S7]{nie}. For a unit two-form $g$, Nie maximizes the absolute overlap with $g^k/\sqrt{k!}$. We maximize the absolute overlap with the normalized power $Q_k(g)=g^k/\|g^k\|$ whenever $g^k\ne0$. Section~\ref{sectors} adapts the paired equality argument and the decomposition by singly occupied planes from \cite[\S8]{nie}. For two paired inputs the bound is Roos's subset convolution inequality \cite[Theorem 4.1]{roos} applied to the coefficient magnitudes. We use the loss on each single-occupancy pattern in \eqref{weightedloss}, following Nie's estimate for the cost of singletons. We give proofs of all these estimates here.
 
 \paragraph{Plan.}
 We first prove weighted bounds and an intermediate-order lower bound on the middle marginal. The next task is to rule out such a large marginal in the absence of a common pair direction. To see the scale of the argument, let $R_i=r_i(1-r_i/n)$ and let $\iota_w$ be the adjoint of multiplication by $w$. The first conclusion, in Section~\ref{mode}, is the existence of a unit two-form $w$ for which $\|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})$ simultaneously at a maximum. This controls a two-particle observable. The exact proof also needs a norm approximation to $x_1$. Shifting the three degrees and applying an inverse estimate to an inhomogeneous volume functional bridges that gap. The last step uses stationarity and an estimate on the part transverse to the manifold of powers. All estimates are along arbitrary sequences in the stated range. Implicit constants may depend on $C_0$ and on any additional parameters explicitly fixed in a lemma. In particular they are uniform in $t$. Sections~\ref{weight}--\ref{mode} show where the restriction on $s$ suffices. The comparison in Section~\ref{transport} uses this range also for finitely many neighboring triples with an enlarged constant. Sections~\ref{inverse}--\ref{rigidity} require no further bound on $s/r^2$.
@@ -1095,7 +1100,8 @@ The proof concerns the even-cut range of Corollary~\ref{b26}. It is an asymptoti
 \bibitem{finetti} R.~Reuvers, \emph{A quantitative de Finetti theorem for fermion pairs}, \href{https://arxiv.org/abs/2612.22877v1}{arXiv:2612.22877v1}.
 \bibitem{stencil} X.~Zhang and Z.~Cui, \emph{An exact Yang pairing bound at threshold two in every cut order}, \href{https://github.com/DelicateNorman/pc-90157/blob/f7add6c2b58acf867a8b34a35094869de9684c9b/stencil.md}{Physics Commons PC-90157, manuscript at revision f7add6c}.
 \bibitem{kuprel} B.~Kuprel, \emph{A bound at every size}, in \emph{Sharp bounds for fermionic reduced density matrices}, \href{https://github.com/Kuprel/oqm-b26/blob/a217db4d8600002361676c1fa807b57dbf223470/proofs/UNIFORM.md}{revision a217db4}.
-\bibitem{nie} Z.~Nie, \emph{Sharp cuts and a power saving for Yang's eigenvalue conjecture}, \href{https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/v6.0}{version 6.0, 27 December 2026}.
+\bibitem{nie} Z.~Nie, \emph{Sharp cuts and a power saving for Yang's eigenvalue conjecture}, \href{https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/paper.tex}{version 6.0, 27 December 2026}.
+\bibitem{roos} B.~Roos, \emph{New inequalities for permanents and hafnians and some generalizations}, preprint, \href{https://arxiv.org/abs/1906.06176v2}{arXiv:1906.06176v2}, 10 May 2020.
 \end{thebibliography}
 
 \end{document}
