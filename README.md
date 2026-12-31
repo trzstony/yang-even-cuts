@@ -1,6 +1,6 @@
 # Sharp Yang bounds for growing even fermionic cuts
 
-Preprint v2 · 31 December 2026
+Preprint v3 · 31 December 2026
 
 [Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
 
@@ -8,7 +8,7 @@ Preprint v2 · 31 December 2026
 
 ## Result
 
-The manuscript gives a proof of the exact Yang bound for a family of growing even cuts. In a complex one-particle space of dimension $M=2m$, put $N=2n$ and $K=2k$ with $2\le k<n<m$. Sort $(k,n-k,m-n)$ as $r\le s\le t$. Fix any $C>0$. If $r$ is sufficiently large depending on $C$ and $s\le Cr^2$, then for every density operator on the $N$-fermion space,
+The manuscript gives a proof of the exact Yang bound for a family of growing even cuts. In a complex one-particle space of dimension $M=2m$, put $N=2n$ and $K=2k$ with $2\le k<n<m$. Sort $(k,n-k,m-n)$ as $r\le s\le t$. There is an absolute threshold $r_0$ such that whenever $r\ge r_0$, for every density operator on the $N$-fermion space,
 
 $$
 \lambda_{\max}(\gamma_\rho^{(K)})
@@ -18,10 +18,13 @@ $$
 
 Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex exterior-product inequality and its common-frame equality condition. Corollary 1.2 gives the density-matrix statement, using $h$ for the half-particle number denoted by $n$ here.
 
-There is no upper bound on $t$. In particular the proof covers the case where the cut size, the remaining particle count and the number of holes are all at least a fixed positive fraction of the orbital dimension, for all sufficiently large even sizes. This is partial progress. The argument gives no numerical cutoff, no odd-cut result and no classification of mixed maximizers.
+**Version 3 removes the restriction $s\le Cr^2$ from versions 1 and 2.** Both larger half-degrees can grow arbitrarily fast. For example, the theorem now covers $(r,s,t)=(d,d^3,d^3)$ for all sufficiently large $d$. Section 5.2 normalizes the Wick operators before multiplying them, so the error estimates remain uniform in the larger degrees.
+
+This is partial progress on B26. The argument gives no numerical cutoff. It leaves odd cuts and the general bounded-minimum case outside its scope and does not classify mixed maximizers.
 
 ## Revision history
 
+- **[v3](https://github.com/trzstony/yang-even-cuts/releases/tag/v3) · 31 December 2026.** Theorem 1.1 and Corollary 1.2 now require only a sufficiently large minimum half-degree. The main proof changes are in §§5–6.
 - **[v2](https://github.com/trzstony/yang-even-cuts/releases/tag/v2) · 31 December 2026.** Section 1 now explains which estimates adapt [Zirun Nie’s version 6.0](https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/paper.tex). It describes the one-body exponential moment, the rotation of multiple copies, the choice of a critical pair and the estimates for singly occupied planes. It also cites [Bero Roos’s subset convolution inequality](https://arxiv.org/abs/1906.06176v2). The theorem statements and proofs are unchanged.
 - **[v1](https://github.com/trzstony/yang-even-cuts/releases/tag/v1) · 30 December 2026.** Original preprint submitted as [partial progress on B26](https://github.com/jpbruneton/open_quantum_problems/issues/244).
 
@@ -44,7 +47,7 @@ For the numerical arrays and compressed JSON data, see the [full release and ext
 
 ## Review and AI use
 
-OpenAI models were used extensively for literature searches, mathematical discovery, proof development, drafting and error analysis. The broader project used ChatGPT Pro and Codex, including the Danus and Pharos research workflows. Separate Codex sessions running gpt-6-astra through Pharos proposed and checked intermediate arguments. Codex reconstructed the complex proof, checked the translation to B26 and prepared the LaTeX. Eleven separate AI reviewers examined the original manuscript and five fresh AI reviewers checked the revision by section. These reviews can share errors. There is no formal proof certificate or independent human referee report.
+OpenAI models were used extensively for literature searches, mathematical discovery, proof development, drafting and error analysis. The broader project used ChatGPT Pro and Codex, including the Danus and Pharos research workflows. Separate Codex sessions running gpt-6-astra through Pharos proposed and checked intermediate arguments. Codex reconstructed the complex proof, checked the translation to B26 and prepared the LaTeX. AI reviewers examined the earlier manuscript and the revised estimates. These reviews can share errors. There is no formal proof certificate or independent human referee report.
 
 The proof is self-contained and uses no computational certificates. Section 1 gives the normalizations and related work. The main estimates are Proposition 5.1, the neighboring-degree comparison in §7, the inverse estimate in §8 and the two rigidity arguments in §12. Corrections are welcome through repository issues. Please cite the version and the relevant section or equation.
 
@@ -58,8 +61,8 @@ mkdir -p build
 latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build Yang-B26.tex
 ```
 
-The output is a 33-page PDF. The bibliography is embedded in the standalone LaTeX source.
+The output is a 35-page PDF. The bibliography is embedded in the standalone LaTeX source.
 
 ## Citation
 
-Tianrun Zhao and Nengkun Yu. *Sharp Yang bounds for growing even fermionic cuts*. Preprint, version 2, 31 December 2026. [Versioned release](https://github.com/trzstony/yang-even-cuts/releases/tag/v2).
+Tianrun Zhao and Nengkun Yu. *Sharp Yang bounds for growing even fermionic cuts*. Preprint, version 3, 31 December 2026. [Versioned release](https://github.com/trzstony/yang-even-cuts/releases/tag/v3).
