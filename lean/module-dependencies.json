@@ -1,0 +1,5696 @@
+{
+  "YangEvenCuts.ActualConcentrationScale": [
+    "YangEvenCuts.EnvelopeEndpoint",
+    "YangEvenCuts.ConcentrationLemma42"
+  ],
+  "YangEvenCuts.ActualSlotMomentError": [
+    "YangEvenCuts.SlotMomentError",
+    "YangEvenCuts.PhysicalMomentAssembly"
+  ],
+  "YangEvenCuts.AlternatingContraction": [
+    "YangEvenCuts.CopyContractionPowers",
+    "YangEvenCuts.WedgeFockNorm"
+  ],
+  "YangEvenCuts.AlternatingSpace": [
+    "YangEvenCuts.AntisymTensor"
+  ],
+  "YangEvenCuts.AnalyticRankOne": [
+    "YangEvenCuts.AnalyticSandwichBound",
+    "YangEvenCuts.PerturbedEigenline"
+  ],
+  "YangEvenCuts.AnalyticSandwichBound": [
+    "YangEvenCuts.ComplexSpectralSandwich",
+    "YangEvenCuts.ConcentrationStrip"
+  ],
+  "YangEvenCuts.AntisymTensor": [
+    "YangEvenCuts.CoordinateFrame",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.GroupTheory.Perm.Sign"
+  ],
+  "YangEvenCuts.Arithmetic": [
+    "Init.Omega"
+  ],
+  "YangEvenCuts.BandAdjoint": [
+    "YangEvenCuts.BandProjection"
+  ],
+  "YangEvenCuts.BandDCommutator": [
+    "YangEvenCuts.GramSquareRoot",
+    "YangEvenCuts.BandOffDiagonalBoth"
+  ],
+  "YangEvenCuts.BandDDecay": [
+    "YangEvenCuts.BandDCommutator"
+  ],
+  "YangEvenCuts.BandDecayScalar": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "YangEvenCuts.BandOffDiagonal": [
+    "YangEvenCuts.BandProjection",
+    "YangEvenCuts.IteratedNBound",
+    "YangEvenCuts.BandDecayScalar"
+  ],
+  "YangEvenCuts.BandOffDiagonalBoth": [
+    "YangEvenCuts.BandOffDiagonal",
+    "YangEvenCuts.BandAdjoint"
+  ],
+  "YangEvenCuts.BandPartition": [
+    "YangEvenCuts.GramSquareRoot",
+    "Mathlib.Algebra.Order.Floor.Semiring"
+  ],
+  "YangEvenCuts.BandProjection": [
+    "YangEvenCuts.PairSpectralBands",
+    "YangEvenCuts.SpectralBlockIterate"
+  ],
+  "YangEvenCuts.BandSchur": [
+    "YangEvenCuts.BandPartition"
+  ],
+  "YangEvenCuts.BandWordAnalytic": [
+    "YangEvenCuts.BandWordBounds",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint"
+  ],
+  "YangEvenCuts.BandWordBounds": [
+    "YangEvenCuts.PairIterateBound",
+    "Mathlib.Analysis.SpecialFunctions.Exp",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.BlockDiagonalD": [
+    "YangEvenCuts.HessianOperator"
+  ],
+  "YangEvenCuts.BlockFockTensor": [
+    "YangEvenCuts.BlockShuffle",
+    "YangEvenCuts.EvenFockPieces"
+  ],
+  "YangEvenCuts.BlockSetEquiv": [
+    "YangEvenCuts.WeightedWedgeHomogeneous",
+    "Mathlib.Data.Fin.Embedding",
+    "Mathlib.Data.Fin.Tuple.Basic"
+  ],
+  "YangEvenCuts.BlockShuffle": [
+    "YangEvenCuts.BlockSetEquiv"
+  ],
+  "YangEvenCuts.BlockWedgeTensor": [
+    "YangEvenCuts.BlockFockTensor"
+  ],
+  "YangEvenCuts.CommExpSeries": [
+    "Mathlib.Analysis.Normed.Algebra.Exponential",
+    "Mathlib.Analysis.Normed.Operator.Mul"
+  ],
+  "YangEvenCuts.ComplexRotationReturn": [
+    "YangEvenCuts.ExchangeNormReturn"
+  ],
+  "YangEvenCuts.ComplexSpectralSandwich": [
+    "YangEvenCuts.RealComplexification",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+  ],
+  "YangEvenCuts.ComplexificationGap": [
+    "YangEvenCuts.RealComplexification",
+    "YangEvenCuts.PerturbedEigenline"
+  ],
+  "YangEvenCuts.ConcentrationLemma42": [
+    "YangEvenCuts.PhysicalConcentrationEndpoint",
+    "YangEvenCuts.ConcentrationSigmaBounds"
+  ],
+  "YangEvenCuts.ConcentrationMoments": [
+    "Mathlib.Analysis.Complex.Exponential",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ],
+  "YangEvenCuts.ConcentrationScale": [
+    "YangEvenCuts.TransferConstant",
+    "YangEvenCuts.CoshResidualAssembly",
+    "YangEvenCuts.ConcentrationStrip"
+  ],
+  "YangEvenCuts.ConcentrationScaleUpper": [
+    "YangEvenCuts.ConcentrationScale"
+  ],
+  "YangEvenCuts.ConcentrationSigmaBounds": [
+    "YangEvenCuts.ConcentrationScale"
+  ],
+  "YangEvenCuts.ConcentrationStrip": [
+    "Mathlib.Analysis.Complex.Hadamard",
+    "Mathlib.Analysis.Complex.Schwarz"
+  ],
+  "YangEvenCuts.ConjugationResidual": [
+    "YangEvenCuts.WeightedConjugation"
+  ],
+  "YangEvenCuts.ContourResolvent": [
+    "YangEvenCuts.PerturbedEigenline"
+  ],
+  "YangEvenCuts.ContractionErrorScaling": [
+    "YangEvenCuts.NormalizedContraction",
+    "YangEvenCuts.VolumeHessian"
+  ],
+  "YangEvenCuts.CoordinateFrame": [
+    "YangEvenCuts.FlatAttainment"
+  ],
+  "YangEvenCuts.CopyContractionPowers": [
+    "YangEvenCuts.PrimitiveGramIdentity"
+  ],
+  "YangEvenCuts.CoshConjugation": [
+    "YangEvenCuts.ExpBandCommutator",
+    "YangEvenCuts.CoshQuadratic",
+    "YangEvenCuts.CoshScalarBounds",
+    "YangEvenCuts.SpectralDiagAlgebra"
+  ],
+  "YangEvenCuts.CoshQuadratic": [
+    "YangEvenCuts.ExponentialSandwich",
+    "YangEvenCuts.NilpotentComparison",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp"
+  ],
+  "YangEvenCuts.CoshResidualAssembly": [
+    "YangEvenCuts.ConjugationResidual",
+    "YangEvenCuts.OrderedComparisonAssembly",
+    "YangEvenCuts.TwoFormCommutator",
+    "YangEvenCuts.TwoFormNilpotent"
+  ],
+  "YangEvenCuts.CoshScalarBounds": [
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "YangEvenCuts.CreationStartNorm": [
+    "YangEvenCuts.HodgeCreationExp",
+    "YangEvenCuts.RotationAngles"
+  ],
+  "YangEvenCuts.CutFactor": [
+    "YangEvenCuts.CutShuffle"
+  ],
+  "YangEvenCuts.CutShuffle": [
+    "YangEvenCuts.PhysicalTrace",
+    "Mathlib.GroupTheory.Perm.Fin"
+  ],
+  "YangEvenCuts.CutSplits": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.DCommExponential": [
+    "YangEvenCuts.BandDDecay",
+    "YangEvenCuts.GeometricBandSchur"
+  ],
+  "YangEvenCuts.DensitySpectrum": [
+    "YangEvenCuts.MixedDensity",
+    "Mathlib.Analysis.Matrix.Spectrum"
+  ],
+  "YangEvenCuts.DilationScalars": [
+    "YangEvenCuts.TriangleWeights",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.Data.Matrix.Basic"
+  ],
+  "YangEvenCuts.DirectGramAnalyticConcentration": [
+    "YangEvenCuts.HessianDiagonalization",
+    "YangEvenCuts.RealConcentrationAssembly"
+  ],
+  "YangEvenCuts.DoubleHodge": [
+    "YangEvenCuts.HodgeMove",
+    "YangEvenCuts.ComplexRotationReturn"
+  ],
+  "YangEvenCuts.EnvelopeEndpoint": [
+    "YangEvenCuts.EnvelopeMaximum"
+  ],
+  "YangEvenCuts.EnvelopeEntropy": [
+    "YangEvenCuts.EnvelopeTransfer",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "YangEvenCuts.EnvelopeExactConstant": [
+    "YangEvenCuts.EnvelopeFractionWeights"
+  ],
+  "YangEvenCuts.EnvelopeFractionWeights": [
+    "YangEvenCuts.TensorPowerWedge",
+    "YangEvenCuts.EnvelopeEntropy"
+  ],
+  "YangEvenCuts.EnvelopeMaximum": [
+    "YangEvenCuts.EnvelopeTopPairing",
+    "YangEvenCuts.EnvelopeExactConstant",
+    "YangEvenCuts.EnvelopeRatioBound"
+  ],
+  "YangEvenCuts.EnvelopeRatioBound": [
+    "YangEvenCuts.EnvelopeStirling",
+    "YangEvenCuts.EnvelopeTransferMax"
+  ],
+  "YangEvenCuts.EnvelopeStirling": [
+    "YangEvenCuts.EnvelopeTransfer",
+    "YangEvenCuts.Foundations",
+    "Mathlib.Analysis.SpecialFunctions.Stirling",
+    "Mathlib.Analysis.Real.Pi.Bounds"
+  ],
+  "YangEvenCuts.EnvelopeTopPairing": [
+    "YangEvenCuts.EnvelopeFractionWeights",
+    "YangEvenCuts.VolumeTransfer"
+  ],
+  "YangEvenCuts.EnvelopeTransfer": [
+    "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+    "Mathlib.Analysis.Calculus.MeanValue",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "YangEvenCuts.EnvelopeTransferDiscrete": [
+    "YangEvenCuts.EnvelopeTransfer",
+    "YangEvenCuts.TransferConstant"
+  ],
+  "YangEvenCuts.EnvelopeTransferMax": [
+    "YangEvenCuts.EnvelopeTransferDiscrete"
+  ],
+  "YangEvenCuts.EvenFockPieces": [
+    "YangEvenCuts.WedgeFockBilinear"
+  ],
+  "YangEvenCuts.ExchangeContractionSquare": [
+    "YangEvenCuts.ExchangeMaskWeights",
+    "YangEvenCuts.TwoCopyWeightedExpansion"
+  ],
+  "YangEvenCuts.ExchangeGlobalExpansion": [
+    "YangEvenCuts.ExchangeProductExpansion",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset"
+  ],
+  "YangEvenCuts.ExchangeLabelEquiv": [
+    "YangEvenCuts.ExchangeGlobalExpansion"
+  ],
+  "YangEvenCuts.ExchangeLocalWeights": [
+    "YangEvenCuts.TwoCopyExchangeGeneral"
+  ],
+  "YangEvenCuts.ExchangeMaskSign": [
+    "YangEvenCuts.ExchangeMaskWeights"
+  ],
+  "YangEvenCuts.ExchangeMaskWeights": [
+    "YangEvenCuts.ExchangeLabelEquiv",
+    "YangEvenCuts.ExchangeLocalWeights"
+  ],
+  "YangEvenCuts.ExchangeNormReturn": [
+    "YangEvenCuts.ExchangeReindex"
+  ],
+  "YangEvenCuts.ExchangeProductExpansion": [
+    "YangEvenCuts.ExchangeSwapSets"
+  ],
+  "YangEvenCuts.ExchangeReindex": [
+    "YangEvenCuts.ExchangeContractionSquare",
+    "YangEvenCuts.ExchangeMaskSign"
+  ],
+  "YangEvenCuts.ExchangeReturnParity": [
+    "YangEvenCuts.ExchangeShuffleSign",
+    "Mathlib.Data.Nat.Choose.Basic"
+  ],
+  "YangEvenCuts.ExchangeShuffleSign": [
+    "YangEvenCuts.TwoCopyRemovalCoordinates",
+    "YangEvenCuts.GradeFock",
+    "YangEvenCuts.ShuffleAlgebra"
+  ],
+  "YangEvenCuts.ExchangeSwapSets": [
+    "YangEvenCuts.ExchangeReturnParity",
+    "YangEvenCuts.TwoCopyExchangeCoordinates"
+  ],
+  "YangEvenCuts.ExpBandCommutator": [
+    "YangEvenCuts.ExpDuhamel",
+    "YangEvenCuts.DCommExponential"
+  ],
+  "YangEvenCuts.ExpDuhamel": [
+    "YangEvenCuts.ExponentialSandwich"
+  ],
+  "YangEvenCuts.ExpansionInvariants": [
+    "YangEvenCuts.IteratedNExpansion"
+  ],
+  "YangEvenCuts.ExponentialSandwich": [
+    "YangEvenCuts.GramSquareRoot",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+  ],
+  "YangEvenCuts.FlatAttainment": [
+    "YangEvenCuts.PairedPowers"
+  ],
+  "YangEvenCuts.FlatCounting": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.FlatHodgeComplement": [
+    "YangEvenCuts.PublicEndpointExact"
+  ],
+  "YangEvenCuts.FockAdjoint": [
+    "YangEvenCuts.FockCAR"
+  ],
+  "YangEvenCuts.FockCAR": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.FockDiagonalWeight": [
+    "YangEvenCuts.TwoCopyTensor"
+  ],
+  "YangEvenCuts.Foundations": [
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Analysis.Complex.Basic",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "YangEvenCuts.FractionMerge": [
+    "YangEvenCuts.EnvelopeTopPairing"
+  ],
+  "YangEvenCuts.FrameCAR": [
+    "YangEvenCuts.FrameWeights",
+    "YangEvenCuts.PairIterateBound"
+  ],
+  "YangEvenCuts.FrameExteriorAction": [
+    "YangEvenCuts.FrameCAR",
+    "YangEvenCuts.PhysicalCreationWedge",
+    "YangEvenCuts.TwoFormCreation"
+  ],
+  "YangEvenCuts.FrameExteriorAnn": [
+    "YangEvenCuts.FrameExteriorForms"
+  ],
+  "YangEvenCuts.FrameExteriorBasis": [
+    "YangEvenCuts.FrameExteriorAction",
+    "YangEvenCuts.GenericPairCAR",
+    "YangEvenCuts.PhysicalOrderedAnn"
+  ],
+  "YangEvenCuts.FrameExteriorForms": [
+    "YangEvenCuts.FrameExteriorWedge"
+  ],
+  "YangEvenCuts.FrameExteriorMap": [
+    "YangEvenCuts.FrameExteriorSign"
+  ],
+  "YangEvenCuts.FrameExteriorOrthonormal": [
+    "YangEvenCuts.FrameExteriorBasis"
+  ],
+  "YangEvenCuts.FrameExteriorSign": [
+    "YangEvenCuts.FrameExteriorOrthonormal"
+  ],
+  "YangEvenCuts.FrameExteriorVolume": [
+    "YangEvenCuts.FrameExteriorForms",
+    "YangEvenCuts.VolumeTransfer"
+  ],
+  "YangEvenCuts.FrameExteriorWedge": [
+    "YangEvenCuts.FrameExteriorMap",
+    "YangEvenCuts.WedgeFockNorm"
+  ],
+  "YangEvenCuts.FrameMaxPhase": [
+    "YangEvenCuts.FrameExteriorVolume",
+    "YangEvenCuts.MaximumAttainment"
+  ],
+  "YangEvenCuts.FrameOneBodyEigen": [
+    "YangEvenCuts.FrameExteriorBasis",
+    "YangEvenCuts.WickPhysicalDerivative"
+  ],
+  "YangEvenCuts.FrameOneBodyExp": [
+    "YangEvenCuts.FrameOneBodyEigen",
+    "YangEvenCuts.WickOneBodyWeight"
+  ],
+  "YangEvenCuts.FrameOneBodyMax": [
+    "YangEvenCuts.FrameMaxPhase",
+    "YangEvenCuts.FrameOneBodySquareNorm"
+  ],
+  "YangEvenCuts.FrameOneBodyNorm": [
+    "YangEvenCuts.FrameOneBodyTrace",
+    "YangEvenCuts.FrameOneBodyExp",
+    "YangEvenCuts.FrameExteriorForms",
+    "YangEvenCuts.WickStablePhysical",
+    "YangEvenCuts.OneBodyMiddle"
+  ],
+  "YangEvenCuts.FrameOneBodySquareNorm": [
+    "YangEvenCuts.FrameOneBodyNorm"
+  ],
+  "YangEvenCuts.FrameOneBodyTrace": [
+    "YangEvenCuts.FrameOneBodyEigen",
+    "YangEvenCuts.WickDerivativeMatrix"
+  ],
+  "YangEvenCuts.FrameWeights": [
+    "YangEvenCuts.SkewNorm"
+  ],
+  "YangEvenCuts.GenericPairCAR": [
+    "YangEvenCuts.BandWordBounds",
+    "YangEvenCuts.FrameCAR"
+  ],
+  "YangEvenCuts.GenericPairIterate": [
+    "YangEvenCuts.GenericPairCAR"
+  ],
+  "YangEvenCuts.GeometricBandSchur": [
+    "YangEvenCuts.BandSchur",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Data.Nat.Dist"
+  ],
+  "YangEvenCuts.GradeConcentrationMoments": [
+    "YangEvenCuts.GradeGramExpNorm",
+    "YangEvenCuts.RankOneMoments"
+  ],
+  "YangEvenCuts.GradeExponentialWeight": [
+    "YangEvenCuts.WeightedGradeHessian",
+    "YangEvenCuts.RankOneMoments"
+  ],
+  "YangEvenCuts.GradeFock": [
+    "YangEvenCuts.FrameCAR"
+  ],
+  "YangEvenCuts.GradeGramD": [
+    "YangEvenCuts.GradeSpectralInvariant",
+    "YangEvenCuts.GradePowerTransfer"
+  ],
+  "YangEvenCuts.GradeGramExpNorm": [
+    "YangEvenCuts.GradeGramD",
+    "YangEvenCuts.GradeExponentialWeight"
+  ],
+  "YangEvenCuts.GradePowerAdjoint": [
+    "YangEvenCuts.GradePowerTransfer",
+    "YangEvenCuts.TwoFormGradeOperators"
+  ],
+  "YangEvenCuts.GradePowerTransfer": [
+    "YangEvenCuts.VolumeTransfer",
+    "YangEvenCuts.SlotIntertwiner",
+    "YangEvenCuts.VolumeHessian"
+  ],
+  "YangEvenCuts.GradeSpectralInvariant": [
+    "YangEvenCuts.SpectralCommute",
+    "YangEvenCuts.PhysicalOrderTransfer"
+  ],
+  "YangEvenCuts.GradedWedgeAlgebra": [
+    "YangEvenCuts.WedgeConvolution"
+  ],
+  "YangEvenCuts.GramFourthError": [
+    "YangEvenCuts.GramMomentError"
+  ],
+  "YangEvenCuts.GramMomentError": [
+    "YangEvenCuts.RankOneMoments"
+  ],
+  "YangEvenCuts.GramPolarization": [
+    "YangEvenCuts.GramFourthError"
+  ],
+  "YangEvenCuts.GramRayleigh": [
+    "YangEvenCuts.CutSplits",
+    "YangEvenCuts.Statements",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.GramSquareRoot": [
+    "YangEvenCuts.BandProjection"
+  ],
+  "YangEvenCuts.HessianBlocks": [
+    "YangEvenCuts.HessianMaximum",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint"
+  ],
+  "YangEvenCuts.HessianContraction": [
+    "YangEvenCuts.HessianOperator",
+    "YangEvenCuts.VolumeHessian"
+  ],
+  "YangEvenCuts.HessianDiagonalization": [
+    "YangEvenCuts.BlockDiagonalD",
+    "YangEvenCuts.GradeGramExpNorm",
+    "YangEvenCuts.RealSpectralCoordinates"
+  ],
+  "YangEvenCuts.HessianGap": [
+    "YangEvenCuts.HessianBlocks"
+  ],
+  "YangEvenCuts.HessianMaximum": [
+    "Mathlib.Analysis.InnerProductSpace.Basic",
+    "Mathlib.Topology.Order.DenselyOrdered",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FunProp"
+  ],
+  "YangEvenCuts.HessianOperator": [
+    "YangEvenCuts.HessianGap",
+    "Mathlib.Analysis.InnerProductSpace.ProdL2"
+  ],
+  "YangEvenCuts.Hodge": [
+    "YangEvenCuts.WedgeRayleigh"
+  ],
+  "YangEvenCuts.HodgeCreationExp": [
+    "YangEvenCuts.HodgePairCreation"
+  ],
+  "YangEvenCuts.HodgeMove": [
+    "YangEvenCuts.ExchangeShuffleSign",
+    "YangEvenCuts.Hodge"
+  ],
+  "YangEvenCuts.HodgePairCreation": [
+    "YangEvenCuts.DoubleHodge",
+    "YangEvenCuts.TwoCopyExchangeCoordinates"
+  ],
+  "YangEvenCuts.HodgeRotation": [
+    "YangEvenCuts.CreationStartNorm"
+  ],
+  "YangEvenCuts.InverseAttenuation": [
+    "YangEvenCuts.InverseContraction",
+    "YangEvenCuts.InverseDeficitNumeric",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan"
+  ],
+  "YangEvenCuts.InverseBernoulli": [
+    "YangEvenCuts.InversePairedProduct"
+  ],
+  "YangEvenCuts.InverseBernoulliWindow": [
+    "YangEvenCuts.InverseBernoulli",
+    "YangEvenCuts.InverseProductTop"
+  ],
+  "YangEvenCuts.InverseContraction": [
+    "YangEvenCuts.InverseToggleReturn",
+    "YangEvenCuts.InverseDampNumeric"
+  ],
+  "YangEvenCuts.InverseDampNumeric": [
+    "YangEvenCuts.InverseDegreeMean"
+  ],
+  "YangEvenCuts.InverseDampScale": [
+    "YangEvenCuts.InversePreservingOptimizer"
+  ],
+  "YangEvenCuts.InverseDeficitNumeric": [
+    "YangEvenCuts.InverseDampNumeric",
+    "YangEvenCuts.InverseMExpansion"
+  ],
+  "YangEvenCuts.InverseDeficitRate": [
+    "YangEvenCuts.InverseWindowEndpoint"
+  ],
+  "YangEvenCuts.InverseDegreeMean": [
+    "YangEvenCuts.InverseM1",
+    "YangEvenCuts.PhysicalAnnMass",
+    "YangEvenCuts.TransportNormalize"
+  ],
+  "YangEvenCuts.InverseDiffuseFrame": [
+    "YangEvenCuts.InverseTopDiffuse",
+    "YangEvenCuts.InverseWeightedRecovery"
+  ],
+  "YangEvenCuts.InverseDiffuseNumeric": [
+    "YangEvenCuts.InverseProductZBounds"
+  ],
+  "YangEvenCuts.InverseDyadic": [
+    "YangEvenCuts.InversePBounds",
+    "Mathlib.Algebra.Order.Floor.Ring"
+  ],
+  "YangEvenCuts.InverseEvenPhaseFactor": [
+    "YangEvenCuts.InverseToggleSU2",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Arg"
+  ],
+  "YangEvenCuts.InverseEventual": [
+    "YangEvenCuts.InverseFrameExponential",
+    "YangEvenCuts.PairModeIndex"
+  ],
+  "YangEvenCuts.InverseFirstRecovery": [
+    "YangEvenCuts.InverseDeficitRate",
+    "YangEvenCuts.InverseReturnSymmetry",
+    "YangEvenCuts.InverseRecoveryScale"
+  ],
+  "YangEvenCuts.InverseFrameCompact": [
+    "YangEvenCuts.InverseGraphNormalize"
+  ],
+  "YangEvenCuts.InverseFrameExponential": [
+    "YangEvenCuts.InversePairedExponential",
+    "YangEvenCuts.InverseDiffuseFrame"
+  ],
+  "YangEvenCuts.InverseFreshBand": [
+    "YangEvenCuts.MajoranaSmallAngleIndices"
+  ],
+  "YangEvenCuts.InverseFreshProduct": [
+    "YangEvenCuts.MajoranaRepeatBound"
+  ],
+  "YangEvenCuts.InverseGaugeParity": [
+    "YangEvenCuts.PhysicalRotationReturn",
+    "YangEvenCuts.ComplexRotationReturn"
+  ],
+  "YangEvenCuts.InverseGram": [
+    "YangEvenCuts.InverseMode",
+    "YangEvenCuts.FrameOneBodyEigen"
+  ],
+  "YangEvenCuts.InverseGraphDegreeTwo": [
+    "YangEvenCuts.InverseVacuumGraph"
+  ],
+  "YangEvenCuts.InverseGraphForm": [
+    "YangEvenCuts.InverseGraphDegreeTwo",
+    "YangEvenCuts.SkewFrame"
+  ],
+  "YangEvenCuts.InverseGraphFrame": [
+    "YangEvenCuts.InverseGraphForm"
+  ],
+  "YangEvenCuts.InverseGraphNormal": [
+    "YangEvenCuts.InverseGraphFrame",
+    "YangEvenCuts.InverseVacuumGraph",
+    "YangEvenCuts.InverseGroupParity"
+  ],
+  "YangEvenCuts.InverseGraphNormalize": [
+    "YangEvenCuts.InverseGraphProduct"
+  ],
+  "YangEvenCuts.InverseGraphPairRows": [
+    "YangEvenCuts.InverseGraphNormal",
+    "YangEvenCuts.InverseGraphRecurrence"
+  ],
+  "YangEvenCuts.InverseGraphProduct": [
+    "YangEvenCuts.InversePairSet",
+    "YangEvenCuts.InversePairedProduct"
+  ],
+  "YangEvenCuts.InverseGraphRecurrence": [
+    "YangEvenCuts.InverseGraphDegreeTwo"
+  ],
+  "YangEvenCuts.InverseGraphUniqueness": [
+    "YangEvenCuts.InverseGraphDegreeTwo"
+  ],
+  "YangEvenCuts.InverseGroupMixedReturn": [
+    "YangEvenCuts.InverseGroupParity"
+  ],
+  "YangEvenCuts.InverseGroupParity": [
+    "YangEvenCuts.InverseOrbitGroupImage"
+  ],
+  "YangEvenCuts.InverseH": [
+    "YangEvenCuts.InverseMixedReturn"
+  ],
+  "YangEvenCuts.InverseHFactor": [
+    "YangEvenCuts.InverseSignedFactor"
+  ],
+  "YangEvenCuts.InverseHistoryAngle": [
+    "YangEvenCuts.InverseAttenuation",
+    "YangEvenCuts.MajoranaSmallAngleSelection"
+  ],
+  "YangEvenCuts.InverseInitialReturn": [
+    "YangEvenCuts.InverseLVolume"
+  ],
+  "YangEvenCuts.InverseLVolume": [
+    "YangEvenCuts.InverseReturnBound"
+  ],
+  "YangEvenCuts.InverseLocalDiagonal": [
+    "YangEvenCuts.InverseLocalLine",
+    "YangEvenCuts.InverseLocalTensor"
+  ],
+  "YangEvenCuts.InverseLocalEntry": [
+    "YangEvenCuts.InverseLocalOccupancy",
+    "YangEvenCuts.PhysicalGaussian"
+  ],
+  "YangEvenCuts.InverseLocalFactorSign": [
+    "YangEvenCuts.InversePairedProduct",
+    "YangEvenCuts.ShuffleAlgebra"
+  ],
+  "YangEvenCuts.InverseLocalFrame": [
+    "YangEvenCuts.InverseLocalTensor"
+  ],
+  "YangEvenCuts.InverseLocalGeneral": [
+    "YangEvenCuts.InverseLocalDiagonal"
+  ],
+  "YangEvenCuts.InverseLocalLine": [
+    "YangEvenCuts.InverseLocalSpectrum"
+  ],
+  "YangEvenCuts.InverseLocalOccupancy": [
+    "YangEvenCuts.InverseLocalFactorSign"
+  ],
+  "YangEvenCuts.InverseLocalScalars": [
+    "YangEvenCuts.InverseTriangleRecovery"
+  ],
+  "YangEvenCuts.InverseLocalSpectrum": [
+    "YangEvenCuts.InverseLocalScalars"
+  ],
+  "YangEvenCuts.InverseLocalTensor": [
+    "YangEvenCuts.InverseLocalEntry",
+    "YangEvenCuts.InversePairedCompact",
+    "YangEvenCuts.InverseLocalSpectrum"
+  ],
+  "YangEvenCuts.InverseLocalZCenter": [
+    "YangEvenCuts.InverseLocalGeneral"
+  ],
+  "YangEvenCuts.InverseLocalZLipschitz": [
+    "YangEvenCuts.InverseLocalZCenter",
+    "YangEvenCuts.InverseProductPositiveD"
+  ],
+  "YangEvenCuts.InverseM1": [
+    "YangEvenCuts.InverseMExpansion",
+    "YangEvenCuts.PhysicalOrderedAnn"
+  ],
+  "YangEvenCuts.InverseMExpansion": [
+    "YangEvenCuts.InverseReturnBound"
+  ],
+  "YangEvenCuts.InverseMatrixEnergy": [
+    "YangEvenCuts.InverseProductCoord"
+  ],
+  "YangEvenCuts.InverseMixedExpansion": [
+    "YangEvenCuts.ComplexRotationReturn"
+  ],
+  "YangEvenCuts.InverseMixedReturn": [
+    "YangEvenCuts.InversePhysicalExchangeSign",
+    "YangEvenCuts.InverseMixedExpansion"
+  ],
+  "YangEvenCuts.InverseMode": [
+    "YangEvenCuts.InverseOrbitStationary",
+    "YangEvenCuts.FrameExteriorAction",
+    "YangEvenCuts.FrameExteriorForms"
+  ],
+  "YangEvenCuts.InverseModeCovariance": [
+    "YangEvenCuts.InverseTensorMap",
+    "YangEvenCuts.InverseRotationCre",
+    "YangEvenCuts.InverseOrbitParity"
+  ],
+  "YangEvenCuts.InverseModeReturn": [
+    "YangEvenCuts.InverseModeCovariance"
+  ],
+  "YangEvenCuts.InverseOddCoordinates": [
+    "YangEvenCuts.InverseOddSpan"
+  ],
+  "YangEvenCuts.InverseOddGroup": [
+    "YangEvenCuts.InverseOddMode",
+    "YangEvenCuts.InverseOddPlane",
+    "YangEvenCuts.InverseOrbitGroupImage"
+  ],
+  "YangEvenCuts.InverseOddMode": [
+    "YangEvenCuts.InverseOddCoordinates"
+  ],
+  "YangEvenCuts.InverseOddPlane": [
+    "YangEvenCuts.InverseOddRotation"
+  ],
+  "YangEvenCuts.InverseOddRotation": [
+    "YangEvenCuts.InverseOddSpan"
+  ],
+  "YangEvenCuts.InverseOddSpan": [
+    "YangEvenCuts.InverseOperatorGroup",
+    "YangEvenCuts.InverseRotationCre"
+  ],
+  "YangEvenCuts.InverseOperatorGroup": [
+    "YangEvenCuts.InverseWindowEndpoint"
+  ],
+  "YangEvenCuts.InverseOrbit": [
+    "YangEvenCuts.InversePairStationarity",
+    "YangEvenCuts.FrameExteriorAnn",
+    "YangEvenCuts.InverseDampNumeric",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension"
+  ],
+  "YangEvenCuts.InverseOrbitContinuity": [
+    "YangEvenCuts.InverseToggleReturn"
+  ],
+  "YangEvenCuts.InverseOrbitDeficit": [
+    "YangEvenCuts.InverseModeReturn",
+    "YangEvenCuts.InversePlaneReturn",
+    "YangEvenCuts.InverseOrbitContinuity",
+    "YangEvenCuts.InversePhysicalDeficit",
+    "YangEvenCuts.InverseDyadic"
+  ],
+  "YangEvenCuts.InverseOrbitGroupImage": [
+    "YangEvenCuts.InverseOperatorGroup"
+  ],
+  "YangEvenCuts.InverseOrbitParity": [
+    "YangEvenCuts.InverseOrbit",
+    "YangEvenCuts.FrameExteriorWedge"
+  ],
+  "YangEvenCuts.InverseOrbitStationary": [
+    "YangEvenCuts.InverseOrbit",
+    "YangEvenCuts.InversePairDerivative"
+  ],
+  "YangEvenCuts.InverseOverlapCollapse": [
+    "YangEvenCuts.InverseOverlapReindex"
+  ],
+  "YangEvenCuts.InverseOverlapExpansion": [
+    "YangEvenCuts.ComplexRotationReturn",
+    "YangEvenCuts.WedgeOverlapExpansion"
+  ],
+  "YangEvenCuts.InverseOverlapNorm": [
+    "YangEvenCuts.InverseWedgeMask",
+    "YangEvenCuts.WedgeFockNorm"
+  ],
+  "YangEvenCuts.InverseOverlapReindex": [
+    "YangEvenCuts.InverseOverlapExpansion"
+  ],
+  "YangEvenCuts.InversePBounds": [
+    "YangEvenCuts.InverseOrbit"
+  ],
+  "YangEvenCuts.InversePairDerivative": [
+    "YangEvenCuts.InversePairStationarity"
+  ],
+  "YangEvenCuts.InversePairSet": [
+    "YangEvenCuts.InverseGraphPairRows",
+    "YangEvenCuts.PairOccupation"
+  ],
+  "YangEvenCuts.InversePairStationarity": [
+    "YangEvenCuts.InverseToggle",
+    "Mathlib.Analysis.InnerProductSpace.Calculus",
+    "Mathlib.Analysis.Calculus.LocalExtr.Basic"
+  ],
+  "YangEvenCuts.InversePairedCompact": [
+    "YangEvenCuts.InverseFrameCompact",
+    "YangEvenCuts.InverseVacuumDense"
+  ],
+  "YangEvenCuts.InversePairedExponential": [
+    "YangEvenCuts.InverseWeightedPower",
+    "YangEvenCuts.InverseProductTop"
+  ],
+  "YangEvenCuts.InversePairedProduct": [
+    "YangEvenCuts.InverseMode",
+    "YangEvenCuts.InverseOrbitParity",
+    "YangEvenCuts.WickOrderedAdjoint",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "YangEvenCuts.InversePairedRecovery": [
+    "YangEvenCuts.InversePairedCompact",
+    "YangEvenCuts.InverseVacuumTest",
+    "YangEvenCuts.InverseDampScale"
+  ],
+  "YangEvenCuts.InversePhysicalDeficit": [
+    "YangEvenCuts.InverseAttenuation",
+    "YangEvenCuts.InverseGram",
+    "YangEvenCuts.InversePBounds"
+  ],
+  "YangEvenCuts.InversePhysicalExchangeSign": [
+    "YangEvenCuts.InverseGaugeParity"
+  ],
+  "YangEvenCuts.InversePlaneAction": [
+    "YangEvenCuts.InversePairStationarity",
+    "YangEvenCuts.MajoranaBlockAction",
+    "YangEvenCuts.MajoranaMixedExpansion"
+  ],
+  "YangEvenCuts.InversePlaneChart": [
+    "YangEvenCuts.InverseOddPlane"
+  ],
+  "YangEvenCuts.InversePlanePolynomial": [
+    "YangEvenCuts.InversePairStationarity",
+    "Mathlib.Data.Nat.Choose.Sum"
+  ],
+  "YangEvenCuts.InversePlaneReturn": [
+    "YangEvenCuts.InversePlanePolynomial",
+    "YangEvenCuts.InversePlaneAction",
+    "YangEvenCuts.InverseRotationCre"
+  ],
+  "YangEvenCuts.InversePreservingOptimizer": [
+    "YangEvenCuts.InverseGroupParity"
+  ],
+  "YangEvenCuts.InverseProductCoord": [
+    "YangEvenCuts.InverseLocalTensor",
+    "YangEvenCuts.InverseTensorSpectrum",
+    "YangEvenCuts.InverseLocalFrame"
+  ],
+  "YangEvenCuts.InverseProductEnergy": [
+    "YangEvenCuts.InverseProductLocal",
+    "YangEvenCuts.InverseMatrixEnergy",
+    "YangEvenCuts.InverseProductGap"
+  ],
+  "YangEvenCuts.InverseProductGap": [
+    "YangEvenCuts.InverseLocalSpectrum"
+  ],
+  "YangEvenCuts.InverseProductLocal": [
+    "YangEvenCuts.InverseLocalGeneral",
+    "YangEvenCuts.InverseProductCoord"
+  ],
+  "YangEvenCuts.InverseProductPhase": [
+    "YangEvenCuts.InverseMatrixEnergy"
+  ],
+  "YangEvenCuts.InverseProductPositiveD": [
+    "YangEvenCuts.InverseLocalLine",
+    "YangEvenCuts.InverseProductGap"
+  ],
+  "YangEvenCuts.InverseProductTop": [
+    "YangEvenCuts.InverseProductEnergy",
+    "YangEvenCuts.InverseProductPhase",
+    "YangEvenCuts.InverseProductPositiveD"
+  ],
+  "YangEvenCuts.InverseProductZBounds": [
+    "YangEvenCuts.InverseLocalZLipschitz",
+    "YangEvenCuts.InverseProductTop"
+  ],
+  "YangEvenCuts.InverseQuarterTurn": [
+    "YangEvenCuts.InverseModeReturn",
+    "YangEvenCuts.InverseGaugeParity"
+  ],
+  "YangEvenCuts.InverseRecoveryScale": [
+    "YangEvenCuts.InversePairedRecovery"
+  ],
+  "YangEvenCuts.InverseReturnBound": [
+    "YangEvenCuts.InverseHFactor",
+    "YangEvenCuts.TransportWeightedY"
+  ],
+  "YangEvenCuts.InverseReturnSymmetry": [
+    "YangEvenCuts.InverseQuarterTurn",
+    "YangEvenCuts.InverseRotationLaw"
+  ],
+  "YangEvenCuts.InverseRotationCre": [
+    "YangEvenCuts.MajoranaMixing"
+  ],
+  "YangEvenCuts.InverseRotationLaw": [
+    "YangEvenCuts.InverseModeReturn"
+  ],
+  "YangEvenCuts.InverseSignedFactor": [
+    "YangEvenCuts.InverseOverlapNorm",
+    "YangEvenCuts.WeightedWedgeHomogeneous",
+    "YangEvenCuts.InverseH"
+  ],
+  "YangEvenCuts.InverseTensorMap": [
+    "YangEvenCuts.InversePlaneAction",
+    "YangEvenCuts.InverseMode"
+  ],
+  "YangEvenCuts.InverseTensorSpectrum": [
+    "YangEvenCuts.InverseLocalSpectrum",
+    "YangEvenCuts.InversePairedProduct"
+  ],
+  "YangEvenCuts.InverseToggle": [
+    "YangEvenCuts.InverseDegreeMean",
+    "YangEvenCuts.MajoranaParity"
+  ],
+  "YangEvenCuts.InverseToggleReturn": [
+    "YangEvenCuts.InverseOrbitParity",
+    "YangEvenCuts.MajoranaMixing"
+  ],
+  "YangEvenCuts.InverseToggleSU2": [
+    "YangEvenCuts.InverseOddPlane"
+  ],
+  "YangEvenCuts.InverseTopDiffuse": [
+    "YangEvenCuts.InverseDiffuseNumeric",
+    "YangEvenCuts.InverseBernoulliWindow"
+  ],
+  "YangEvenCuts.InverseTransportBridge": [
+    "YangEvenCuts.InverseEventual",
+    "YangEvenCuts.TransportInverseInputs"
+  ],
+  "YangEvenCuts.InverseTriangleRecovery": [
+    "YangEvenCuts.InverseReturnBound",
+    "YangEvenCuts.InverseAttenuation",
+    "YangEvenCuts.StartingStateProduct",
+    "YangEvenCuts.FractionMerge"
+  ],
+  "YangEvenCuts.InverseVacuumDense": [
+    "YangEvenCuts.InverseGraphNormalize"
+  ],
+  "YangEvenCuts.InverseVacuumGraph": [
+    "YangEvenCuts.InverseOddGroup"
+  ],
+  "YangEvenCuts.InverseVacuumTest": [
+    "YangEvenCuts.InverseGroupMixedReturn",
+    "YangEvenCuts.InverseH"
+  ],
+  "YangEvenCuts.InverseWedgeMask": [
+    "YangEvenCuts.InverseWedgeSign",
+    "YangEvenCuts.WedgeMaskEquiv",
+    "YangEvenCuts.InverseMixedReturn"
+  ],
+  "YangEvenCuts.InverseWedgeSign": [
+    "YangEvenCuts.InverseOverlapCollapse",
+    "YangEvenCuts.InverseGaugeParity"
+  ],
+  "YangEvenCuts.InverseWeightedPower": [
+    "YangEvenCuts.InverseGraphNormal",
+    "YangEvenCuts.PairedPowers"
+  ],
+  "YangEvenCuts.InverseWeightedRecovery": [
+    "YangEvenCuts.InverseFirstRecovery",
+    "YangEvenCuts.InverseTriangleRecovery",
+    "YangEvenCuts.InverseLVolume"
+  ],
+  "YangEvenCuts.InverseWindowCount": [
+    "YangEvenCuts.InverseFreshBand"
+  ],
+  "YangEvenCuts.InverseWindowEndpoint": [
+    "YangEvenCuts.InverseOrbitDeficit",
+    "YangEvenCuts.InverseHistoryAngle",
+    "YangEvenCuts.InverseFreshProduct",
+    "YangEvenCuts.InverseWindowCount",
+    "YangEvenCuts.MajoranaSmallAngleEndpoint"
+  ],
+  "YangEvenCuts.IteratedNBound": [
+    "YangEvenCuts.MultiTokenBounds",
+    "YangEvenCuts.PairSpectralBands"
+  ],
+  "YangEvenCuts.IteratedNExpansion": [
+    "YangEvenCuts.BandWordBounds"
+  ],
+  "YangEvenCuts.IteratedPairComm": [
+    "YangEvenCuts.PairCommutatorNorm",
+    "Mathlib.Tactic.NoncommRing"
+  ],
+  "YangEvenCuts.JointConcentrationMoments": [
+    "YangEvenCuts.ConcentrationMoments",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Field"
+  ],
+  "YangEvenCuts.MajoranaAnyFrame": [
+    "YangEvenCuts.FrameExteriorAnn",
+    "YangEvenCuts.MajoranaMultiPhysical"
+  ],
+  "YangEvenCuts.MajoranaBasis": [
+    "YangEvenCuts.MajoranaCharacters",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Basis.Basic"
+  ],
+  "YangEvenCuts.MajoranaBlockAction": [
+    "YangEvenCuts.MajoranaDoubled"
+  ],
+  "YangEvenCuts.MajoranaCAR": [
+    "YangEvenCuts.GenericPairCAR",
+    "YangEvenCuts.TwoCopyTensor"
+  ],
+  "YangEvenCuts.MajoranaCharacters": [
+    "YangEvenCuts.MajoranaWords",
+    "Mathlib.LinearAlgebra.Matrix.Trace"
+  ],
+  "YangEvenCuts.MajoranaCompression": [
+    "YangEvenCuts.MajoranaRightParity"
+  ],
+  "YangEvenCuts.MajoranaDoubled": [
+    "YangEvenCuts.MajoranaMomentOverlap",
+    "YangEvenCuts.RotationAngles"
+  ],
+  "YangEvenCuts.MajoranaHistory": [
+    "YangEvenCuts.MajoranaOutputMoments",
+    "YangEvenCuts.PhysicalCreationWedge"
+  ],
+  "YangEvenCuts.MajoranaHistoryCompression": [
+    "YangEvenCuts.MajoranaCompression"
+  ],
+  "YangEvenCuts.MajoranaHistoryWeights": [
+    "YangEvenCuts.MajoranaHistory"
+  ],
+  "YangEvenCuts.MajoranaHomogeneousReturn": [
+    "YangEvenCuts.MajoranaReturn",
+    "YangEvenCuts.StartingAngleBound"
+  ],
+  "YangEvenCuts.MajoranaManyBound": [
+    "YangEvenCuts.MajoranaMomentDilation"
+  ],
+  "YangEvenCuts.MajoranaMixedExpansion": [
+    "YangEvenCuts.MajoranaMixing"
+  ],
+  "YangEvenCuts.MajoranaMixing": [
+    "YangEvenCuts.MajoranaPullback"
+  ],
+  "YangEvenCuts.MajoranaMomentDilation": [
+    "YangEvenCuts.MajoranaReturn",
+    "YangEvenCuts.ManyFractionVolume"
+  ],
+  "YangEvenCuts.MajoranaMomentOverlap": [
+    "YangEvenCuts.MajoranaProjector"
+  ],
+  "YangEvenCuts.MajoranaMoments": [
+    "YangEvenCuts.MajoranaParity"
+  ],
+  "YangEvenCuts.MajoranaMultiExpansion": [
+    "YangEvenCuts.MajoranaMultiLift"
+  ],
+  "YangEvenCuts.MajoranaMultiLift": [
+    "YangEvenCuts.MajoranaMultiProjection",
+    "YangEvenCuts.MajoranaMixedExpansion"
+  ],
+  "YangEvenCuts.MajoranaMultiPhysical": [
+    "YangEvenCuts.MajoranaMultiLift"
+  ],
+  "YangEvenCuts.MajoranaMultiProjection": [
+    "YangEvenCuts.MajoranaMixing"
+  ],
+  "YangEvenCuts.MajoranaMultiRowPhysical": [
+    "YangEvenCuts.MajoranaMultiRows",
+    "YangEvenCuts.MajoranaMultiPhysical"
+  ],
+  "YangEvenCuts.MajoranaMultiRows": [
+    "YangEvenCuts.MajoranaMultiExpansion",
+    "YangEvenCuts.WickOrderedAdjoint",
+    "YangEvenCuts.MajoranaZeroRows"
+  ],
+  "YangEvenCuts.MajoranaOrthogonalMix": [
+    "YangEvenCuts.MajoranaMultiRowPhysical",
+    "YangEvenCuts.MajoranaAnyFrame"
+  ],
+  "YangEvenCuts.MajoranaOutputMoments": [
+    "YangEvenCuts.MajoranaParityExpansion"
+  ],
+  "YangEvenCuts.MajoranaOutputProjection": [
+    "YangEvenCuts.MajoranaMixing"
+  ],
+  "YangEvenCuts.MajoranaParity": [
+    "YangEvenCuts.MajoranaWords",
+    "YangEvenCuts.EnvelopeTopPairing"
+  ],
+  "YangEvenCuts.MajoranaParityExpansion": [
+    "YangEvenCuts.MajoranaParityMixing"
+  ],
+  "YangEvenCuts.MajoranaParityMixing": [
+    "YangEvenCuts.MajoranaTwoOutput"
+  ],
+  "YangEvenCuts.MajoranaPowerJensen": [
+    "YangEvenCuts.MajoranaHistoryCompression",
+    "Mathlib.Analysis.Convex.Jensen",
+    "Mathlib.Analysis.Convex.Mul"
+  ],
+  "YangEvenCuts.MajoranaProjector": [
+    "YangEvenCuts.MajoranaBasis",
+    "YangEvenCuts.MajoranaMoments"
+  ],
+  "YangEvenCuts.MajoranaPullback": [
+    "YangEvenCuts.MajoranaReturn"
+  ],
+  "YangEvenCuts.MajoranaRepeatBound": [
+    "YangEvenCuts.MajoranaPowerJensen"
+  ],
+  "YangEvenCuts.MajoranaReturn": [
+    "YangEvenCuts.MajoranaBlockAction",
+    "YangEvenCuts.MajoranaRotationProduct"
+  ],
+  "YangEvenCuts.MajoranaRightParity": [
+    "YangEvenCuts.MajoranaHistoryWeights"
+  ],
+  "YangEvenCuts.MajoranaRotationProduct": [
+    "YangEvenCuts.MajoranaDoubled",
+    "YangEvenCuts.TwoCopySubsetExp"
+  ],
+  "YangEvenCuts.MajoranaRowRealization": [
+    "YangEvenCuts.MajoranaZeroRows"
+  ],
+  "YangEvenCuts.MajoranaSmallAngleEndpoint": [
+    "YangEvenCuts.MajoranaSmallAngleSelection"
+  ],
+  "YangEvenCuts.MajoranaSmallAngleIndices": [
+    "YangEvenCuts.MajoranaSmallAngleNumeric",
+    "Mathlib.Algebra.Order.Floor.Semiring"
+  ],
+  "YangEvenCuts.MajoranaSmallAngleNumeric": [
+    "YangEvenCuts.MajoranaHomogeneousReturn",
+    "YangEvenCuts.MajoranaRepeatBound"
+  ],
+  "YangEvenCuts.MajoranaSmallAngleSelection": [
+    "YangEvenCuts.MajoranaSmallAngleIndices"
+  ],
+  "YangEvenCuts.MajoranaTwoOutput": [
+    "YangEvenCuts.MajoranaMixedExpansion",
+    "YangEvenCuts.MajoranaOutputProjection",
+    "YangEvenCuts.MajoranaManyBound"
+  ],
+  "YangEvenCuts.MajoranaWords": [
+    "YangEvenCuts.MajoranaCAR",
+    "Mathlib.Data.Finset.Sort"
+  ],
+  "YangEvenCuts.MajoranaZeroRows": [
+    "YangEvenCuts.MajoranaRepeatBound"
+  ],
+  "YangEvenCuts.ManyFractionVolume": [
+    "YangEvenCuts.FractionMerge"
+  ],
+  "YangEvenCuts.MaximizingPairHodge": [
+    "YangEvenCuts.OneBodyWeightedSlot",
+    "YangEvenCuts.HessianGap",
+    "YangEvenCuts.HodgeRotation"
+  ],
+  "YangEvenCuts.MaximumAttainment": [
+    "YangEvenCuts.MaximumSymmetry",
+    "YangEvenCuts.FlatAttainment"
+  ],
+  "YangEvenCuts.MaximumSymmetry": [
+    "YangEvenCuts.MaximumTransfer"
+  ],
+  "YangEvenCuts.MaximumTransfer": [
+    "YangEvenCuts.VolumeMaximum",
+    "YangEvenCuts.PhysicalOrderTransfer"
+  ],
+  "YangEvenCuts.MixedContractionComm": [
+    "YangEvenCuts.TwoFormPolarization"
+  ],
+  "YangEvenCuts.MixedDensity": [
+    "YangEvenCuts.WedgeRayleigh",
+    "Mathlib.Analysis.InnerProductSpace.Positive"
+  ],
+  "YangEvenCuts.MultiTokenBounds": [
+    "YangEvenCuts.ExpansionInvariants"
+  ],
+  "YangEvenCuts.NilpotentComparison": [
+    "YangEvenCuts.OrderedPowerODE",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+  ],
+  "YangEvenCuts.NilpotentProduct": [
+    "Mathlib.RingTheory.Nilpotent.Exp",
+    "Mathlib.Data.Finset.NoncommProd"
+  ],
+  "YangEvenCuts.NormalOrderMin": [
+    "YangEvenCuts.PhysicalOrderedAnn",
+    "YangEvenCuts.ShuffleAlgebra"
+  ],
+  "YangEvenCuts.NormalOrderRetained": [
+    "YangEvenCuts.NormalOrderTermRecurrence"
+  ],
+  "YangEvenCuts.NormalOrderSum": [
+    "YangEvenCuts.NormalOrderRetained"
+  ],
+  "YangEvenCuts.NormalOrderTermRecurrence": [
+    "YangEvenCuts.NormalOrderMin"
+  ],
+  "YangEvenCuts.NormalizedContraction": [
+    "YangEvenCuts.GramPolarization",
+    "YangEvenCuts.TwoFormPolarization",
+    "YangEvenCuts.MixedContractionComm"
+  ],
+  "YangEvenCuts.OneBodyAllTilts": [
+    "YangEvenCuts.OneBodyInterior",
+    "YangEvenCuts.OneBodyClipInterior"
+  ],
+  "YangEvenCuts.OneBodyBaseline": [
+    "YangEvenCuts.OneBodyStart",
+    "YangEvenCuts.EnvelopeExactConstant"
+  ],
+  "YangEvenCuts.OneBodyClipInterior": [
+    "YangEvenCuts.OneBodyExtendedTaylor"
+  ],
+  "YangEvenCuts.OneBodyExtendedTaylor": [
+    "YangEvenCuts.OneBodyExtension"
+  ],
+  "YangEvenCuts.OneBodyExtension": [
+    "YangEvenCuts.OneBodyStart"
+  ],
+  "YangEvenCuts.OneBodyGradeWeight": [
+    "YangEvenCuts.EnvelopeEndpoint",
+    "YangEvenCuts.GradeGramD",
+    "YangEvenCuts.OneBodyParameters"
+  ],
+  "YangEvenCuts.OneBodyInterior": [
+    "YangEvenCuts.OneBodyWeightNorm",
+    "YangEvenCuts.OneBodyWeightedSlot",
+    "YangEvenCuts.OneBodyBaseline",
+    "YangEvenCuts.OneBodyTiltWeights"
+  ],
+  "YangEvenCuts.OneBodyMiddle": [
+    "YangEvenCuts.OneBodyAllTilts",
+    "YangEvenCuts.MaximumSymmetry",
+    "YangEvenCuts.EnvelopeTransferMax"
+  ],
+  "YangEvenCuts.OneBodyParameters": [
+    "YangEvenCuts.EnvelopeFractionWeights",
+    "YangEvenCuts.OneBodyTaylor"
+  ],
+  "YangEvenCuts.OneBodyScalar": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Ring"
+  ],
+  "YangEvenCuts.OneBodyStart": [
+    "YangEvenCuts.OneBodyParameters"
+  ],
+  "YangEvenCuts.OneBodyTaylor": [
+    "YangEvenCuts.OneBodyScalar",
+    "Mathlib.Analysis.Calculus.MeanValue"
+  ],
+  "YangEvenCuts.OneBodyTiltWeights": [
+    "YangEvenCuts.OneBodyExtendedTaylor"
+  ],
+  "YangEvenCuts.OneBodyWeightNorm": [
+    "YangEvenCuts.OneBodyGradeWeight",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "YangEvenCuts.OneBodyWeightedSlot": [
+    "YangEvenCuts.OneBodyGradeWeight"
+  ],
+  "YangEvenCuts.OrderedComparisonAssembly": [
+    "YangEvenCuts.CoshQuadratic",
+    "YangEvenCuts.CoshScalarBounds"
+  ],
+  "YangEvenCuts.OrderedPowerODE": [
+    "YangEvenCuts.BandWordAnalytic",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.Calculus.Deriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Add"
+  ],
+  "YangEvenCuts.PairAffineCreation": [
+    "YangEvenCuts.PairAffineHomogeneous"
+  ],
+  "YangEvenCuts.PairAffineFrame": [
+    "YangEvenCuts.PairAffineRow",
+    "YangEvenCuts.PairAffineMass"
+  ],
+  "YangEvenCuts.PairAffineHomogeneous": [
+    "YangEvenCuts.PairAffineFrame"
+  ],
+  "YangEvenCuts.PairAffineMass": [
+    "YangEvenCuts.PairAffineSupport",
+    "YangEvenCuts.WickExpectationProduct"
+  ],
+  "YangEvenCuts.PairAffineRow": [
+    "YangEvenCuts.PairAffineSupport"
+  ],
+  "YangEvenCuts.PairAffineSupport": [
+    "YangEvenCuts.PairOccupationFrame",
+    "YangEvenCuts.PairCommutatorNorm",
+    "YangEvenCuts.TwoFormGradeOperators"
+  ],
+  "YangEvenCuts.PairCentralActual": [
+    "YangEvenCuts.PairCentralCenter",
+    "YangEvenCuts.PairCentralNumeric",
+    "YangEvenCuts.PairCentralNormalize"
+  ],
+  "YangEvenCuts.PairCentralCenter": [
+    "YangEvenCuts.PairModeEndpoint",
+    "YangEvenCuts.PairAffineFrame"
+  ],
+  "YangEvenCuts.PairCentralCutoff": [
+    "YangEvenCuts.PairCentralActual"
+  ],
+  "YangEvenCuts.PairCentralEventual": [
+    "YangEvenCuts.PairCentralCutoff"
+  ],
+  "YangEvenCuts.PairCentralNormalize": [
+    "YangEvenCuts.PairCentralSpectral",
+    "YangEvenCuts.GradeGramD"
+  ],
+  "YangEvenCuts.PairCentralNumeric": [
+    "YangEvenCuts.PairCentralSigma",
+    "YangEvenCuts.PairModeIndex"
+  ],
+  "YangEvenCuts.PairCentralSigma": [
+    "YangEvenCuts.ActualConcentrationScale"
+  ],
+  "YangEvenCuts.PairCentralSpectral": [
+    "YangEvenCuts.RankOneMoments",
+    "YangEvenCuts.GramSquareRoot"
+  ],
+  "YangEvenCuts.PairCommutatorNorm": [
+    "YangEvenCuts.WeightedPairCommutator"
+  ],
+  "YangEvenCuts.PairGramCoordinates": [
+    "YangEvenCuts.PairGramOperator"
+  ],
+  "YangEvenCuts.PairGramMatrixBridge": [
+    "YangEvenCuts.PairGramCoordinates",
+    "Mathlib.Analysis.Normed.Lp.Matrix"
+  ],
+  "YangEvenCuts.PairGramOperator": [
+    "YangEvenCuts.NormalizedContraction",
+    "YangEvenCuts.VolumeHessian"
+  ],
+  "YangEvenCuts.PairGramRankBound": [
+    "YangEvenCuts.PairGramOperator",
+    "YangEvenCuts.QuantitativeRankTwo"
+  ],
+  "YangEvenCuts.PairIterateBound": [
+    "YangEvenCuts.IteratedPairComm"
+  ],
+  "YangEvenCuts.PairModeCommon": [
+    "YangEvenCuts.PairModeRecovery",
+    "YangEvenCuts.ConcentrationLemma42"
+  ],
+  "YangEvenCuts.PairModeEndpoint": [
+    "YangEvenCuts.PairModeCommon",
+    "YangEvenCuts.PairModeSigma"
+  ],
+  "YangEvenCuts.PairModeFalling": [
+    "YangEvenCuts.PrimitiveNormalized"
+  ],
+  "YangEvenCuts.PairModeIndex": [
+    "YangEvenCuts.PrimitiveLocalizationEventually",
+    "YangEvenCuts.WickStableNumeric",
+    "YangEvenCuts.WickInitialScaleConditions"
+  ],
+  "YangEvenCuts.PairModeNumericEndpoint": [
+    "YangEvenCuts.PairModeRate"
+  ],
+  "YangEvenCuts.PairModePrimitiveUpper": [
+    "YangEvenCuts.PairModeFalling"
+  ],
+  "YangEvenCuts.PairModeRate": [
+    "YangEvenCuts.PairModeIndex",
+    "YangEvenCuts.PairModeScalar"
+  ],
+  "YangEvenCuts.PairModeRecovery": [
+    "YangEvenCuts.WickPrimitiveEventual",
+    "YangEvenCuts.PairModePrimitiveUpper",
+    "YangEvenCuts.PairModeNumericEndpoint"
+  ],
+  "YangEvenCuts.PairModeScalar": [
+    "YangEvenCuts.WickBaseScale",
+    "YangEvenCuts.PrimitiveNormalized"
+  ],
+  "YangEvenCuts.PairModeSigma": [
+    "YangEvenCuts.ActualConcentrationScale"
+  ],
+  "YangEvenCuts.PairOccupation": [
+    "YangEvenCuts.PhysicalAnnMass",
+    "YangEvenCuts.PairedEmbedding"
+  ],
+  "YangEvenCuts.PairOccupationActual": [
+    "YangEvenCuts.PairOccupationFrame",
+    "YangEvenCuts.WickInitialEventual"
+  ],
+  "YangEvenCuts.PairOccupationFrame": [
+    "YangEvenCuts.PairOccupation",
+    "YangEvenCuts.FrameExteriorAnn",
+    "YangEvenCuts.TwoFormLowerBridge",
+    "YangEvenCuts.NormalizedContraction"
+  ],
+  "YangEvenCuts.PairOperators": [
+    "YangEvenCuts.FockAdjoint"
+  ],
+  "YangEvenCuts.PairPerpBound": [
+    "YangEvenCuts.PairGramMatrixBridge",
+    "YangEvenCuts.MajoranaPowerJensen"
+  ],
+  "YangEvenCuts.PairSigns": [
+    "YangEvenCuts.PairedEmbedding"
+  ],
+  "YangEvenCuts.PairSpectralBands": [
+    "YangEvenCuts.BandWordAnalytic",
+    "YangEvenCuts.SpectralSeparation"
+  ],
+  "YangEvenCuts.PairedEmbedding": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.PairedPowers": [
+    "YangEvenCuts.PairedWedge",
+    "YangEvenCuts.CutSplits",
+    "YangEvenCuts.FlatCounting"
+  ],
+  "YangEvenCuts.PairedWedge": [
+    "YangEvenCuts.PairSigns",
+    "YangEvenCuts.Statements"
+  ],
+  "YangEvenCuts.PerturbedEigenline": [
+    "YangEvenCuts.BandAdjoint",
+    "YangEvenCuts.QuadraticRankOne"
+  ],
+  "YangEvenCuts.PhysicalAnnMass": [
+    "YangEvenCuts.PhysicalOrderedAnn"
+  ],
+  "YangEvenCuts.PhysicalBlockOperators": [
+    "YangEvenCuts.BlockFockTensor",
+    "YangEvenCuts.TwoCopyExchangeCoordinates",
+    "YangEvenCuts.ExchangeShuffleSign"
+  ],
+  "YangEvenCuts.PhysicalConcentrationEndpoint": [
+    "YangEvenCuts.PhysicalConcentrationMoments",
+    "YangEvenCuts.PhysicalSlotRank",
+    "YangEvenCuts.ConcentrationScaleUpper"
+  ],
+  "YangEvenCuts.PhysicalConcentrationMoments": [
+    "YangEvenCuts.PhysicalConcentrationProduct",
+    "YangEvenCuts.PhysicalMomentAssembly"
+  ],
+  "YangEvenCuts.PhysicalConcentrationProduct": [
+    "YangEvenCuts.PhysicalConcentrationWeighted",
+    "YangEvenCuts.HessianDiagonalization",
+    "YangEvenCuts.DirectGramAnalyticConcentration",
+    "YangEvenCuts.PhysicalNormalizedHessian"
+  ],
+  "YangEvenCuts.PhysicalConcentrationWeighted": [
+    "YangEvenCuts.PhysicalWeightedHessian",
+    "YangEvenCuts.HessianDiagonalization"
+  ],
+  "YangEvenCuts.PhysicalCreationWedge": [
+    "YangEvenCuts.PhysicalStartingState",
+    "YangEvenCuts.BlockWedgeTensor"
+  ],
+  "YangEvenCuts.PhysicalDetBridge": [
+    "YangEvenCuts.CutFactor"
+  ],
+  "YangEvenCuts.PhysicalGaussian": [
+    "YangEvenCuts.PhysicalCreationWedge",
+    "YangEvenCuts.FractionMerge"
+  ],
+  "YangEvenCuts.PhysicalMomentAssembly": [
+    "YangEvenCuts.HessianDiagonalization",
+    "YangEvenCuts.GradeConcentrationMoments",
+    "YangEvenCuts.JointConcentrationMoments"
+  ],
+  "YangEvenCuts.PhysicalNormalizedHessian": [
+    "YangEvenCuts.VolumeHessianOperator",
+    "YangEvenCuts.MaximumAttainment"
+  ],
+  "YangEvenCuts.PhysicalOrderTransfer": [
+    "YangEvenCuts.ScaledOrderTransfer"
+  ],
+  "YangEvenCuts.PhysicalOrderedAnn": [
+    "YangEvenCuts.WickAnnPermutation"
+  ],
+  "YangEvenCuts.PhysicalPairCreation": [
+    "YangEvenCuts.HodgeRotation"
+  ],
+  "YangEvenCuts.PhysicalRotationGauge": [
+    "YangEvenCuts.PhysicalBlockOperators",
+    "YangEvenCuts.RotationReturnPolynomial"
+  ],
+  "YangEvenCuts.PhysicalRotationReturn": [
+    "YangEvenCuts.PhysicalRotationGauge",
+    "YangEvenCuts.RotationParticleGram"
+  ],
+  "YangEvenCuts.PhysicalSlotBundle": [
+    "YangEvenCuts.ActualSlotMomentError",
+    "YangEvenCuts.NormalizedContraction",
+    "YangEvenCuts.ContractionErrorScaling"
+  ],
+  "YangEvenCuts.PhysicalSlotRank": [
+    "YangEvenCuts.PhysicalSlotBundle",
+    "YangEvenCuts.PairGramRankBound"
+  ],
+  "YangEvenCuts.PhysicalSpectrum": [
+    "YangEvenCuts.PhysicalDetBridge",
+    "YangEvenCuts.DensitySpectrum"
+  ],
+  "YangEvenCuts.PhysicalStartingState": [
+    "YangEvenCuts.PhysicalPairCreation"
+  ],
+  "YangEvenCuts.PhysicalTrace": [
+    "YangEvenCuts.AlternatingSpace",
+    "YangEvenCuts.MixedDensity",
+    "Mathlib.Logic.Equiv.Fin.Basic"
+  ],
+  "YangEvenCuts.PhysicalWeightedHessian": [
+    "YangEvenCuts.VolumeSlotPermutations",
+    "YangEvenCuts.TransferConstant",
+    "YangEvenCuts.GradeExponentialWeight"
+  ],
+  "YangEvenCuts.PolarizedBound": [
+    "Mathlib.Analysis.InnerProductSpace.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "YangEvenCuts.PrimitiveBinomial": [
+    "YangEvenCuts.MajoranaSmallAngleEndpoint",
+    "Mathlib.Data.Nat.Choose.Sum"
+  ],
+  "YangEvenCuts.PrimitiveBinomialLocalization": [
+    "YangEvenCuts.PrimitiveEUpper"
+  ],
+  "YangEvenCuts.PrimitiveBinomialMode": [
+    "YangEvenCuts.PrimitiveBinomialMoments"
+  ],
+  "YangEvenCuts.PrimitiveBinomialModeBound": [
+    "YangEvenCuts.PrimitiveBinomialMode"
+  ],
+  "YangEvenCuts.PrimitiveBinomialMoments": [
+    "YangEvenCuts.PrimitiveBinomial"
+  ],
+  "YangEvenCuts.PrimitiveEUpper": [
+    "YangEvenCuts.PrimitiveSectorBound"
+  ],
+  "YangEvenCuts.PrimitiveExpansionCoefficients": [
+    "YangEvenCuts.PrimitiveProjection"
+  ],
+  "YangEvenCuts.PrimitiveGramExpansion": [
+    "YangEvenCuts.PrimitiveExpansionCoefficients"
+  ],
+  "YangEvenCuts.PrimitiveGramIdentity": [
+    "YangEvenCuts.PrimitiveGramPowers",
+    "YangEvenCuts.RotationGramCoeff"
+  ],
+  "YangEvenCuts.PrimitiveGramPowers": [
+    "YangEvenCuts.PrimitiveMatrixCAR"
+  ],
+  "YangEvenCuts.PrimitiveLevelSpan": [
+    "YangEvenCuts.PrimitiveGramExpansion"
+  ],
+  "YangEvenCuts.PrimitiveLocalizationEndpoint": [
+    "YangEvenCuts.PrimitiveLocalizationNumeric"
+  ],
+  "YangEvenCuts.PrimitiveLocalizationEventually": [
+    "YangEvenCuts.PrimitiveLocalizationEndpoint"
+  ],
+  "YangEvenCuts.PrimitiveLocalizationNumeric": [
+    "YangEvenCuts.PrimitiveLocalizationSteps"
+  ],
+  "YangEvenCuts.PrimitiveLocalizationSteps": [
+    "YangEvenCuts.PrimitiveBinomialLocalization"
+  ],
+  "YangEvenCuts.PrimitiveMatrixCAR": [
+    "YangEvenCuts.HodgePairCreation",
+    "YangEvenCuts.MajoranaSmallAngleEndpoint"
+  ],
+  "YangEvenCuts.PrimitiveNormalized": [
+    "YangEvenCuts.PrimitiveRatioBounds"
+  ],
+  "YangEvenCuts.PrimitiveProjection": [
+    "YangEvenCuts.PrimitiveRaisedOrthogonality",
+    "YangEvenCuts.PrimitiveGramIdentity"
+  ],
+  "YangEvenCuts.PrimitiveRaised": [
+    "YangEvenCuts.PrimitiveMatrixCAR"
+  ],
+  "YangEvenCuts.PrimitiveRaisedOrthogonality": [
+    "YangEvenCuts.PrimitiveRaised"
+  ],
+  "YangEvenCuts.PrimitiveRatioBounds": [
+    "YangEvenCuts.PrimitiveGramExpansion"
+  ],
+  "YangEvenCuts.PrimitiveRatioLowerExp": [
+    "YangEvenCuts.PrimitiveNormalized"
+  ],
+  "YangEvenCuts.PrimitiveSectorBound": [
+    "YangEvenCuts.PrimitiveBinomialModeBound",
+    "YangEvenCuts.PrimitiveNormalized",
+    "YangEvenCuts.PrimitiveRatioLowerExp"
+  ],
+  "YangEvenCuts.PublicEndpointExact": [
+    "YangEvenCuts.SharpYangPhysicalSupport",
+    "YangEvenCuts.EnvelopeMaximum"
+  ],
+  "YangEvenCuts.QuadraticRankOne": [
+    "YangEvenCuts.ReusedHilbertFock"
+  ],
+  "YangEvenCuts.QuantitativeRankTwo": [
+    "YangEvenCuts.ContractionErrorScaling",
+    "YangEvenCuts.QuadraticRankOne"
+  ],
+  "YangEvenCuts.RankOneMoments": [
+    "YangEvenCuts.CoshResidualAssembly",
+    "YangEvenCuts.ConcentrationMoments"
+  ],
+  "YangEvenCuts.RealComplexification": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.Normed.Lp.Matrix",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "YangEvenCuts.RealConcentrationAssembly": [
+    "YangEvenCuts.RealConjugation",
+    "YangEvenCuts.AnalyticRankOne"
+  ],
+  "YangEvenCuts.RealConjugation": [
+    "YangEvenCuts.RealSpectralCoordinates",
+    "YangEvenCuts.ComplexSpectralSandwich",
+    "YangEvenCuts.ComplexificationGap"
+  ],
+  "YangEvenCuts.RealSpectralCoordinates": [
+    "YangEvenCuts.RealComplexification",
+    "Mathlib.Analysis.InnerProductSpace.Spectrum",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint"
+  ],
+  "YangEvenCuts.ReusedHilbertFock": [
+    "YangEvenCuts.FockAdjoint",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.ReusedPairScalar": [
+    "YangEvenCuts.Foundations",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.ReusedSingularPair": [
+    "Mathlib.Analysis.Matrix.Spectrum",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "YangEvenCuts.RigidityAllMaxTheorem": [
+    "YangEvenCuts.RigiditySeparatedSequence"
+  ],
+  "YangEvenCuts.RigidityBadSequence": [
+    "YangEvenCuts.RigidityPairedFinish",
+    "YangEvenCuts.RigidityStringPartners",
+    "YangEvenCuts.RigidityComparableLimit"
+  ],
+  "YangEvenCuts.RigidityCommonFrame": [
+    "YangEvenCuts.RigidityPairedFinish",
+    "YangEvenCuts.CoordinateFrame",
+    "YangEvenCuts.VolumeMultilinear"
+  ],
+  "YangEvenCuts.RigidityComparableAssembly": [
+    "YangEvenCuts.RigidityQuadraticImproved",
+    "YangEvenCuts.RigidityComparableScalar",
+    "YangEvenCuts.TransportVolumeBound"
+  ],
+  "YangEvenCuts.RigidityComparableContradiction": [
+    "YangEvenCuts.RigidityComparableAssembly"
+  ],
+  "YangEvenCuts.RigidityComparableEndpoint": [
+    "YangEvenCuts.RigidityComparableReferences"
+  ],
+  "YangEvenCuts.RigidityComparableLimit": [
+    "YangEvenCuts.RigidityComparableEndpoint",
+    "YangEvenCuts.RigiditySeparatedLimit"
+  ],
+  "YangEvenCuts.RigidityComparableReferences": [
+    "YangEvenCuts.RigidityReferencePerturb",
+    "YangEvenCuts.RigidityFrameBridge"
+  ],
+  "YangEvenCuts.RigidityComparableScalar": [
+    "YangEvenCuts.StringDeflateEndpoint"
+  ],
+  "YangEvenCuts.RigidityComparableSequence": [
+    "YangEvenCuts.RigidityPowerLimit"
+  ],
+  "YangEvenCuts.RigidityCoordinateData": [
+    "YangEvenCuts.RigidityFrameBridge",
+    "YangEvenCuts.RigidityHigherPhysical"
+  ],
+  "YangEvenCuts.RigidityDeficitRate": [
+    "YangEvenCuts.RigiditySeparatedContradiction"
+  ],
+  "YangEvenCuts.RigidityDeflateExactRate": [
+    "YangEvenCuts.RigidityDeflateRate",
+    "YangEvenCuts.RigidityPowerLimit"
+  ],
+  "YangEvenCuts.RigidityDeflateRate": [
+    "YangEvenCuts.RigidityShiftedY"
+  ],
+  "YangEvenCuts.RigidityDiffuseString": [
+    "YangEvenCuts.RigidityCoordinateData",
+    "YangEvenCuts.RigidityReferencePerturb"
+  ],
+  "YangEvenCuts.RigidityDual": [
+    "YangEvenCuts.StringDeflateEndpoint",
+    "YangEvenCuts.EnvelopeTopPairing"
+  ],
+  "YangEvenCuts.RigidityExtendMaps": [
+    "YangEvenCuts.RigiditySeparatedAssembly"
+  ],
+  "YangEvenCuts.RigidityFrameBridge": [
+    "YangEvenCuts.SubsetTangentAll",
+    "YangEvenCuts.SectorTripleCommonEndpoint",
+    "YangEvenCuts.RigidityStringBridge"
+  ],
+  "YangEvenCuts.RigidityHigherPhysical": [
+    "YangEvenCuts.RigidityHigherSum",
+    "YangEvenCuts.RigiditySeparatedPhysical"
+  ],
+  "YangEvenCuts.RigidityHigherSum": [
+    "YangEvenCuts.RigidityShiftSum",
+    "YangEvenCuts.RigidityScalar"
+  ],
+  "YangEvenCuts.RigidityIndex": [
+    "YangEvenCuts.RigidityDual",
+    "YangEvenCuts.SectorPairedGeneral"
+  ],
+  "YangEvenCuts.RigidityLowDecompose": [
+    "YangEvenCuts.RigidityHigherPhysical"
+  ],
+  "YangEvenCuts.RigidityMaskBound": [
+    "YangEvenCuts.RigidityIndex"
+  ],
+  "YangEvenCuts.RigidityOneError": [
+    "YangEvenCuts.RigidityHigherPhysical"
+  ],
+  "YangEvenCuts.RigidityOneZero": [
+    "YangEvenCuts.RigidityOneError"
+  ],
+  "YangEvenCuts.RigidityPairedFinish": [
+    "YangEvenCuts.RigidityCoordinateData"
+  ],
+  "YangEvenCuts.RigidityPowerLimit": [
+    "YangEvenCuts.RigiditySequenceLimits"
+  ],
+  "YangEvenCuts.RigidityQuadraticCost": [
+    "YangEvenCuts.RigidityReference"
+  ],
+  "YangEvenCuts.RigidityQuadraticImproved": [
+    "YangEvenCuts.RigidityQuadraticReference"
+  ],
+  "YangEvenCuts.RigidityQuadraticReference": [
+    "YangEvenCuts.RigidityTangent"
+  ],
+  "YangEvenCuts.RigidityQuadraticSum": [
+    "YangEvenCuts.RigidityQuadraticCost"
+  ],
+  "YangEvenCuts.RigidityReference": [
+    "YangEvenCuts.RigidityMaskBound",
+    "YangEvenCuts.SubsetOmission",
+    "YangEvenCuts.SubsetInclusionBound"
+  ],
+  "YangEvenCuts.RigidityReferencePerturb": [
+    "YangEvenCuts.RigidityComparableContradiction",
+    "YangEvenCuts.RigidityExtendMaps"
+  ],
+  "YangEvenCuts.RigidityReindex": [
+    "YangEvenCuts.RigiditySeparatedData"
+  ],
+  "YangEvenCuts.RigidityScalar": [
+    "YangEvenCuts.StringExtendRate"
+  ],
+  "YangEvenCuts.RigiditySeparatedAssembly": [
+    "YangEvenCuts.RigidityLowDecompose",
+    "YangEvenCuts.RigidityZeroLoss",
+    "YangEvenCuts.RigidityOneError"
+  ],
+  "YangEvenCuts.RigiditySeparatedContradiction": [
+    "YangEvenCuts.RigiditySingleAssembly",
+    "YangEvenCuts.RigidityZeroLoss"
+  ],
+  "YangEvenCuts.RigiditySeparatedCutoff": [
+    "YangEvenCuts.RigiditySeparatedContradiction"
+  ],
+  "YangEvenCuts.RigiditySeparatedData": [
+    "YangEvenCuts.RigiditySequenceLimits",
+    "YangEvenCuts.RigidityDeficitRate"
+  ],
+  "YangEvenCuts.RigiditySeparatedEndpoint": [
+    "YangEvenCuts.RigidityStringBridge",
+    "YangEvenCuts.RigiditySeparatedCutoff"
+  ],
+  "YangEvenCuts.RigiditySeparatedLimit": [
+    "YangEvenCuts.RigiditySeparatedEndpoint"
+  ],
+  "YangEvenCuts.RigiditySeparatedLoss": [
+    "YangEvenCuts.RigidityQuadraticCost"
+  ],
+  "YangEvenCuts.RigiditySeparatedPhysical": [
+    "YangEvenCuts.RigidityShiftCost",
+    "YangEvenCuts.RigidityTail",
+    "YangEvenCuts.RigiditySplit",
+    "YangEvenCuts.RigiditySeparatedScalar"
+  ],
+  "YangEvenCuts.RigiditySeparatedScalar": [
+    "YangEvenCuts.RigidityWeightedLossScalar"
+  ],
+  "YangEvenCuts.RigiditySeparatedSequence": [
+    "YangEvenCuts.RigidityReindex",
+    "YangEvenCuts.RigidityPowerLimit",
+    "YangEvenCuts.RigidityComparableSequence"
+  ],
+  "YangEvenCuts.RigiditySequenceLimits": [
+    "YangEvenCuts.RigidityBadSequence"
+  ],
+  "YangEvenCuts.RigidityShiftCost": [
+    "YangEvenCuts.RigidityWeightedLoss",
+    "YangEvenCuts.SectorThreeEndpoint"
+  ],
+  "YangEvenCuts.RigidityShiftSum": [
+    "YangEvenCuts.RigiditySeparatedScalar"
+  ],
+  "YangEvenCuts.RigidityShiftedY": [
+    "YangEvenCuts.RigidityExtendMaps"
+  ],
+  "YangEvenCuts.RigidityShiftedYSum": [
+    "YangEvenCuts.RigidityShiftedY"
+  ],
+  "YangEvenCuts.RigidityShiftedZ": [
+    "YangEvenCuts.RigidityShiftedY"
+  ],
+  "YangEvenCuts.RigidityShiftedZSum": [
+    "YangEvenCuts.RigidityShiftedZ",
+    "YangEvenCuts.RigidityOneZero"
+  ],
+  "YangEvenCuts.RigiditySingleAssembly": [
+    "YangEvenCuts.RigidityShiftedZSum",
+    "YangEvenCuts.RigidityShiftedYSum",
+    "YangEvenCuts.RigiditySeparatedAssembly"
+  ],
+  "YangEvenCuts.RigiditySplit": [
+    "YangEvenCuts.RigidityComparableAssembly"
+  ],
+  "YangEvenCuts.RigidityStringBridge": [
+    "YangEvenCuts.RigidityDeflateRate",
+    "YangEvenCuts.RigiditySeparatedContradiction"
+  ],
+  "YangEvenCuts.RigidityStringPartners": [
+    "YangEvenCuts.RigidityDiffuseString",
+    "YangEvenCuts.StringPartners"
+  ],
+  "YangEvenCuts.RigidityTail": [
+    "YangEvenCuts.RigidityWeightedLoss"
+  ],
+  "YangEvenCuts.RigidityTangent": [
+    "YangEvenCuts.RigidityQuadraticSum"
+  ],
+  "YangEvenCuts.RigidityWeightedLoss": [
+    "YangEvenCuts.RigidityWeightedLossScalar"
+  ],
+  "YangEvenCuts.RigidityWeightedLossScalar": [
+    "YangEvenCuts.RigiditySeparatedLoss"
+  ],
+  "YangEvenCuts.RigidityZeroLoss": [
+    "YangEvenCuts.RigiditySeparatedPhysical"
+  ],
+  "YangEvenCuts.RotationAngles": [
+    "YangEvenCuts.PhysicalRotationReturn",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+  ],
+  "YangEvenCuts.RotationGramCoeff": [
+    "YangEvenCuts.ComplexRotationReturn",
+    "YangEvenCuts.EnvelopeTopPairing",
+    "YangEvenCuts.WickContractionCost"
+  ],
+  "YangEvenCuts.RotationGramSymmetry": [
+    "YangEvenCuts.RotationGramCoeff"
+  ],
+  "YangEvenCuts.RotationParticleGram": [
+    "YangEvenCuts.RotationGramSymmetry"
+  ],
+  "YangEvenCuts.RotationReturnPolynomial": [
+    "YangEvenCuts.RotationGramSymmetry"
+  ],
+  "YangEvenCuts.ScalarEstimates": [
+    "YangEvenCuts.Foundations",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.ScaledOrderTransfer": [
+    "YangEvenCuts.GradePowerAdjoint",
+    "YangEvenCuts.CoshResidualAssembly"
+  ],
+  "YangEvenCuts.SectorBlockNorm": [
+    "YangEvenCuts.SectorBlockWedge"
+  ],
+  "YangEvenCuts.SectorBlockWedge": [
+    "YangEvenCuts.SectorPatterns"
+  ],
+  "YangEvenCuts.SectorColorArray": [
+    "YangEvenCuts.SectorThreeCost",
+    "YangEvenCuts.SectorColorStrip"
+  ],
+  "YangEvenCuts.SectorColorArrayReindex": [
+    "YangEvenCuts.SectorColorArray",
+    "YangEvenCuts.SectorColorRestore"
+  ],
+  "YangEvenCuts.SectorColorAverage": [
+    "YangEvenCuts.SectorColorReindex"
+  ],
+  "YangEvenCuts.SectorColorAverageVolume": [
+    "YangEvenCuts.SectorColorAverage",
+    "YangEvenCuts.SectorPureOptimized"
+  ],
+  "YangEvenCuts.SectorColorCount": [
+    "YangEvenCuts.SectorColorLabels"
+  ],
+  "YangEvenCuts.SectorColorExact": [
+    "YangEvenCuts.SectorColorCount"
+  ],
+  "YangEvenCuts.SectorColorExpansion": [
+    "YangEvenCuts.SectorColorSignErase"
+  ],
+  "YangEvenCuts.SectorColorFullAverage": [
+    "YangEvenCuts.SectorColorGrouping",
+    "YangEvenCuts.SectorColorUniform"
+  ],
+  "YangEvenCuts.SectorColorGroupedBound": [
+    "YangEvenCuts.SectorColorArrayReindex",
+    "YangEvenCuts.SectorColorFullAverage"
+  ],
+  "YangEvenCuts.SectorColorGrouping": [
+    "YangEvenCuts.SectorColorRestore"
+  ],
+  "YangEvenCuts.SectorColorLabels": [
+    "YangEvenCuts.SectorPureScalar"
+  ],
+  "YangEvenCuts.SectorColorRebuild": [
+    "YangEvenCuts.SectorColorStrip",
+    "YangEvenCuts.SectorColorTwirl"
+  ],
+  "YangEvenCuts.SectorColorReindex": [
+    "YangEvenCuts.SectorColorExpansion"
+  ],
+  "YangEvenCuts.SectorColorRestore": [
+    "YangEvenCuts.SectorColorAverageVolume"
+  ],
+  "YangEvenCuts.SectorColorRetention": [
+    "YangEvenCuts.SectorColorCount"
+  ],
+  "YangEvenCuts.SectorColorSignErase": [
+    "YangEvenCuts.SectorColorRebuild"
+  ],
+  "YangEvenCuts.SectorColorSigns": [
+    "YangEvenCuts.SectorColorLabels"
+  ],
+  "YangEvenCuts.SectorColorStrip": [
+    "YangEvenCuts.SectorColorRetention"
+  ],
+  "YangEvenCuts.SectorColorTwirl": [
+    "YangEvenCuts.SectorColorSigns"
+  ],
+  "YangEvenCuts.SectorColorUniform": [
+    "YangEvenCuts.SectorColorExact",
+    "YangEvenCuts.SectorColorRetention"
+  ],
+  "YangEvenCuts.SectorFillNorm": [
+    "YangEvenCuts.SectorThreeSupport"
+  ],
+  "YangEvenCuts.SectorFillWedge": [
+    "YangEvenCuts.SectorFillNorm"
+  ],
+  "YangEvenCuts.SectorFillWeighted": [
+    "YangEvenCuts.SectorFillWedge"
+  ],
+  "YangEvenCuts.SectorPairedBridge": [
+    "YangEvenCuts.SectorPairedEqualityNumeric"
+  ],
+  "YangEvenCuts.SectorPairedEqualityNumeric": [
+    "YangEvenCuts.SectorPairedInduction"
+  ],
+  "YangEvenCuts.SectorPairedEqualitySplit": [
+    "YangEvenCuts.SectorPairedBridge"
+  ],
+  "YangEvenCuts.SectorPairedFinite": [
+    "YangEvenCuts.SectorYangShift"
+  ],
+  "YangEvenCuts.SectorPairedForces": [
+    "YangEvenCuts.SectorPairedStrict"
+  ],
+  "YangEvenCuts.SectorPairedGeneral": [
+    "YangEvenCuts.SectorBlockNorm"
+  ],
+  "YangEvenCuts.SectorPairedInduction": [
+    "YangEvenCuts.SectorPairedNumeric"
+  ],
+  "YangEvenCuts.SectorPairedNumeric": [
+    "YangEvenCuts.SectorPairedFinite"
+  ],
+  "YangEvenCuts.SectorPairedScalar": [
+    "YangEvenCuts.SectorYangRatios"
+  ],
+  "YangEvenCuts.SectorPairedStrict": [
+    "YangEvenCuts.SectorPairedGeneral"
+  ],
+  "YangEvenCuts.SectorPairedUniform": [
+    "YangEvenCuts.SectorPairedEqualitySplit"
+  ],
+  "YangEvenCuts.SectorPatterns": [
+    "YangEvenCuts.SectorPairedUniform"
+  ],
+  "YangEvenCuts.SectorPhaseCommon": [
+    "YangEvenCuts.SectorPhaseFactor"
+  ],
+  "YangEvenCuts.SectorPhaseConnectivity": [
+    "YangEvenCuts.SectorPhaseExchange"
+  ],
+  "YangEvenCuts.SectorPhaseExchange": [
+    "YangEvenCuts.SectorPairedForces"
+  ],
+  "YangEvenCuts.SectorPhaseFactor": [
+    "YangEvenCuts.SectorPhaseConnectivity"
+  ],
+  "YangEvenCuts.SectorPhasePower": [
+    "YangEvenCuts.SectorTriplePhaseActual"
+  ],
+  "YangEvenCuts.SectorPhaseSum": [
+    "YangEvenCuts.SectorTriplePairing"
+  ],
+  "YangEvenCuts.SectorPureBound": [
+    "YangEvenCuts.SectorFillWeighted"
+  ],
+  "YangEvenCuts.SectorPureOptimized": [
+    "YangEvenCuts.SectorPureScalar"
+  ],
+  "YangEvenCuts.SectorPureScalar": [
+    "YangEvenCuts.SectorPureBound"
+  ],
+  "YangEvenCuts.SectorThreeCost": [
+    "YangEvenCuts.SectorThreeRatio"
+  ],
+  "YangEvenCuts.SectorThreeCounts": [
+    "YangEvenCuts.SectorTripleCommonEndpoint"
+  ],
+  "YangEvenCuts.SectorThreeEndpoint": [
+    "YangEvenCuts.SectorColorGroupedBound"
+  ],
+  "YangEvenCuts.SectorThreeRatio": [
+    "YangEvenCuts.SectorTripleCommonEndpoint"
+  ],
+  "YangEvenCuts.SectorThreeSupport": [
+    "YangEvenCuts.SectorThreeCounts"
+  ],
+  "YangEvenCuts.SectorTripleCommonEndpoint": [
+    "YangEvenCuts.SectorPhasePower"
+  ],
+  "YangEvenCuts.SectorTriplePairing": [
+    "YangEvenCuts.SectorPhaseCommon"
+  ],
+  "YangEvenCuts.SectorTriplePhaseActual": [
+    "YangEvenCuts.SectorTripleSum"
+  ],
+  "YangEvenCuts.SectorTripleSum": [
+    "YangEvenCuts.SectorPhaseSum"
+  ],
+  "YangEvenCuts.SectorYangRatios": [
+    "YangEvenCuts.SubsetTangentEventual"
+  ],
+  "YangEvenCuts.SectorYangShift": [
+    "YangEvenCuts.SectorPairedScalar"
+  ],
+  "YangEvenCuts.SharpYangB26": [
+    "YangEvenCuts.SharpYangDensityAttainment",
+    "YangEvenCuts.FlatCounting"
+  ],
+  "YangEvenCuts.SharpYangDensityAttainment": [
+    "YangEvenCuts.SharpYangDensitySpectral"
+  ],
+  "YangEvenCuts.SharpYangDensitySpectral": [
+    "YangEvenCuts.SharpYangPermutation",
+    "Mathlib.Analysis.Matrix.PosDef"
+  ],
+  "YangEvenCuts.SharpYangPermutation": [
+    "YangEvenCuts.SharpYangWedge"
+  ],
+  "YangEvenCuts.SharpYangPhysicalSupport": [
+    "YangEvenCuts.SharpYangProportional"
+  ],
+  "YangEvenCuts.SharpYangProportional": [
+    "YangEvenCuts.SharpYangB26"
+  ],
+  "YangEvenCuts.SharpYangWedge": [
+    "YangEvenCuts.TripleYangTheorem",
+    "YangEvenCuts.PhysicalSpectrum"
+  ],
+  "YangEvenCuts.ShuffleAlgebra": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.SkewExterior": [
+    "YangEvenCuts.SkewNormalForm",
+    "YangEvenCuts.CoordinateFrame"
+  ],
+  "YangEvenCuts.SkewFrame": [
+    "YangEvenCuts.SkewExterior",
+    "Mathlib.Data.Matrix.Basis"
+  ],
+  "YangEvenCuts.SkewNorm": [
+    "YangEvenCuts.SkewFrame",
+    "YangEvenCuts.CutFactor"
+  ],
+  "YangEvenCuts.SkewNormalForm": [
+    "YangEvenCuts.ReusedSingularPair",
+    "Mathlib.Data.Matrix.Block",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Tactic.FinCases"
+  ],
+  "YangEvenCuts.SlotIntertwiner": [
+    "YangEvenCuts.HessianBlocks"
+  ],
+  "YangEvenCuts.SlotMomentError": [
+    "YangEvenCuts.GramFourthError",
+    "YangEvenCuts.GradeConcentrationMoments"
+  ],
+  "YangEvenCuts.SpectralBlockIterate": [
+    "YangEvenCuts.SpectralSeparation"
+  ],
+  "YangEvenCuts.SpectralCommute": [
+    "YangEvenCuts.RankOneMoments"
+  ],
+  "YangEvenCuts.SpectralDiagAlgebra": [
+    "YangEvenCuts.GramSquareRoot"
+  ],
+  "YangEvenCuts.SpectralSeparation": [
+    "Mathlib.Analysis.InnerProductSpace.Spectrum",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.StartingAngleBound": [
+    "YangEvenCuts.StartingReturnLower",
+    "YangEvenCuts.StartingEndpoint"
+  ],
+  "YangEvenCuts.StartingEndpoint": [
+    "YangEvenCuts.StartingReturnPolynomial",
+    "YangEvenCuts.StartingNumeric"
+  ],
+  "YangEvenCuts.StartingEnvelopeBound": [
+    "YangEvenCuts.StartingEnvelopeCancel",
+    "YangEvenCuts.StartingScale"
+  ],
+  "YangEvenCuts.StartingEnvelopeCancel": [
+    "YangEvenCuts.StartingScalarCancellation",
+    "YangEvenCuts.StartingStateNormalized"
+  ],
+  "YangEvenCuts.StartingMaxBound": [
+    "YangEvenCuts.StartingEnvelopeBound",
+    "YangEvenCuts.MaximizingPairHodge"
+  ],
+  "YangEvenCuts.StartingNumeric": [
+    "YangEvenCuts.StartingScalarCancellation"
+  ],
+  "YangEvenCuts.StartingReturnLower": [
+    "YangEvenCuts.StartingEnvelopeBound",
+    "YangEvenCuts.EnvelopeEndpoint"
+  ],
+  "YangEvenCuts.StartingReturnPolynomial": [
+    "YangEvenCuts.StartingMaxBound"
+  ],
+  "YangEvenCuts.StartingScalarCancellation": [
+    "YangEvenCuts.StartingTriangleWeights",
+    "YangEvenCuts.EnvelopeExactConstant"
+  ],
+  "YangEvenCuts.StartingScale": [
+    "YangEvenCuts.StartingStateProduct"
+  ],
+  "YangEvenCuts.StartingStateBound": [
+    "YangEvenCuts.StartingStateEven"
+  ],
+  "YangEvenCuts.StartingStateEven": [
+    "YangEvenCuts.StartingStateProduct"
+  ],
+  "YangEvenCuts.StartingStateNormalized": [
+    "YangEvenCuts.StartingStateBound"
+  ],
+  "YangEvenCuts.StartingStateProduct": [
+    "YangEvenCuts.PhysicalGaussian"
+  ],
+  "YangEvenCuts.StartingTriangle": [
+    "YangEvenCuts.TriangleWeights",
+    "YangEvenCuts.EnvelopeFractionWeights"
+  ],
+  "YangEvenCuts.StartingTriangleWeights": [
+    "YangEvenCuts.StartingTriangle",
+    "YangEvenCuts.WeightedOverlapScalars"
+  ],
+  "YangEvenCuts.Statements": [
+    "YangEvenCuts.Foundations"
+  ],
+  "YangEvenCuts.StringAdjacentLoss": [
+    "YangEvenCuts.StringComparable"
+  ],
+  "YangEvenCuts.StringAdjoint": [
+    "YangEvenCuts.StringWalkPhysical"
+  ],
+  "YangEvenCuts.StringArea": [
+    "YangEvenCuts.StringNormalized"
+  ],
+  "YangEvenCuts.StringAreaPhysical": [
+    "YangEvenCuts.StringArea"
+  ],
+  "YangEvenCuts.StringComparable": [
+    "YangEvenCuts.StringTransport"
+  ],
+  "YangEvenCuts.StringDeflateBound": [
+    "YangEvenCuts.StringDeflateOperator"
+  ],
+  "YangEvenCuts.StringDeflateEndpoint": [
+    "YangEvenCuts.StringDeflateUniform",
+    "YangEvenCuts.StringDeflateSum"
+  ],
+  "YangEvenCuts.StringDeflateInner": [
+    "YangEvenCuts.StringDeflateReindex",
+    "YangEvenCuts.SectorColorSignErase"
+  ],
+  "YangEvenCuts.StringDeflateLocalWeight": [
+    "YangEvenCuts.StringDeflateBound",
+    "YangEvenCuts.SubsetOneBodyDiagonal",
+    "YangEvenCuts.SubsetOmission"
+  ],
+  "YangEvenCuts.StringDeflateOperator": [
+    "YangEvenCuts.StringDeflateTangent"
+  ],
+  "YangEvenCuts.StringDeflateReindex": [
+    "YangEvenCuts.StringDeflateScalar",
+    "YangEvenCuts.SectorPairedBridge",
+    "YangEvenCuts.SectorBlockNorm"
+  ],
+  "YangEvenCuts.StringDeflateScalar": [
+    "YangEvenCuts.StringComparable",
+    "YangEvenCuts.SectorYangRatios"
+  ],
+  "YangEvenCuts.StringDeflateSum": [
+    "YangEvenCuts.StringDeflateLocalWeight",
+    "YangEvenCuts.SectorPairedGeneral"
+  ],
+  "YangEvenCuts.StringDeflateTangent": [
+    "YangEvenCuts.StringDeflateInner"
+  ],
+  "YangEvenCuts.StringDeflateUniform": [
+    "YangEvenCuts.StringDeflateLocalWeight",
+    "YangEvenCuts.SectorPairedGeneral"
+  ],
+  "YangEvenCuts.StringExtendEndpoints": [
+    "YangEvenCuts.StringAdjoint"
+  ],
+  "YangEvenCuts.StringExtendInterval": [
+    "YangEvenCuts.StringExtendEndpoints"
+  ],
+  "YangEvenCuts.StringExtendRate": [
+    "YangEvenCuts.StringExtendWedge"
+  ],
+  "YangEvenCuts.StringExtendWedge": [
+    "YangEvenCuts.StringExtendInterval",
+    "YangEvenCuts.StringDeflateOperator"
+  ],
+  "YangEvenCuts.StringIntervalPrefix": [
+    "YangEvenCuts.StringIntervalScalar"
+  ],
+  "YangEvenCuts.StringIntervalRatio": [
+    "YangEvenCuts.StringIntervalPrefix"
+  ],
+  "YangEvenCuts.StringIntervalScalar": [
+    "YangEvenCuts.StringReverse"
+  ],
+  "YangEvenCuts.StringMaps": [
+    "YangEvenCuts.StringSecondSingular",
+    "YangEvenCuts.StringScale"
+  ],
+  "YangEvenCuts.StringNormalized": [
+    "YangEvenCuts.StringMaps"
+  ],
+  "YangEvenCuts.StringPartners": [
+    "YangEvenCuts.StringComparable"
+  ],
+  "YangEvenCuts.StringReverse": [
+    "YangEvenCuts.StringAdjacentLoss"
+  ],
+  "YangEvenCuts.StringScale": [
+    "YangEvenCuts.PairAffineCreation",
+    "YangEvenCuts.SubsetPowerScale"
+  ],
+  "YangEvenCuts.StringSecondSingular": [
+    "YangEvenCuts.SubsetTangentPower",
+    "YangEvenCuts.PairAffineCreation"
+  ],
+  "YangEvenCuts.StringTransport": [
+    "YangEvenCuts.StringAreaPhysical"
+  ],
+  "YangEvenCuts.StringWalk": [
+    "YangEvenCuts.StringIntervalRatio"
+  ],
+  "YangEvenCuts.StringWalkPhysical": [
+    "YangEvenCuts.StringWalk"
+  ],
+  "YangEvenCuts.SubsetAlignment": [
+    "YangEvenCuts.SubsetCentralOperators",
+    "YangEvenCuts.SubsetAlignmentNumeric"
+  ],
+  "YangEvenCuts.SubsetAlignmentNumeric": [
+    "YangEvenCuts.SubsetCentralScale"
+  ],
+  "YangEvenCuts.SubsetBestAll": [
+    "YangEvenCuts.SubsetGradeReturnAll",
+    "YangEvenCuts.SubsetBestQuantitative",
+    "YangEvenCuts.SubsetGradeReturnEventual"
+  ],
+  "YangEvenCuts.SubsetBestCompact": [
+    "YangEvenCuts.SubsetNormalizedPower",
+    "YangEvenCuts.InverseFrameCompact"
+  ],
+  "YangEvenCuts.SubsetBestEventual": [
+    "YangEvenCuts.SubsetBestQuantitative",
+    "YangEvenCuts.SubsetGradeReturnEventual"
+  ],
+  "YangEvenCuts.SubsetBestGlobal": [
+    "YangEvenCuts.SubsetBestQualify",
+    "YangEvenCuts.SubsetBestPhase",
+    "YangEvenCuts.SubsetGramTriangle"
+  ],
+  "YangEvenCuts.SubsetBestMap": [
+    "YangEvenCuts.SubsetBestCompact",
+    "YangEvenCuts.SubsetFrameOperators"
+  ],
+  "YangEvenCuts.SubsetBestPhase": [
+    "YangEvenCuts.SubsetReturnGrade"
+  ],
+  "YangEvenCuts.SubsetBestQualify": [
+    "YangEvenCuts.SubsetGramDeviation",
+    "YangEvenCuts.SubsetReverseDiffuse",
+    "YangEvenCuts.SubsetBestMap"
+  ],
+  "YangEvenCuts.SubsetBestQuantitative": [
+    "YangEvenCuts.SubsetBestGlobal"
+  ],
+  "YangEvenCuts.SubsetBinomialWindow": [
+    "YangEvenCuts.SubsetGradeProjection",
+    "YangEvenCuts.InverseBernoulli"
+  ],
+  "YangEvenCuts.SubsetCenteredCloseness": [
+    "YangEvenCuts.SubsetFrameGram"
+  ],
+  "YangEvenCuts.SubsetCenteredVariance": [
+    "YangEvenCuts.SubsetVarianceBound"
+  ],
+  "YangEvenCuts.SubsetCentralAlignment": [
+    "YangEvenCuts.SubsetCentralExpect"
+  ],
+  "YangEvenCuts.SubsetCentralDiffuse": [
+    "YangEvenCuts.SubsetCentralWindow",
+    "YangEvenCuts.SubsetOrthogonalSplit"
+  ],
+  "YangEvenCuts.SubsetCentralExpect": [
+    "YangEvenCuts.SubsetCentralUniform"
+  ],
+  "YangEvenCuts.SubsetCentralOperators": [
+    "YangEvenCuts.SubsetCentralDiffuse",
+    "YangEvenCuts.SubsetPolarTelescope"
+  ],
+  "YangEvenCuts.SubsetCentralPolarStep": [
+    "YangEvenCuts.SubsetCentralAlignment",
+    "YangEvenCuts.SubsetGradePolar"
+  ],
+  "YangEvenCuts.SubsetCentralReturn": [
+    "YangEvenCuts.SubsetReturnErrorDefs",
+    "YangEvenCuts.SubsetCentralPolarStep",
+    "YangEvenCuts.SubsetReturnGrade"
+  ],
+  "YangEvenCuts.SubsetCentralScale": [
+    "YangEvenCuts.SubsetPowerScale",
+    "YangEvenCuts.TransportLayerNumeric"
+  ],
+  "YangEvenCuts.SubsetCentralSelection": [
+    "YangEvenCuts.SubsetCentralDiffuse",
+    "YangEvenCuts.SubsetTransportSelect",
+    "YangEvenCuts.SubsetShiftExpect"
+  ],
+  "YangEvenCuts.SubsetCentralUniform": [
+    "YangEvenCuts.SubsetShiftResidual",
+    "YangEvenCuts.SubsetCentralSelection"
+  ],
+  "YangEvenCuts.SubsetCentralWindow": [
+    "YangEvenCuts.SubsetCentralScale",
+    "YangEvenCuts.SubsetBinomialWindow"
+  ],
+  "YangEvenCuts.SubsetClipLog": [
+    "YangEvenCuts.TransportCharacterBound",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds"
+  ],
+  "YangEvenCuts.SubsetComplexPairEstimate": [
+    "YangEvenCuts.SubsetComplexPairNorm"
+  ],
+  "YangEvenCuts.SubsetComplexPairLower": [
+    "YangEvenCuts.SubsetPairLower",
+    "YangEvenCuts.SubsetPairLowerError",
+    "YangEvenCuts.SubsetComplexVariance",
+    "YangEvenCuts.SubsetInclusionBound",
+    "YangEvenCuts.SubsetContractPowerBound"
+  ],
+  "YangEvenCuts.SubsetComplexPairNorm": [
+    "YangEvenCuts.SubsetComplexPairLower"
+  ],
+  "YangEvenCuts.SubsetComplexVariance": [
+    "YangEvenCuts.SubsetVarianceBound"
+  ],
+  "YangEvenCuts.SubsetContractPowerBound": [
+    "YangEvenCuts.SubsetPairLowerError",
+    "YangEvenCuts.SubsetCenteredVariance",
+    "YangEvenCuts.SubsetRatio"
+  ],
+  "YangEvenCuts.SubsetCovRows": [
+    "YangEvenCuts.SubsetInclusion"
+  ],
+  "YangEvenCuts.SubsetCreationBound": [
+    "YangEvenCuts.SubsetFrameOperators",
+    "YangEvenCuts.BandWordAnalytic",
+    "YangEvenCuts.TwoFormCommutator"
+  ],
+  "YangEvenCuts.SubsetCrossLower": [
+    "YangEvenCuts.SubsetCrossSupport"
+  ],
+  "YangEvenCuts.SubsetCrossSupport": [
+    "YangEvenCuts.SubsetComplexPairLower",
+    "YangEvenCuts.PhysicalAnnMass"
+  ],
+  "YangEvenCuts.SubsetElementary": [
+    "YangEvenCuts.InverseBernoulli",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "YangEvenCuts.SubsetExponentialGrade": [
+    "YangEvenCuts.SubsetGradeProjection"
+  ],
+  "YangEvenCuts.SubsetFrameCovariance": [
+    "YangEvenCuts.SubsetFrameOneBody"
+  ],
+  "YangEvenCuts.SubsetFrameGram": [
+    "YangEvenCuts.SubsetOneBodyExpect",
+    "YangEvenCuts.FrameOneBodyTrace",
+    "YangEvenCuts.InverseMode"
+  ],
+  "YangEvenCuts.SubsetFrameOneBody": [
+    "YangEvenCuts.SubsetFrameGram",
+    "YangEvenCuts.InverseOddMode"
+  ],
+  "YangEvenCuts.SubsetFrameOperators": [
+    "YangEvenCuts.SubsetComplexPairEstimate",
+    "YangEvenCuts.InverseFrameExponential",
+    "YangEvenCuts.InverseMode"
+  ],
+  "YangEvenCuts.SubsetFramePair": [
+    "YangEvenCuts.SubsetFrameOperators",
+    "YangEvenCuts.SubsetPairCreation"
+  ],
+  "YangEvenCuts.SubsetGradeOperator": [
+    "YangEvenCuts.SubsetTransportSelect",
+    "YangEvenCuts.TransportCentralResidual"
+  ],
+  "YangEvenCuts.SubsetGradePolar": [
+    "YangEvenCuts.SubsetGradePolarCaps"
+  ],
+  "YangEvenCuts.SubsetGradePolarCaps": [
+    "YangEvenCuts.SubsetPolarUniform",
+    "YangEvenCuts.SubsetGradeOperator"
+  ],
+  "YangEvenCuts.SubsetGradeProjection": [
+    "YangEvenCuts.SubsetPolarSelection",
+    "YangEvenCuts.TransportYNorm"
+  ],
+  "YangEvenCuts.SubsetGradeReturnAll": [
+    "YangEvenCuts.TransportSelectionAll",
+    "YangEvenCuts.SubsetCentralReturn",
+    "YangEvenCuts.SubsetReturnCompare",
+    "YangEvenCuts.SubsetReturnCutoff",
+    "YangEvenCuts.InverseTransportBridge"
+  ],
+  "YangEvenCuts.SubsetGradeReturnEventual": [
+    "YangEvenCuts.SubsetCentralReturn",
+    "YangEvenCuts.SubsetReturnCompare",
+    "YangEvenCuts.SubsetReturnCutoff",
+    "YangEvenCuts.InverseTransportBridge"
+  ],
+  "YangEvenCuts.SubsetGramCloseness": [
+    "YangEvenCuts.SubsetCenteredCloseness",
+    "YangEvenCuts.SubsetFrameCovariance"
+  ],
+  "YangEvenCuts.SubsetGramDeviation": [
+    "YangEvenCuts.SubsetFrameCovariance"
+  ],
+  "YangEvenCuts.SubsetGramTriangle": [
+    "YangEvenCuts.SubsetGramCloseness"
+  ],
+  "YangEvenCuts.SubsetInclusion": [
+    "YangEvenCuts.SubsetLogConcave"
+  ],
+  "YangEvenCuts.SubsetInclusionBound": [
+    "YangEvenCuts.SubsetInclusionRatio",
+    "YangEvenCuts.SubsetPairDifference"
+  ],
+  "YangEvenCuts.SubsetInclusionRatio": [
+    "YangEvenCuts.SubsetRatio"
+  ],
+  "YangEvenCuts.SubsetLogConcave": [
+    "YangEvenCuts.SubsetSmallDegree"
+  ],
+  "YangEvenCuts.SubsetLower": [
+    "YangEvenCuts.SubsetUpper"
+  ],
+  "YangEvenCuts.SubsetNormalizedPower": [
+    "YangEvenCuts.InverseWeightedPower",
+    "YangEvenCuts.SubsetVarianceBound"
+  ],
+  "YangEvenCuts.SubsetOmission": [
+    "YangEvenCuts.SubsetOmissionNumeric"
+  ],
+  "YangEvenCuts.SubsetOmissionNumeric": [
+    "YangEvenCuts.SubsetRatio"
+  ],
+  "YangEvenCuts.SubsetOneBodyDiagonal": [
+    "YangEvenCuts.SubsetCrossSupport",
+    "YangEvenCuts.SubsetPairLowerError",
+    "YangEvenCuts.InverseGram"
+  ],
+  "YangEvenCuts.SubsetOneBodyExpect": [
+    "YangEvenCuts.SubsetOneBodyOffdiagNorm",
+    "YangEvenCuts.WickClassOneBodyRMS"
+  ],
+  "YangEvenCuts.SubsetOneBodyOffdiag": [
+    "YangEvenCuts.SubsetOneBodySingles",
+    "YangEvenCuts.SubsetOneBodyVariance",
+    "YangEvenCuts.IteratedPairComm"
+  ],
+  "YangEvenCuts.SubsetOneBodyOffdiagNorm": [
+    "YangEvenCuts.SubsetOneBodyOffdiag"
+  ],
+  "YangEvenCuts.SubsetOneBodySingles": [
+    "YangEvenCuts.SubsetOneBodyDiagonal"
+  ],
+  "YangEvenCuts.SubsetOneBodyVariance": [
+    "YangEvenCuts.SubsetOneBodyDiagonal",
+    "YangEvenCuts.WickPhysicalDerivative",
+    "YangEvenCuts.WickEulerMass"
+  ],
+  "YangEvenCuts.SubsetOrthogonalSplit": [
+    "YangEvenCuts.SubsetPerpendicular",
+    "YangEvenCuts.SubsetCreationBound",
+    "YangEvenCuts.SubsetGradeOperator"
+  ],
+  "YangEvenCuts.SubsetPairCreation": [
+    "YangEvenCuts.SubsetNormalizedPower"
+  ],
+  "YangEvenCuts.SubsetPairDifference": [
+    "YangEvenCuts.SubsetCovRows",
+    "YangEvenCuts.SubsetSimplex"
+  ],
+  "YangEvenCuts.SubsetPairLower": [
+    "YangEvenCuts.SubsetNormalizedPower",
+    "YangEvenCuts.InverseLocalOccupancy"
+  ],
+  "YangEvenCuts.SubsetPairLowerError": [
+    "YangEvenCuts.SubsetPairLower",
+    "YangEvenCuts.SubsetRemainingMean"
+  ],
+  "YangEvenCuts.SubsetPerpendicular": [
+    "YangEvenCuts.SubsetTwoFormSplit",
+    "YangEvenCuts.SubsetFrameOperators",
+    "YangEvenCuts.TwoFormCommutator"
+  ],
+  "YangEvenCuts.SubsetPhaseUndo": [
+    "YangEvenCuts.SubsetClipLog",
+    "YangEvenCuts.TransportCentralResidual"
+  ],
+  "YangEvenCuts.SubsetPolarApprox": [
+    "YangEvenCuts.TransportPolarIdentities"
+  ],
+  "YangEvenCuts.SubsetPolarSelection": [
+    "YangEvenCuts.SubsetFramePair"
+  ],
+  "YangEvenCuts.SubsetPolarTelescope": [
+    "YangEvenCuts.SubsetPolarApprox",
+    "YangEvenCuts.TransportPolarPower"
+  ],
+  "YangEvenCuts.SubsetPolarUniform": [
+    "YangEvenCuts.SubsetPolarTelescope"
+  ],
+  "YangEvenCuts.SubsetPowerScale": [
+    "YangEvenCuts.SubsetContractPowerBound"
+  ],
+  "YangEvenCuts.SubsetRatio": [
+    "YangEvenCuts.SubsetLower",
+    "YangEvenCuts.SubsetSmallDegree",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "YangEvenCuts.SubsetRemainingMean": [
+    "YangEvenCuts.SubsetCovRows"
+  ],
+  "YangEvenCuts.SubsetReturnCompare": [
+    "YangEvenCuts.SubsetReturnErrorDefs",
+    "YangEvenCuts.SubsetReturnRates"
+  ],
+  "YangEvenCuts.SubsetReturnCutoff": [
+    "YangEvenCuts.SubsetReturnRates",
+    "YangEvenCuts.TransportHeatScale"
+  ],
+  "YangEvenCuts.SubsetReturnErrorDefs": [
+    "YangEvenCuts.SubsetCentralUniform"
+  ],
+  "YangEvenCuts.SubsetReturnGrade": [
+    "YangEvenCuts.SubsetShiftOverlap",
+    "YangEvenCuts.SubsetPhaseUndo"
+  ],
+  "YangEvenCuts.SubsetReturnRates": [
+    "YangEvenCuts.SubsetCentralUniform"
+  ],
+  "YangEvenCuts.SubsetReverseDiffuse": [
+    "YangEvenCuts.SubsetInclusionBound",
+    "YangEvenCuts.SubsetRemainingMean"
+  ],
+  "YangEvenCuts.SubsetShiftExpect": [
+    "YangEvenCuts.SubsetGradeOperator"
+  ],
+  "YangEvenCuts.SubsetShiftOverlap": [
+    "YangEvenCuts.SubsetPolarTelescope"
+  ],
+  "YangEvenCuts.SubsetShiftResidual": [
+    "YangEvenCuts.SubsetAlignment"
+  ],
+  "YangEvenCuts.SubsetSimplex": [
+    "YangEvenCuts.SubsetElementary",
+    "YangEvenCuts.InversePairedCompact"
+  ],
+  "YangEvenCuts.SubsetSmallDegree": [
+    "YangEvenCuts.SubsetElementary"
+  ],
+  "YangEvenCuts.SubsetTangentAll": [
+    "YangEvenCuts.SubsetBestAll",
+    "YangEvenCuts.SubsetTangentSectors"
+  ],
+  "YangEvenCuts.SubsetTangentEndpoint": [
+    "YangEvenCuts.SubsetTangentStationary"
+  ],
+  "YangEvenCuts.SubsetTangentEventual": [
+    "YangEvenCuts.SubsetTangentSectors"
+  ],
+  "YangEvenCuts.SubsetTangentGlobal": [
+    "YangEvenCuts.SubsetTangentPower"
+  ],
+  "YangEvenCuts.SubsetTangentPower": [
+    "YangEvenCuts.SubsetBestEventual",
+    "YangEvenCuts.InversePairDerivative"
+  ],
+  "YangEvenCuts.SubsetTangentSectors": [
+    "YangEvenCuts.SubsetTangentEndpoint"
+  ],
+  "YangEvenCuts.SubsetTangentStationary": [
+    "YangEvenCuts.SubsetTangentGlobal"
+  ],
+  "YangEvenCuts.SubsetTransportSelect": [
+    "YangEvenCuts.TransportSlot",
+    "YangEvenCuts.SubsetBinomialWindow",
+    "YangEvenCuts.SubsetExponentialGrade"
+  ],
+  "YangEvenCuts.SubsetTwoFormSplit": [
+    "YangEvenCuts.SubsetCrossLower"
+  ],
+  "YangEvenCuts.SubsetUpper": [
+    "YangEvenCuts.SubsetSimplex"
+  ],
+  "YangEvenCuts.SubsetVariance": [
+    "YangEvenCuts.SubsetCovRows"
+  ],
+  "YangEvenCuts.SubsetVarianceBound": [
+    "YangEvenCuts.SubsetVariance"
+  ],
+  "YangEvenCuts.TensorPowerWedge": [
+    "YangEvenCuts.BlockWedgeTensor",
+    "YangEvenCuts.WeightedWedgePolynomial",
+    "Mathlib.Analysis.SpecificLimits.Normed"
+  ],
+  "YangEvenCuts.TransferConstant": [
+    "YangEvenCuts.MaximumAttainment"
+  ],
+  "YangEvenCuts.TransportActualCostEdge": [
+    "YangEvenCuts.TransportCostSupport",
+    "YangEvenCuts.TransportCharacterDifference",
+    "YangEvenCuts.TransportCharacterSecond",
+    "YangEvenCuts.TransportPhysicalCharacter",
+    "YangEvenCuts.TransportEdgeError"
+  ],
+  "YangEvenCuts.TransportActualCostEdgeSecond": [
+    "YangEvenCuts.TransportActualCostEdge"
+  ],
+  "YangEvenCuts.TransportAnchoredDrift": [
+    "YangEvenCuts.TransportSortedNeighbor"
+  ],
+  "YangEvenCuts.TransportBilinearError": [
+    "YangEvenCuts.TransportInterpolation"
+  ],
+  "YangEvenCuts.TransportBinomialTail": [
+    "YangEvenCuts.PrimitiveBinomial",
+    "YangEvenCuts.TransportLocalTaylor"
+  ],
+  "YangEvenCuts.TransportBinomialWeight": [
+    "YangEvenCuts.TransportMultinomialLog",
+    "YangEvenCuts.EnvelopeFractionWeights",
+    "YangEvenCuts.FlatCounting"
+  ],
+  "YangEvenCuts.TransportCenteredLocal": [
+    "YangEvenCuts.TransportCenteredTriangle",
+    "YangEvenCuts.TransportLocalUniform",
+    "YangEvenCuts.TransportRoundedLocal"
+  ],
+  "YangEvenCuts.TransportCenteredTriangle": [
+    "YangEvenCuts.TransportMultiTail"
+  ],
+  "YangEvenCuts.TransportCentralJoint": [
+    "YangEvenCuts.TransportGradeDomination",
+    "YangEvenCuts.PairCentralEventual",
+    "YangEvenCuts.TransportCentralResidual"
+  ],
+  "YangEvenCuts.TransportCentralResidual": [
+    "YangEvenCuts.TransportLayerNorm",
+    "YangEvenCuts.PairCentralEventual"
+  ],
+  "YangEvenCuts.TransportCharacterBound": [
+    "YangEvenCuts.TransportVolumeBound",
+    "YangEvenCuts.TransportSignedGrade"
+  ],
+  "YangEvenCuts.TransportCharacterDifference": [
+    "YangEvenCuts.TransportPhysicalDifference",
+    "YangEvenCuts.TransportVolumeFourier"
+  ],
+  "YangEvenCuts.TransportCharacterSecond": [
+    "YangEvenCuts.TransportPhysicalSecond",
+    "YangEvenCuts.TransportVolumeFourier"
+  ],
+  "YangEvenCuts.TransportChebMoments": [
+    "YangEvenCuts.TransportMomentBounds",
+    "YangEvenCuts.TransportCovarianceParams"
+  ],
+  "YangEvenCuts.TransportChebSelect": [
+    "YangEvenCuts.TransportChebMoments"
+  ],
+  "YangEvenCuts.TransportComparison": [
+    "YangEvenCuts.TransportPhysicalEstimate",
+    "YangEvenCuts.TransportProjectionError",
+    "YangEvenCuts.PairCentralEventual"
+  ],
+  "YangEvenCuts.TransportComparisonBundle": [
+    "YangEvenCuts.TransportComparison"
+  ],
+  "YangEvenCuts.TransportComparisonBundleAll": [
+    "YangEvenCuts.TransportComparison"
+  ],
+  "YangEvenCuts.TransportCorrelation": [
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "YangEvenCuts.TransportCostGaussian": [
+    "YangEvenCuts.TransportFourierCost",
+    "YangEvenCuts.TransportGaussianCharacter"
+  ],
+  "YangEvenCuts.TransportCostPower": [
+    "YangEvenCuts.TransportFourierCost"
+  ],
+  "YangEvenCuts.TransportCostSeries": [
+    "YangEvenCuts.TransportCostPower",
+    "Mathlib.Analysis.Normed.Algebra.Exponential",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "YangEvenCuts.TransportCostSupport": [
+    "YangEvenCuts.TransportFourierCost",
+    "YangEvenCuts.TransportVolumeFourier",
+    "YangEvenCuts.TransportLogWindow"
+  ],
+  "YangEvenCuts.TransportCovarianceParams": [
+    "YangEvenCuts.TransportCorrelation",
+    "YangEvenCuts.ConcentrationScale"
+  ],
+  "YangEvenCuts.TransportDeficit": [
+    "YangEvenCuts.PairAffineHomogeneous"
+  ],
+  "YangEvenCuts.TransportDensityCovariance": [
+    "YangEvenCuts.TransportDensityVariation",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "YangEvenCuts.TransportDensityVariation": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "YangEvenCuts.TransportDerivativeNumeric": [
+    "YangEvenCuts.TransportGridErrorAll",
+    "YangEvenCuts.TransportIntegrals"
+  ],
+  "YangEvenCuts.TransportDistributionMatching": [
+    "YangEvenCuts.TransportMultiTail",
+    "YangEvenCuts.TransportRoundedLocal"
+  ],
+  "YangEvenCuts.TransportDomination": [
+    "YangEvenCuts.MajoranaPowerJensen",
+    "YangEvenCuts.GradeSpectralInvariant"
+  ],
+  "YangEvenCuts.TransportEdgeError": [
+    "YangEvenCuts.TransportCostSeries"
+  ],
+  "YangEvenCuts.TransportErrorExpectation": [
+    "YangEvenCuts.TransportMomentBounds"
+  ],
+  "YangEvenCuts.TransportFTCBound": [
+    "YangEvenCuts.TransportSteinReal",
+    "Mathlib.Analysis.Calculus.MeanValue"
+  ],
+  "YangEvenCuts.TransportFactorBounds": [
+    "YangEvenCuts.TransportLayerConditions"
+  ],
+  "YangEvenCuts.TransportFiniteErrors": [
+    "YangEvenCuts.TransportRayError",
+    "YangEvenCuts.TransportSteinProduct"
+  ],
+  "YangEvenCuts.TransportFiniteHeat": [
+    "YangEvenCuts.TransportFiniteIntegrals",
+    "YangEvenCuts.TransportHeatOne"
+  ],
+  "YangEvenCuts.TransportFiniteIntegrals": [
+    "YangEvenCuts.TransportFiniteErrors"
+  ],
+  "YangEvenCuts.TransportFourierCost": [
+    "YangEvenCuts.TransportFourierRepresentation"
+  ],
+  "YangEvenCuts.TransportFourierDifference": [
+    "YangEvenCuts.TransportCharacterDifference"
+  ],
+  "YangEvenCuts.TransportFourierRepresentation": [
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FunProp"
+  ],
+  "YangEvenCuts.TransportFourierSecond": [
+    "YangEvenCuts.TransportCharacterSecond"
+  ],
+  "YangEvenCuts.TransportGaussianCenteredLaw": [
+    "YangEvenCuts.TransportGaussianDensityLaw"
+  ],
+  "YangEvenCuts.TransportGaussianCharacter": [
+    "YangEvenCuts.TransportFourierRepresentation",
+    "Mathlib.Probability.Distributions.Gaussian.Real",
+    "Mathlib.MeasureTheory.Integral.Prod"
+  ],
+  "YangEvenCuts.TransportGaussianDensityLaw": [
+    "YangEvenCuts.TransportGaussianCharacter",
+    "YangEvenCuts.TransportDensityCovariance"
+  ],
+  "YangEvenCuts.TransportGaussianDerivative": [
+    "YangEvenCuts.TransportGaussianMinScale",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+    "Mathlib.Analysis.Complex.RealDeriv"
+  ],
+  "YangEvenCuts.TransportGaussianEdge": [
+    "YangEvenCuts.TransportGaussianMinScale",
+    "YangEvenCuts.TransportEdgeError"
+  ],
+  "YangEvenCuts.TransportGaussianHat": [
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.TransportGaussianLineCost": [
+    "YangEvenCuts.TransportGaussianMoments"
+  ],
+  "YangEvenCuts.TransportGaussianMarginals": [
+    "YangEvenCuts.TransportSteinPushforward",
+    "YangEvenCuts.TransportGaussianDerivative",
+    "YangEvenCuts.TransportGaussianMinScale"
+  ],
+  "YangEvenCuts.TransportGaussianMinScale": [
+    "YangEvenCuts.TransportGaussianPolynomial",
+    "YangEvenCuts.TransportSmoothCutoff",
+    "YangEvenCuts.TransportCostPower",
+    "YangEvenCuts.TransportCostSupport"
+  ],
+  "YangEvenCuts.TransportGaussianMoments": [
+    "YangEvenCuts.TransportFourierCost",
+    "YangEvenCuts.TransportGaussianCharacter"
+  ],
+  "YangEvenCuts.TransportGaussianNull": [
+    "YangEvenCuts.TransportGaussianMarginals",
+    "YangEvenCuts.TransportRayIntegral"
+  ],
+  "YangEvenCuts.TransportGaussianPolynomial": [
+    "YangEvenCuts.TransportGaussianLineCost"
+  ],
+  "YangEvenCuts.TransportGaussianTailMoments": [
+    "YangEvenCuts.TransportMomentBounds",
+    "YangEvenCuts.TransportGaussianNull"
+  ],
+  "YangEvenCuts.TransportGradeDomination": [
+    "YangEvenCuts.TransportDomination",
+    "YangEvenCuts.TransportGradeShift"
+  ],
+  "YangEvenCuts.TransportGradeShift": [
+    "YangEvenCuts.TransportPhysical"
+  ],
+  "YangEvenCuts.TransportGrid": [
+    "YangEvenCuts.TransportActualCostEdgeSecond",
+    "YangEvenCuts.TransportBilinearError"
+  ],
+  "YangEvenCuts.TransportGridAnalytic": [
+    "YangEvenCuts.TransportGridEdges",
+    "YangEvenCuts.TransportGaussianEdge"
+  ],
+  "YangEvenCuts.TransportGridBounds": [
+    "YangEvenCuts.TransportGrid"
+  ],
+  "YangEvenCuts.TransportGridCoeff": [
+    "YangEvenCuts.TransportGridBounds",
+    "YangEvenCuts.TransportInterpLinear"
+  ],
+  "YangEvenCuts.TransportGridEdges": [
+    "YangEvenCuts.TransportGridBounds"
+  ],
+  "YangEvenCuts.TransportGridErrorAll": [
+    "YangEvenCuts.TransportGridTail"
+  ],
+  "YangEvenCuts.TransportGridHeat": [
+    "YangEvenCuts.TransportGridCoeff",
+    "YangEvenCuts.TransportGridAnalytic",
+    "YangEvenCuts.TransportFiniteHeat"
+  ],
+  "YangEvenCuts.TransportGridHeatBound": [
+    "YangEvenCuts.TransportHeatMoment",
+    "YangEvenCuts.TransportGridHeatFormula",
+    "YangEvenCuts.TransportHeatNormCombine"
+  ],
+  "YangEvenCuts.TransportGridHeatFormula": [
+    "YangEvenCuts.TransportGridRayExpectation"
+  ],
+  "YangEvenCuts.TransportGridHeatZero": [
+    "YangEvenCuts.TransportGridHeat",
+    "YangEvenCuts.TransportHeatContinuity"
+  ],
+  "YangEvenCuts.TransportGridOrigin": [
+    "YangEvenCuts.TransportPhysicalExpectation"
+  ],
+  "YangEvenCuts.TransportGridRayBound": [
+    "YangEvenCuts.TransportGridErrorAll",
+    "YangEvenCuts.TransportGridHeat",
+    "YangEvenCuts.TransportGaussianTailMoments"
+  ],
+  "YangEvenCuts.TransportGridRayExpectation": [
+    "YangEvenCuts.TransportGridRayBound",
+    "YangEvenCuts.TransportErrorExpectation"
+  ],
+  "YangEvenCuts.TransportGridTail": [
+    "YangEvenCuts.TransportGridAnalytic"
+  ],
+  "YangEvenCuts.TransportGridWindowEventual": [
+    "YangEvenCuts.TransportGrid",
+    "YangEvenCuts.TransportWindowEventual",
+    "YangEvenCuts.ConcentrationScale"
+  ],
+  "YangEvenCuts.TransportHeatCancel": [
+    "YangEvenCuts.TransportRayError"
+  ],
+  "YangEvenCuts.TransportHeatCharacteristic": [
+    "YangEvenCuts.TransportRawGridBound"
+  ],
+  "YangEvenCuts.TransportHeatContinuity": [
+    "YangEvenCuts.TransportFiniteHeat"
+  ],
+  "YangEvenCuts.TransportHeatEnvelope": [
+    "YangEvenCuts.TransportDerivativeNumeric"
+  ],
+  "YangEvenCuts.TransportHeatIntegrated": [
+    "YangEvenCuts.TransportGridHeatBound",
+    "YangEvenCuts.TransportHeatEnvelope",
+    "YangEvenCuts.TransportGridHeatZero",
+    "YangEvenCuts.TransportFTCBound"
+  ],
+  "YangEvenCuts.TransportHeatMoment": [
+    "YangEvenCuts.TransportHeatSymbols"
+  ],
+  "YangEvenCuts.TransportHeatNormCombine": [
+    "YangEvenCuts.TransportDerivativeNumeric"
+  ],
+  "YangEvenCuts.TransportHeatOne": [
+    "YangEvenCuts.TransportHeatCancel"
+  ],
+  "YangEvenCuts.TransportHeatScale": [
+    "YangEvenCuts.TransportHeatIntegrated",
+    "YangEvenCuts.TransportCovarianceParams",
+    "YangEvenCuts.TransportGridWindowEventual"
+  ],
+  "YangEvenCuts.TransportHeatSymbols": [
+    "YangEvenCuts.TransportGridRayExpectation"
+  ],
+  "YangEvenCuts.TransportIntegrals": [
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "YangEvenCuts.TransportInterpLinear": [
+    "YangEvenCuts.TransportInterpPair"
+  ],
+  "YangEvenCuts.TransportInterpPair": [
+    "YangEvenCuts.TransportInterpolationLipschitz"
+  ],
+  "YangEvenCuts.TransportInterpolation": [
+    "YangEvenCuts.TransportEdgeError",
+    "Mathlib.Topology.Algebra.Order.Floor",
+    "Mathlib.Analysis.Complex.RealDeriv",
+    "Mathlib.Analysis.Calculus.Deriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Add"
+  ],
+  "YangEvenCuts.TransportInterpolationLipschitz": [
+    "YangEvenCuts.TransportBilinearError"
+  ],
+  "YangEvenCuts.TransportInverseInputs": [
+    "YangEvenCuts.TransportNormalize"
+  ],
+  "YangEvenCuts.TransportIterate": [
+    "YangEvenCuts.TransportHeatScale"
+  ],
+  "YangEvenCuts.TransportLatticeMatch": [
+    "YangEvenCuts.TransportRoundedUniform",
+    "YangEvenCuts.TransportCenteredLocal",
+    "YangEvenCuts.TransportRoundedBadTail",
+    "YangEvenCuts.TransportDistributionMatching"
+  ],
+  "YangEvenCuts.TransportLatticeRate": [
+    "YangEvenCuts.TransportHeatScale"
+  ],
+  "YangEvenCuts.TransportLayerConditions": [
+    "YangEvenCuts.TransportLayerNumeric"
+  ],
+  "YangEvenCuts.TransportLayerDom": [
+    "YangEvenCuts.TransportPhysicalQuad"
+  ],
+  "YangEvenCuts.TransportLayerNorm": [
+    "YangEvenCuts.TransportLayerDom"
+  ],
+  "YangEvenCuts.TransportLayerNumeric": [
+    "YangEvenCuts.PairAffineFrame",
+    "YangEvenCuts.TransferConstant"
+  ],
+  "YangEvenCuts.TransportLocalSlot": [
+    "YangEvenCuts.TransportLocalTaylor"
+  ],
+  "YangEvenCuts.TransportLocalTaylor": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.Calculus.MeanValue",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.TransportLocalUniform": [
+    "YangEvenCuts.TransportRelativeError"
+  ],
+  "YangEvenCuts.TransportLogWindow": [
+    "YangEvenCuts.TransportSpectralSymbol"
+  ],
+  "YangEvenCuts.TransportMomentBounds": [
+    "YangEvenCuts.TransportGaussianMarginals",
+    "YangEvenCuts.TransportRayError"
+  ],
+  "YangEvenCuts.TransportMultiTail": [
+    "YangEvenCuts.TransportMultinomialTriangle"
+  ],
+  "YangEvenCuts.TransportMultinomialLocal": [
+    "YangEvenCuts.TransportMultinomialLog"
+  ],
+  "YangEvenCuts.TransportMultinomialLog": [
+    "YangEvenCuts.TransportStirlingSharp",
+    "YangEvenCuts.TransportLocalSlot"
+  ],
+  "YangEvenCuts.TransportMultinomialMarginal": [
+    "YangEvenCuts.PrimitiveBinomial",
+    "YangEvenCuts.TransportMultinomialLog"
+  ],
+  "YangEvenCuts.TransportMultinomialTriangle": [
+    "YangEvenCuts.TransportMultinomialMarginal",
+    "YangEvenCuts.TransportBinomialTail"
+  ],
+  "YangEvenCuts.TransportNear": [
+    "YangEvenCuts.TransportNearNumeric",
+    "YangEvenCuts.TransportAnchoredDrift"
+  ],
+  "YangEvenCuts.TransportNearMax": [
+    "YangEvenCuts.TransportNear"
+  ],
+  "YangEvenCuts.TransportNearNumeric": [
+    "YangEvenCuts.TransportComparison",
+    "YangEvenCuts.TransportIterate",
+    "YangEvenCuts.TransportRhoEntropy"
+  ],
+  "YangEvenCuts.TransportNeighbor": [
+    "YangEvenCuts.TransportRawGridBound",
+    "YangEvenCuts.MaximumAttainment"
+  ],
+  "YangEvenCuts.TransportNeighborDrift": [
+    "YangEvenCuts.TransportNeighbor",
+    "YangEvenCuts.TransportWindowCutoff"
+  ],
+  "YangEvenCuts.TransportNeighborGrid": [
+    "YangEvenCuts.TransportNeighbor",
+    "YangEvenCuts.TransportPaperWeights"
+  ],
+  "YangEvenCuts.TransportNormalize": [
+    "YangEvenCuts.TransportYSupport"
+  ],
+  "YangEvenCuts.TransportOneStepAbstract": [
+    "YangEvenCuts.TransportSquareRoot",
+    "YangEvenCuts.TransportPolarIdentities"
+  ],
+  "YangEvenCuts.TransportOneStepActual": [
+    "YangEvenCuts.TransportOneStepProjected",
+    "YangEvenCuts.TransportOneStepResidual",
+    "YangEvenCuts.TransportCentralJoint"
+  ],
+  "YangEvenCuts.TransportOneStepEventual": [
+    "YangEvenCuts.TransportOneStepActual",
+    "YangEvenCuts.TransportWindowEventual"
+  ],
+  "YangEvenCuts.TransportOneStepNumeric": [
+    "YangEvenCuts.TransportFactorBounds"
+  ],
+  "YangEvenCuts.TransportOneStepProjected": [
+    "YangEvenCuts.TransportOneStepAbstract"
+  ],
+  "YangEvenCuts.TransportOneStepResidual": [
+    "YangEvenCuts.TransportPhysicalRefine",
+    "YangEvenCuts.TransportOneStepNumeric",
+    "YangEvenCuts.TransportScalarResidual"
+  ],
+  "YangEvenCuts.TransportPaperHeat": [
+    "YangEvenCuts.TransportHeatScale"
+  ],
+  "YangEvenCuts.TransportPaperMatch": [
+    "YangEvenCuts.TransportLatticeMatch",
+    "YangEvenCuts.TransportLatticeRate"
+  ],
+  "YangEvenCuts.TransportPaperWeights": [
+    "YangEvenCuts.TransportHeatCharacteristic"
+  ],
+  "YangEvenCuts.TransportPhysical": [
+    "YangEvenCuts.TransportPolarPower",
+    "YangEvenCuts.PairAffineCreation",
+    "YangEvenCuts.TwoFormCommutator",
+    "YangEvenCuts.NormalizedContraction"
+  ],
+  "YangEvenCuts.TransportPhysicalCharacter": [
+    "YangEvenCuts.TransportCharacterBound",
+    "YangEvenCuts.TransportVolumeFourier"
+  ],
+  "YangEvenCuts.TransportPhysicalDifference": [
+    "YangEvenCuts.TransportSlot",
+    "YangEvenCuts.TransportVolumeExchange"
+  ],
+  "YangEvenCuts.TransportPhysicalEstimate": [
+    "YangEvenCuts.TransportGridOrigin"
+  ],
+  "YangEvenCuts.TransportPhysicalExpectation": [
+    "YangEvenCuts.TransportWeightedTerm",
+    "YangEvenCuts.TransportRawExpectation"
+  ],
+  "YangEvenCuts.TransportPhysicalQuad": [
+    "YangEvenCuts.TransportGradeDomination",
+    "YangEvenCuts.TransportDeficit",
+    "YangEvenCuts.TransportLayerNumeric"
+  ],
+  "YangEvenCuts.TransportPhysicalRefine": [
+    "YangEvenCuts.TransportShiftH"
+  ],
+  "YangEvenCuts.TransportPhysicalSecond": [
+    "YangEvenCuts.TransportPhysicalDifference",
+    "YangEvenCuts.MaximumSymmetry"
+  ],
+  "YangEvenCuts.TransportPolarBase": [
+    "YangEvenCuts.SpectralDiagAlgebra",
+    "YangEvenCuts.SpectralCommute",
+    "YangEvenCuts.ConjugationResidual"
+  ],
+  "YangEvenCuts.TransportPolarCross": [
+    "YangEvenCuts.TransportPolarBase"
+  ],
+  "YangEvenCuts.TransportPolarIdentities": [
+    "YangEvenCuts.TransportPolarCross"
+  ],
+  "YangEvenCuts.TransportPolarPower": [
+    "YangEvenCuts.TransportPolarCross"
+  ],
+  "YangEvenCuts.TransportProjectionError": [
+    "YangEvenCuts.TransportVolumeBound"
+  ],
+  "YangEvenCuts.TransportRawExpectation": [
+    "YangEvenCuts.TransportHeatCharacteristic"
+  ],
+  "YangEvenCuts.TransportRawGrid": [
+    "YangEvenCuts.TransportRoundedHeat",
+    "YangEvenCuts.TransportPaperMatch"
+  ],
+  "YangEvenCuts.TransportRawGridBound": [
+    "YangEvenCuts.TransportRawGrid"
+  ],
+  "YangEvenCuts.TransportRayDerivative": [
+    "YangEvenCuts.TransportBilinearError"
+  ],
+  "YangEvenCuts.TransportRayError": [
+    "YangEvenCuts.TransportScaledStein",
+    "YangEvenCuts.TransportGaussianDerivative"
+  ],
+  "YangEvenCuts.TransportRayIntegral": [
+    "YangEvenCuts.TransportSteinCorrelated",
+    "Mathlib.Analysis.Calculus.ParametricIntegral"
+  ],
+  "YangEvenCuts.TransportRefinedShift": [
+    "YangEvenCuts.TransportPolarPower"
+  ],
+  "YangEvenCuts.TransportRefinedSigned": [
+    "YangEvenCuts.TransportRefinedShift"
+  ],
+  "YangEvenCuts.TransportRelativeError": [
+    "YangEvenCuts.TransportMultinomialLocal"
+  ],
+  "YangEvenCuts.TransportRhoEntropy": [
+    "YangEvenCuts.TransportNeighbor",
+    "YangEvenCuts.EnvelopeEndpoint"
+  ],
+  "YangEvenCuts.TransportRootExp": [
+    "YangEvenCuts.TransportLogWindow"
+  ],
+  "YangEvenCuts.TransportRoundInterpolation": [
+    "YangEvenCuts.TransportRoundKernel"
+  ],
+  "YangEvenCuts.TransportRoundKernel": [
+    "YangEvenCuts.TransportGaussianHat",
+    "YangEvenCuts.TransportInterpolation"
+  ],
+  "YangEvenCuts.TransportRoundTail": [
+    "YangEvenCuts.TransportRoundInterpolation",
+    "Mathlib.MeasureTheory.Function.Floor"
+  ],
+  "YangEvenCuts.TransportRoundedBadTail": [
+    "YangEvenCuts.TransportRoundedTailMass"
+  ],
+  "YangEvenCuts.TransportRoundedHeat": [
+    "YangEvenCuts.TransportPaperHeat",
+    "YangEvenCuts.TransportRoundedBadTail"
+  ],
+  "YangEvenCuts.TransportRoundedLocal": [
+    "YangEvenCuts.TransportRoundedMass"
+  ],
+  "YangEvenCuts.TransportRoundedMass": [
+    "YangEvenCuts.TransportRoundTail",
+    "YangEvenCuts.TransportGaussianCenteredLaw",
+    "YangEvenCuts.TransportRelativeError"
+  ],
+  "YangEvenCuts.TransportRoundedTailMass": [
+    "YangEvenCuts.TransportRoundedMass",
+    "YangEvenCuts.TransportGaussianNull",
+    "YangEvenCuts.TransportMomentBounds",
+    "YangEvenCuts.TransportMultiTail"
+  ],
+  "YangEvenCuts.TransportRoundedUniform": [
+    "YangEvenCuts.TransportRoundedLocal",
+    "YangEvenCuts.TransportLocalUniform"
+  ],
+  "YangEvenCuts.TransportScalarResidual": [
+    "YangEvenCuts.TransportOneStepAbstract"
+  ],
+  "YangEvenCuts.TransportScaledStein": [
+    "YangEvenCuts.TransportRayIntegral"
+  ],
+  "YangEvenCuts.TransportSelection": [
+    "YangEvenCuts.TransportComparisonBundle",
+    "YangEvenCuts.TransportNearMax",
+    "YangEvenCuts.TransportChebSelect"
+  ],
+  "YangEvenCuts.TransportSelectionAll": [
+    "YangEvenCuts.TransportComparisonBundleAll",
+    "YangEvenCuts.TransportSelection",
+    "YangEvenCuts.TransportComparisonBundle",
+    "YangEvenCuts.TransportNearMax",
+    "YangEvenCuts.TransportChebSelect"
+  ],
+  "YangEvenCuts.TransportShiftH": [
+    "YangEvenCuts.TransportCentralResidual",
+    "YangEvenCuts.TransportLayerConditions",
+    "YangEvenCuts.TransportSignedGrade",
+    "YangEvenCuts.TransportRefinedSigned"
+  ],
+  "YangEvenCuts.TransportSignedGrade": [
+    "YangEvenCuts.TransportGradeShift"
+  ],
+  "YangEvenCuts.TransportSlot": [
+    "YangEvenCuts.TransportStepFock",
+    "YangEvenCuts.TransportYangRatio"
+  ],
+  "YangEvenCuts.TransportSmoothCutoff": [
+    "YangEvenCuts.TransportFourierCost",
+    "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+    "Mathlib.Analysis.Calculus.BumpFunction.InnerProduct"
+  ],
+  "YangEvenCuts.TransportSort": [
+    "YangEvenCuts.TransportRhoEntropy"
+  ],
+  "YangEvenCuts.TransportSortedNeighbor": [
+    "YangEvenCuts.TransportNeighborDrift",
+    "YangEvenCuts.TransportSort"
+  ],
+  "YangEvenCuts.TransportSpectralExpansion": [
+    "YangEvenCuts.TransportSpectralSymbol",
+    "YangEvenCuts.TransportFourierRepresentation",
+    "YangEvenCuts.WedgeFockBilinear",
+    "YangEvenCuts.VolumeTransfer"
+  ],
+  "YangEvenCuts.TransportSpectralSymbol": [
+    "YangEvenCuts.TransportCentralJoint",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+  ],
+  "YangEvenCuts.TransportSquareRoot": [
+    "YangEvenCuts.TransportPolarBase",
+    "YangEvenCuts.SpectralBlockIterate"
+  ],
+  "YangEvenCuts.TransportSteinComplex": [
+    "YangEvenCuts.TransportSteinGaussian",
+    "Mathlib.Analysis.Calculus.Rademacher"
+  ],
+  "YangEvenCuts.TransportSteinCorrelated": [
+    "YangEvenCuts.TransportSteinProduct"
+  ],
+  "YangEvenCuts.TransportSteinGaussian": [
+    "YangEvenCuts.TransportSteinReal"
+  ],
+  "YangEvenCuts.TransportSteinProduct": [
+    "YangEvenCuts.TransportSteinComplex"
+  ],
+  "YangEvenCuts.TransportSteinPushforward": [
+    "YangEvenCuts.TransportSteinCorrelated"
+  ],
+  "YangEvenCuts.TransportSteinReal": [
+    "YangEvenCuts.TransportGaussianCharacter",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun",
+    "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+    "Mathlib.Analysis.Calculus.FDeriv.Measurable",
+    "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral"
+  ],
+  "YangEvenCuts.TransportStepFock": [
+    "YangEvenCuts.TransportOneStepActual",
+    "YangEvenCuts.TransportRootExp",
+    "YangEvenCuts.TransportTiltExpansion"
+  ],
+  "YangEvenCuts.TransportStirlingSharp": [
+    "Mathlib.Analysis.SpecialFunctions.Stirling",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.TransportTiltExpansion": [
+    "YangEvenCuts.TransportCharacterBound",
+    "YangEvenCuts.TransportLogWindow"
+  ],
+  "YangEvenCuts.TransportTriangleCollapse": [
+    "YangEvenCuts.TransportCenteredTriangle"
+  ],
+  "YangEvenCuts.TransportVolumeBound": [
+    "YangEvenCuts.TransportSpectralExpansion",
+    "YangEvenCuts.MaximumTransfer",
+    "YangEvenCuts.TransportGradeDomination"
+  ],
+  "YangEvenCuts.TransportVolumeExchange": [
+    "YangEvenCuts.TransportVolumeBound"
+  ],
+  "YangEvenCuts.TransportVolumeFourier": [
+    "YangEvenCuts.TransportCharacterBound"
+  ],
+  "YangEvenCuts.TransportWeightedExpansion": [
+    "YangEvenCuts.TransportWeightedY",
+    "YangEvenCuts.TransportTriangleCollapse"
+  ],
+  "YangEvenCuts.TransportWeightedTerm": [
+    "YangEvenCuts.TransportWeightedExpansion"
+  ],
+  "YangEvenCuts.TransportWeightedY": [
+    "YangEvenCuts.TransportYNorm",
+    "YangEvenCuts.ManyFractionVolume"
+  ],
+  "YangEvenCuts.TransportWindowCutoff": [
+    "YangEvenCuts.TransportOneStepNumeric",
+    "YangEvenCuts.PairCentralNumeric"
+  ],
+  "YangEvenCuts.TransportWindowEventual": [
+    "YangEvenCuts.TransportWindowCutoff"
+  ],
+  "YangEvenCuts.TransportY": [
+    "YangEvenCuts.TransportBinomialWeight",
+    "YangEvenCuts.TransportNeighborGrid"
+  ],
+  "YangEvenCuts.TransportYNorm": [
+    "YangEvenCuts.TransportY"
+  ],
+  "YangEvenCuts.TransportYSupport": [
+    "YangEvenCuts.TransportSelection"
+  ],
+  "YangEvenCuts.TransportYangRatio": [
+    "YangEvenCuts.TransportOneStepActual"
+  ],
+  "YangEvenCuts.TriangleWeights": [
+    "Mathlib.Analysis.SpecialFunctions.Sqrt",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "YangEvenCuts.TripleYangTheorem": [
+    "YangEvenCuts.RigidityAllMaxTheorem",
+    "YangEvenCuts.RigidityCommonFrame"
+  ],
+  "YangEvenCuts.TwoCopyCAR": [
+    "YangEvenCuts.TwoCopyTensor",
+    "YangEvenCuts.GenericPairCAR"
+  ],
+  "YangEvenCuts.TwoCopyCreationExp": [
+    "YangEvenCuts.TwoCopyFiniteExp"
+  ],
+  "YangEvenCuts.TwoCopyDilationFactor": [
+    "YangEvenCuts.TwoCopyRotationAlgebra"
+  ],
+  "YangEvenCuts.TwoCopyDilationProduct": [
+    "YangEvenCuts.TwoCopyLocalCommute"
+  ],
+  "YangEvenCuts.TwoCopyExchange": [
+    "YangEvenCuts.TwoCopyLocalCommute",
+    "YangEvenCuts.TwoCopyOccupation"
+  ],
+  "YangEvenCuts.TwoCopyExchangeCoordinates": [
+    "YangEvenCuts.TwoCopyExchangeGeneral",
+    "YangEvenCuts.TwoCopyRemovalCoordinates"
+  ],
+  "YangEvenCuts.TwoCopyExchangeGeneral": [
+    "YangEvenCuts.TwoCopyExchange"
+  ],
+  "YangEvenCuts.TwoCopyFiniteExp": [
+    "YangEvenCuts.TwoCopyCAR",
+    "YangEvenCuts.NilpotentProduct"
+  ],
+  "YangEvenCuts.TwoCopyGlobalFactor": [
+    "YangEvenCuts.TwoCopyDilationProduct",
+    "YangEvenCuts.TwoCopyCreationExp"
+  ],
+  "YangEvenCuts.TwoCopyLocalCommute": [
+    "YangEvenCuts.TwoCopyOccupation",
+    "Mathlib.Data.Finset.NoncommProd"
+  ],
+  "YangEvenCuts.TwoCopyOccupation": [
+    "YangEvenCuts.TwoCopyCAR",
+    "YangEvenCuts.TwoCopyDilationFactor",
+    "YangEvenCuts.FockDiagonalWeight"
+  ],
+  "YangEvenCuts.TwoCopyRemovalCoordinates": [
+    "YangEvenCuts.TwoCopySubsetExp",
+    "YangEvenCuts.TwoCopyOccupation"
+  ],
+  "YangEvenCuts.TwoCopyRotationAlgebra": [
+    "YangEvenCuts.GenericPairCAR",
+    "YangEvenCuts.DilationScalars"
+  ],
+  "YangEvenCuts.TwoCopySubsetExp": [
+    "YangEvenCuts.TwoCopyCreationExp",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset"
+  ],
+  "YangEvenCuts.TwoCopyTensor": [
+    "YangEvenCuts.ReusedHilbertFock",
+    "Mathlib.Analysis.Normed.Lp.Matrix",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker"
+  ],
+  "YangEvenCuts.TwoCopyWeightedExpansion": [
+    "YangEvenCuts.TwoCopyRemovalCoordinates",
+    "YangEvenCuts.GradeFock"
+  ],
+  "YangEvenCuts.TwoFormCommutator": [
+    "YangEvenCuts.TwoFormLowerBridge",
+    "YangEvenCuts.GenericPairIterate"
+  ],
+  "YangEvenCuts.TwoFormCreation": [
+    "YangEvenCuts.GradedWedgeAlgebra",
+    "YangEvenCuts.TwoFormPolarization"
+  ],
+  "YangEvenCuts.TwoFormGradeOperators": [
+    "YangEvenCuts.TwoFormCreation"
+  ],
+  "YangEvenCuts.TwoFormLowerBridge": [
+    "YangEvenCuts.FrameCAR"
+  ],
+  "YangEvenCuts.TwoFormNilpotent": [
+    "YangEvenCuts.TwoFormLowerBridge"
+  ],
+  "YangEvenCuts.TwoFormPolarization": [
+    "YangEvenCuts.TwoFormCommutator",
+    "YangEvenCuts.PolarizedBound",
+    "YangEvenCuts.GramRayleigh"
+  ],
+  "YangEvenCuts.VolumeHessian": [
+    "YangEvenCuts.VolumeMultilinear",
+    "YangEvenCuts.HessianMaximum",
+    "YangEvenCuts.GramRayleigh"
+  ],
+  "YangEvenCuts.VolumeHessianOperator": [
+    "YangEvenCuts.HessianContraction"
+  ],
+  "YangEvenCuts.VolumeMaximum": [
+    "YangEvenCuts.VolumeSymmetry",
+    "Mathlib.Topology.Order.Compact",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension"
+  ],
+  "YangEvenCuts.VolumeMultilinear": [
+    "YangEvenCuts.Statements",
+    "Mathlib.Analysis.InnerProductSpace.PiL2"
+  ],
+  "YangEvenCuts.VolumeSlotPermutations": [
+    "YangEvenCuts.MaximumSymmetry",
+    "YangEvenCuts.VolumeHessianOperator"
+  ],
+  "YangEvenCuts.VolumeSymmetry": [
+    "YangEvenCuts.GradePowerTransfer"
+  ],
+  "YangEvenCuts.VolumeTransfer": [
+    "YangEvenCuts.TwoFormCreation"
+  ],
+  "YangEvenCuts.WedgeConvolution": [
+    "YangEvenCuts.ShuffleAlgebra",
+    "YangEvenCuts.GradeFock",
+    "YangEvenCuts.VolumeMultilinear"
+  ],
+  "YangEvenCuts.WedgeFockBilinear": [
+    "YangEvenCuts.WeightedWedgeHomogeneous"
+  ],
+  "YangEvenCuts.WedgeFockNorm": [
+    "YangEvenCuts.WedgeMaskEquiv",
+    "YangEvenCuts.GradedWedgeAlgebra"
+  ],
+  "YangEvenCuts.WedgeMaskEquiv": [
+    "YangEvenCuts.WedgeMaskSign"
+  ],
+  "YangEvenCuts.WedgeMaskSign": [
+    "YangEvenCuts.WedgeOverlapCollapse"
+  ],
+  "YangEvenCuts.WedgeOverlapCollapse": [
+    "YangEvenCuts.WedgeOverlapReindex"
+  ],
+  "YangEvenCuts.WedgeOverlapExpansion": [
+    "YangEvenCuts.ExchangeReindex",
+    "YangEvenCuts.WedgeOverlapSign"
+  ],
+  "YangEvenCuts.WedgeOverlapReindex": [
+    "YangEvenCuts.WedgeOverlapExpansion"
+  ],
+  "YangEvenCuts.WedgeOverlapSign": [
+    "YangEvenCuts.ExchangeMaskSign"
+  ],
+  "YangEvenCuts.WedgeRayleigh": [
+    "YangEvenCuts.GramRayleigh"
+  ],
+  "YangEvenCuts.WeightedBandNorms": [
+    "YangEvenCuts.SpectralDiagAlgebra",
+    "YangEvenCuts.DCommExponential"
+  ],
+  "YangEvenCuts.WeightedConjugation": [
+    "YangEvenCuts.CoshConjugation",
+    "YangEvenCuts.WeightedBandNorms"
+  ],
+  "YangEvenCuts.WeightedGradeHessian": [
+    "YangEvenCuts.HessianOperator",
+    "YangEvenCuts.WeightedHessian",
+    "YangEvenCuts.PhysicalOrderTransfer"
+  ],
+  "YangEvenCuts.WeightedHessian": [
+    "YangEvenCuts.HessianOperator"
+  ],
+  "YangEvenCuts.WeightedOverlapBound": [
+    "YangEvenCuts.WeightedOverlapScalars",
+    "YangEvenCuts.ExchangeNormReturn"
+  ],
+  "YangEvenCuts.WeightedOverlapScalars": [
+    "YangEvenCuts.ExchangeContractionSquare",
+    "YangEvenCuts.TwoCopyGlobalFactor"
+  ],
+  "YangEvenCuts.WeightedPairCommutator": [
+    "YangEvenCuts.ReusedHilbertFock",
+    "YangEvenCuts.PairOperators",
+    "YangEvenCuts.PairedEmbedding"
+  ],
+  "YangEvenCuts.WeightedWedgeHomogeneous": [
+    "YangEvenCuts.WedgeFockNorm",
+    "YangEvenCuts.WeightedOverlapBound"
+  ],
+  "YangEvenCuts.WeightedWedgePolynomial": [
+    "YangEvenCuts.EvenFockPieces",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset"
+  ],
+  "YangEvenCuts.WickAlternation": [
+    "YangEvenCuts.WickHeadAlternation"
+  ],
+  "YangEvenCuts.WickAnnPermutation": [
+    "YangEvenCuts.WickOrderedAdjoint"
+  ],
+  "YangEvenCuts.WickAuxNorm": [
+    "YangEvenCuts.WickDifferential",
+    "YangEvenCuts.WickNormalBound"
+  ],
+  "YangEvenCuts.WickBaseAggregate": [
+    "YangEvenCuts.WickQuadraticSpace",
+    "YangEvenCuts.WickQuadraticOperators",
+    "YangEvenCuts.WickMixedBound",
+    "YangEvenCuts.WickClassOneBodyRMS",
+    "YangEvenCuts.WickBasePairScaled"
+  ],
+  "YangEvenCuts.WickBaseEndpoint": [
+    "YangEvenCuts.WickBaseAggregate",
+    "YangEvenCuts.WickBaseOrthogonal",
+    "YangEvenCuts.WickBasePair"
+  ],
+  "YangEvenCuts.WickBaseLinear": [
+    "YangEvenCuts.WickBaseScale",
+    "YangEvenCuts.WickOddFirst"
+  ],
+  "YangEvenCuts.WickBaseNumeric": [
+    "YangEvenCuts.WickTestRMSScale"
+  ],
+  "YangEvenCuts.WickBaseOrthogonal": [
+    "YangEvenCuts.WickQuadraticSpace"
+  ],
+  "YangEvenCuts.WickBasePair": [
+    "YangEvenCuts.WickClassPairRMS",
+    "YangEvenCuts.WickBaseNumeric"
+  ],
+  "YangEvenCuts.WickBasePairScaled": [
+    "YangEvenCuts.WickBasePair"
+  ],
+  "YangEvenCuts.WickBaseScale": [
+    "YangEvenCuts.WickBaseEndpoint"
+  ],
+  "YangEvenCuts.WickBaseSharp": [
+    "YangEvenCuts.WickQuadraticOperators",
+    "YangEvenCuts.WickSharpWords",
+    "YangEvenCuts.WickQuadraticSpace"
+  ],
+  "YangEvenCuts.WickBilinear": [
+    "YangEvenCuts.WickLeftContract"
+  ],
+  "YangEvenCuts.WickClassOneBodyRMS": [
+    "YangEvenCuts.WickClassPairRMS",
+    "YangEvenCuts.WickTestSymmRMS"
+  ],
+  "YangEvenCuts.WickClassPairRMS": [
+    "YangEvenCuts.WickStableEndpoint",
+    "YangEvenCuts.WickTestGramRMS"
+  ],
+  "YangEvenCuts.WickCoefficientProduct": [
+    "YangEvenCuts.WickExteriorWord",
+    "YangEvenCuts.WickCostBounds"
+  ],
+  "YangEvenCuts.WickCommBinomial": [
+    "YangEvenCuts.WickDifferential"
+  ],
+  "YangEvenCuts.WickCommExpectation": [
+    "YangEvenCuts.WickExpectationProduct"
+  ],
+  "YangEvenCuts.WickCommScale": [
+    "YangEvenCuts.WickCommExpectation"
+  ],
+  "YangEvenCuts.WickCommutatorFirst": [
+    "YangEvenCuts.WickExactFormula",
+    "YangEvenCuts.StartingStateProduct"
+  ],
+  "YangEvenCuts.WickConjugationBound": [
+    "YangEvenCuts.WickConjugationSeries",
+    "Mathlib.Analysis.SpecialFunctions.Exponential"
+  ],
+  "YangEvenCuts.WickConjugationSeries": [
+    "YangEvenCuts.CommExpSeries",
+    "YangEvenCuts.WickDifferential"
+  ],
+  "YangEvenCuts.WickContinuation": [
+    "YangEvenCuts.WickStableEndpoint"
+  ],
+  "YangEvenCuts.WickContinuationNumeric": [
+    "YangEvenCuts.WickContinuation"
+  ],
+  "YangEvenCuts.WickContinuationPhysical": [
+    "YangEvenCuts.WickContinuationNumeric"
+  ],
+  "YangEvenCuts.WickContractBridge": [
+    "YangEvenCuts.WickContractMap",
+    "YangEvenCuts.WickContractPhysical",
+    "YangEvenCuts.WickBaseEndpoint"
+  ],
+  "YangEvenCuts.WickContractFamily": [
+    "YangEvenCuts.WickSpectralFamily",
+    "YangEvenCuts.WickPerpProjection",
+    "YangEvenCuts.WickContractMap"
+  ],
+  "YangEvenCuts.WickContractMap": [
+    "YangEvenCuts.WickContractOptimize",
+    "YangEvenCuts.WickPeak"
+  ],
+  "YangEvenCuts.WickContractOptimize": [
+    "YangEvenCuts.WickPeak",
+    "YangEvenCuts.WickContractionCost",
+    "YangEvenCuts.WickOddFirst"
+  ],
+  "YangEvenCuts.WickContractPhysical": [
+    "YangEvenCuts.WickInverseTwoPhysical",
+    "YangEvenCuts.WickContractOptimize"
+  ],
+  "YangEvenCuts.WickContractionAppend": [
+    "YangEvenCuts.WickListContraction"
+  ],
+  "YangEvenCuts.WickContractionCost": [
+    "YangEvenCuts.WedgeRayleigh",
+    "YangEvenCuts.CoordinateFrame",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "YangEvenCuts.WickCostBounds": [
+    "YangEvenCuts.WickFock",
+    "Mathlib.Data.Nat.Choose.Bounds"
+  ],
+  "YangEvenCuts.WickCovDerivative": [
+    "YangEvenCuts.WickDerivativeMatrix",
+    "YangEvenCuts.WickCostBounds"
+  ],
+  "YangEvenCuts.WickCovDerivativeSkew": [
+    "YangEvenCuts.WickCovDerivative",
+    "YangEvenCuts.WickPhysicalLower"
+  ],
+  "YangEvenCuts.WickCovarianceExp": [
+    "YangEvenCuts.WickExpCommutator"
+  ],
+  "YangEvenCuts.WickCovarianceIdentity": [
+    "YangEvenCuts.WickCovarianceExp"
+  ],
+  "YangEvenCuts.WickCrossDerivatives": [
+    "YangEvenCuts.WickCrossMatching"
+  ],
+  "YangEvenCuts.WickCrossInverse": [
+    "YangEvenCuts.WickCrossScaled"
+  ],
+  "YangEvenCuts.WickCrossMatching": [
+    "YangEvenCuts.WickContractionAppend"
+  ],
+  "YangEvenCuts.WickCrossProduct": [
+    "YangEvenCuts.WickCrossDerivatives",
+    "YangEvenCuts.WickRightRecurrence"
+  ],
+  "YangEvenCuts.WickCrossScaled": [
+    "YangEvenCuts.WickCrossProduct"
+  ],
+  "YangEvenCuts.WickCrossSubsets": [
+    "YangEvenCuts.WickExteriorWord",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset"
+  ],
+  "YangEvenCuts.WickCrudeBound": [
+    "YangEvenCuts.WickCrudeNumeric"
+  ],
+  "YangEvenCuts.WickCrudeNumeric": [
+    "YangEvenCuts.WickNormalBound",
+    "YangEvenCuts.WickOmegaPowers"
+  ],
+  "YangEvenCuts.WickDegreeBand": [
+    "YangEvenCuts.WickCrudeBound"
+  ],
+  "YangEvenCuts.WickDerivativeBound": [
+    "YangEvenCuts.WickDerivativeIterate"
+  ],
+  "YangEvenCuts.WickDerivativeIterate": [
+    "YangEvenCuts.WickDerivativePieces"
+  ],
+  "YangEvenCuts.WickDerivativeMatrix": [
+    "YangEvenCuts.WickPhysicalDerivative"
+  ],
+  "YangEvenCuts.WickDerivativePieces": [
+    "YangEvenCuts.WickLowerNorm",
+    "YangEvenCuts.WickCrudeBound"
+  ],
+  "YangEvenCuts.WickDifferential": [
+    "YangEvenCuts.WickDifferentialAux"
+  ],
+  "YangEvenCuts.WickDifferentialAux": [
+    "YangEvenCuts.WickCovDerivativeSkew"
+  ],
+  "YangEvenCuts.WickDoubleCost": [
+    "YangEvenCuts.WickGradeLoss",
+    "YangEvenCuts.WickCommutatorFirst"
+  ],
+  "YangEvenCuts.WickDoubleFormula": [
+    "YangEvenCuts.WickDoubleCost"
+  ],
+  "YangEvenCuts.WickDoubleResidual": [
+    "YangEvenCuts.WickResidualNormalize"
+  ],
+  "YangEvenCuts.WickDropRatios": [
+    "YangEvenCuts.WickInductionScale"
+  ],
+  "YangEvenCuts.WickEulerCS": [
+    "YangEvenCuts.WickEulerIdentity",
+    "YangEvenCuts.WickOddClosure"
+  ],
+  "YangEvenCuts.WickEulerDiagonal": [
+    "YangEvenCuts.WickEulerIdentity"
+  ],
+  "YangEvenCuts.WickEulerDouble": [
+    "YangEvenCuts.WickEulerCS",
+    "YangEvenCuts.WickBaseSharp"
+  ],
+  "YangEvenCuts.WickEulerEndpoint": [
+    "YangEvenCuts.WickEulerPairing",
+    "YangEvenCuts.WickEulerMassScale",
+    "YangEvenCuts.WickEulerCS"
+  ],
+  "YangEvenCuts.WickEulerIdentity": [
+    "YangEvenCuts.WickOddCost"
+  ],
+  "YangEvenCuts.WickEulerMass": [
+    "YangEvenCuts.WickEulerDiagonal",
+    "YangEvenCuts.WickDegreeBand",
+    "YangEvenCuts.WickExpectationProduct"
+  ],
+  "YangEvenCuts.WickEulerMassScale": [
+    "YangEvenCuts.WickEulerMass",
+    "YangEvenCuts.WickStableNumeric"
+  ],
+  "YangEvenCuts.WickEulerPairEndpoint": [
+    "YangEvenCuts.WickEulerEndpoint",
+    "YangEvenCuts.WickEulerDouble"
+  ],
+  "YangEvenCuts.WickEulerPairing": [
+    "YangEvenCuts.WickEulerDiagonal",
+    "YangEvenCuts.WickCommScale"
+  ],
+  "YangEvenCuts.WickEvenCloseNumeric": [
+    "YangEvenCuts.WickEvenNumeric"
+  ],
+  "YangEvenCuts.WickEvenClosure": [
+    "YangEvenCuts.WickEvenFamilyBound",
+    "YangEvenCuts.WickEvenReduce",
+    "YangEvenCuts.WickEulerPairEndpoint"
+  ],
+  "YangEvenCuts.WickEvenFamilyBound": [
+    "YangEvenCuts.WickContractFamily",
+    "YangEvenCuts.WickContractBridge",
+    "YangEvenCuts.WickEvenScalar"
+  ],
+  "YangEvenCuts.WickEvenNumeric": [
+    "YangEvenCuts.WickSwapNumeric",
+    "YangEvenCuts.WickMarkedNumeric"
+  ],
+  "YangEvenCuts.WickEvenReduce": [
+    "YangEvenCuts.WickEvenCloseNumeric"
+  ],
+  "YangEvenCuts.WickEvenScalar": [
+    "YangEvenCuts.WickEvenNumeric"
+  ],
+  "YangEvenCuts.WickExactCost": [
+    "YangEvenCuts.WickAnnPermutation",
+    "YangEvenCuts.WickRegroup"
+  ],
+  "YangEvenCuts.WickExactFormula": [
+    "YangEvenCuts.WickRegroup"
+  ],
+  "YangEvenCuts.WickExpCommutator": [
+    "YangEvenCuts.WickOmega",
+    "Mathlib.RingTheory.Nilpotent.Exp"
+  ],
+  "YangEvenCuts.WickExpectationProduct": [
+    "YangEvenCuts.WickSwapEndpoint"
+  ],
+  "YangEvenCuts.WickExteriorWord": [
+    "YangEvenCuts.WickFockRecurrence"
+  ],
+  "YangEvenCuts.WickFactorialWeight": [
+    "YangEvenCuts.WickFiniteConvolution",
+    "YangEvenCuts.FlatCounting"
+  ],
+  "YangEvenCuts.WickFamilyMomentBound": [
+    "YangEvenCuts.WickFamilyMoments"
+  ],
+  "YangEvenCuts.WickFamilyMoments": [
+    "YangEvenCuts.WickInductionScale"
+  ],
+  "YangEvenCuts.WickFamilyPermutation": [
+    "YangEvenCuts.WickFamilyMoments",
+    "Mathlib.GroupTheory.Perm.DomMulAct"
+  ],
+  "YangEvenCuts.WickFamilySymmetricBound": [
+    "YangEvenCuts.WickGaussianNormMoment"
+  ],
+  "YangEvenCuts.WickFamilySymmetricPhysical": [
+    "YangEvenCuts.WickFamilyWordPointwise",
+    "YangEvenCuts.WickGaussianPointwise"
+  ],
+  "YangEvenCuts.WickFamilyWordPointwise": [
+    "YangEvenCuts.WickOrthonormalCombination"
+  ],
+  "YangEvenCuts.WickFiniteConvolution": [
+    "YangEvenCuts.WickDerivativeBound",
+    "Mathlib.Analysis.SpecialFunctions.Exponential"
+  ],
+  "YangEvenCuts.WickFock": [
+    "YangEvenCuts.WickCrossInverse",
+    "YangEvenCuts.PhysicalCreationWedge"
+  ],
+  "YangEvenCuts.WickFockRecurrence": [
+    "YangEvenCuts.WickSortedWords"
+  ],
+  "YangEvenCuts.WickFullInduction": [
+    "YangEvenCuts.WickEvenClosure"
+  ],
+  "YangEvenCuts.WickGaussianNormMoment": [
+    "YangEvenCuts.WickGaussianVectorMoment"
+  ],
+  "YangEvenCuts.WickGaussianPermutation": [
+    "YangEvenCuts.WickGaussianScalar",
+    "YangEvenCuts.WickFamilyPermutation"
+  ],
+  "YangEvenCuts.WickGaussianPointwise": [
+    "YangEvenCuts.WickOperatorPower",
+    "YangEvenCuts.WickFamilySymmetricBound"
+  ],
+  "YangEvenCuts.WickGaussianPolar": [
+    "YangEvenCuts.WickGaussianScalar",
+    "Mathlib.MeasureTheory.Integral.Prod"
+  ],
+  "YangEvenCuts.WickGaussianPolarMoment": [
+    "YangEvenCuts.WickGaussianPolar",
+    "Mathlib.MeasureTheory.Integral.Pi"
+  ],
+  "YangEvenCuts.WickGaussianScalar": [
+    "YangEvenCuts.WickFamilyMomentBound",
+    "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Integrals.Basic"
+  ],
+  "YangEvenCuts.WickGaussianVectorMoment": [
+    "YangEvenCuts.WickSampleAmplitude",
+    "YangEvenCuts.WickGaussianPolarMoment"
+  ],
+  "YangEvenCuts.WickGradeLoss": [
+    "YangEvenCuts.WickResidualGrade",
+    "YangEvenCuts.WickExactFormula"
+  ],
+  "YangEvenCuts.WickGradedComm": [
+    "YangEvenCuts.WickAlternation"
+  ],
+  "YangEvenCuts.WickHeadAlternation": [
+    "YangEvenCuts.WickListContraction"
+  ],
+  "YangEvenCuts.WickIndependentExpectation": [
+    "YangEvenCuts.WickFamilySymmetricPhysical"
+  ],
+  "YangEvenCuts.WickInductionScale": [
+    "YangEvenCuts.WickBaseScale"
+  ],
+  "YangEvenCuts.WickInitialAlphaBounds": [
+    "YangEvenCuts.WickInitialScale"
+  ],
+  "YangEvenCuts.WickInitialClassActual": [
+    "YangEvenCuts.WickInitialMembership"
+  ],
+  "YangEvenCuts.WickInitialEventual": [
+    "YangEvenCuts.WickInitialHScale",
+    "YangEvenCuts.WickStableEndpoint"
+  ],
+  "YangEvenCuts.WickInitialExp": [
+    "YangEvenCuts.WickStablePhysical",
+    "YangEvenCuts.ConcentrationLemma42"
+  ],
+  "YangEvenCuts.WickInitialHScale": [
+    "YangEvenCuts.WickInitialScaleConditions"
+  ],
+  "YangEvenCuts.WickInitialMembership": [
+    "YangEvenCuts.WickInitialTests",
+    "YangEvenCuts.WickInitialScale"
+  ],
+  "YangEvenCuts.WickInitialNumeric": [
+    "YangEvenCuts.ActualConcentrationScale",
+    "YangEvenCuts.OneBodyParameters"
+  ],
+  "YangEvenCuts.WickInitialScale": [
+    "YangEvenCuts.WickInitialNumeric",
+    "YangEvenCuts.WickStableNumeric"
+  ],
+  "YangEvenCuts.WickInitialScaleConditions": [
+    "YangEvenCuts.WickInitialAlphaBounds",
+    "YangEvenCuts.WickInitialClassActual"
+  ],
+  "YangEvenCuts.WickInitialTests": [
+    "YangEvenCuts.FrameOneBodyMax",
+    "YangEvenCuts.PairPerpBound",
+    "YangEvenCuts.WickInitialExp",
+    "YangEvenCuts.WickInitialNumeric"
+  ],
+  "YangEvenCuts.WickInverseMixedBound": [
+    "YangEvenCuts.WickInverseMixedIndex",
+    "YangEvenCuts.WickOddInverse",
+    "YangEvenCuts.WickPrecedingProduct"
+  ],
+  "YangEvenCuts.WickInverseMixedIndex": [
+    "YangEvenCuts.WickOddOneIndex"
+  ],
+  "YangEvenCuts.WickInverseNumeric": [
+    "YangEvenCuts.WickSwapNumeric",
+    "YangEvenCuts.WickContinuationNumeric"
+  ],
+  "YangEvenCuts.WickInverseTwoPhysical": [
+    "YangEvenCuts.WickLeadingProduct",
+    "YangEvenCuts.WickInverseMixedBound",
+    "YangEvenCuts.WickInverseNumeric"
+  ],
+  "YangEvenCuts.WickLabels": [
+    "YangEvenCuts.PrimitiveMatrixCAR",
+    "YangEvenCuts.WickContractionCost"
+  ],
+  "YangEvenCuts.WickLeadingProduct": [
+    "YangEvenCuts.WickPrecedingProduct"
+  ],
+  "YangEvenCuts.WickLeftContract": [
+    "YangEvenCuts.WickMultiContract"
+  ],
+  "YangEvenCuts.WickListContraction": [
+    "YangEvenCuts.WickWords"
+  ],
+  "YangEvenCuts.WickLossIndex": [
+    "YangEvenCuts.WickDoubleFormula"
+  ],
+  "YangEvenCuts.WickLossSum": [
+    "YangEvenCuts.WickLossIndex",
+    "YangEvenCuts.WickDoubleResidual"
+  ],
+  "YangEvenCuts.WickLowerExpWeight": [
+    "YangEvenCuts.WickOrderedWeight",
+    "YangEvenCuts.CoshResidualAssembly",
+    "YangEvenCuts.RankOneMoments"
+  ],
+  "YangEvenCuts.WickLowerNorm": [
+    "YangEvenCuts.WickPhysicalAnnMass"
+  ],
+  "YangEvenCuts.WickMarkedActualInduction": [
+    "YangEvenCuts.WickMarkedLocalSwap",
+    "YangEvenCuts.WickMarkedTarget",
+    "YangEvenCuts.WickMarkedInductionStep"
+  ],
+  "YangEvenCuts.WickMarkedBudget": [
+    "YangEvenCuts.WickMarkedSortedNumeric",
+    "YangEvenCuts.WickMarkedTelescoping"
+  ],
+  "YangEvenCuts.WickMarkedConditionalError": [
+    "YangEvenCuts.WickIndependentExpectation"
+  ],
+  "YangEvenCuts.WickMarkedInductionStep": [
+    "YangEvenCuts.WickMarkedBudget"
+  ],
+  "YangEvenCuts.WickMarkedJensen": [
+    "YangEvenCuts.WickMarkedSortedNumeric",
+    "YangEvenCuts.MajoranaPowerJensen",
+    "YangEvenCuts.WickIndependentExpectation"
+  ],
+  "YangEvenCuts.WickMarkedLocalSwap": [
+    "YangEvenCuts.WickMarkedResidualValid",
+    "YangEvenCuts.WickPrecedingDataSwap",
+    "YangEvenCuts.WickMarkedConditionalError"
+  ],
+  "YangEvenCuts.WickMarkedNumeric": [
+    "YangEvenCuts.WickFamilySymmetricPhysical",
+    "Mathlib.Analysis.Complex.ExponentialBounds"
+  ],
+  "YangEvenCuts.WickMarkedPairValid": [
+    "YangEvenCuts.WickMarkedPower",
+    "YangEvenCuts.WickMarkedResidualValid"
+  ],
+  "YangEvenCuts.WickMarkedPhysicalSorted": [
+    "YangEvenCuts.WickSortedTargetAverage",
+    "YangEvenCuts.WickSortedPhysical",
+    "YangEvenCuts.WickMarkedActualInduction"
+  ],
+  "YangEvenCuts.WickMarkedPower": [
+    "YangEvenCuts.WickMarkedJensen",
+    "YangEvenCuts.WickMarkedTokens"
+  ],
+  "YangEvenCuts.WickMarkedResidualTokens": [
+    "YangEvenCuts.WickMarkedTokens"
+  ],
+  "YangEvenCuts.WickMarkedResidualValid": [
+    "YangEvenCuts.WickMarkedResidualTokens"
+  ],
+  "YangEvenCuts.WickMarkedSampleReindex": [
+    "YangEvenCuts.WickIndependentExpectation"
+  ],
+  "YangEvenCuts.WickMarkedSorted": [
+    "YangEvenCuts.WickIndependentExpectation",
+    "YangEvenCuts.WickMarkedNumeric"
+  ],
+  "YangEvenCuts.WickMarkedSortedNumeric": [
+    "YangEvenCuts.WickMarkedNumeric"
+  ],
+  "YangEvenCuts.WickMarkedSorting": [
+    "YangEvenCuts.WickSwapEndpoint"
+  ],
+  "YangEvenCuts.WickMarkedTarget": [
+    "YangEvenCuts.WickMarkedResidualValid"
+  ],
+  "YangEvenCuts.WickMarkedTelescoping": [
+    "YangEvenCuts.WickMarkedSorting",
+    "YangEvenCuts.WickIndependentExpectation"
+  ],
+  "YangEvenCuts.WickMarkedTokens": [
+    "YangEvenCuts.WickMarkedTelescoping"
+  ],
+  "YangEvenCuts.WickMixedBound": [
+    "YangEvenCuts.WickMixedLinear"
+  ],
+  "YangEvenCuts.WickMixedLinear": [
+    "YangEvenCuts.WickQuadraticBlocks",
+    "YangEvenCuts.FrameOneBodyTrace"
+  ],
+  "YangEvenCuts.WickMove": [
+    "YangEvenCuts.WickAlternation"
+  ],
+  "YangEvenCuts.WickMultiContract": [
+    "YangEvenCuts.WickPhaseClosed",
+    "YangEvenCuts.WickCoefficientProduct"
+  ],
+  "YangEvenCuts.WickNormalBlock": [
+    "YangEvenCuts.PhysicalAnnMass",
+    "YangEvenCuts.WickNormalOrder",
+    "YangEvenCuts.BlockSetEquiv"
+  ],
+  "YangEvenCuts.WickNormalBound": [
+    "YangEvenCuts.WickNormalDecomp"
+  ],
+  "YangEvenCuts.WickNormalComponent": [
+    "YangEvenCuts.WickNormalBlock"
+  ],
+  "YangEvenCuts.WickNormalDecomp": [
+    "YangEvenCuts.WickNormalSupport"
+  ],
+  "YangEvenCuts.WickNormalOrder": [
+    "YangEvenCuts.WickWords"
+  ],
+  "YangEvenCuts.WickNormalSupport": [
+    "YangEvenCuts.WickNormalComponent"
+  ],
+  "YangEvenCuts.WickOddClosure": [
+    "YangEvenCuts.WickOddErrorExpect",
+    "YangEvenCuts.WickOddScaleSum"
+  ],
+  "YangEvenCuts.WickOddCost": [
+    "YangEvenCuts.WickOddFirst"
+  ],
+  "YangEvenCuts.WickOddErrorExpect": [
+    "YangEvenCuts.WickOddOneExpect",
+    "YangEvenCuts.WickOddHighExpect"
+  ],
+  "YangEvenCuts.WickOddFirst": [
+    "YangEvenCuts.WickDoubleFormula",
+    "YangEvenCuts.WickSharpDerivative"
+  ],
+  "YangEvenCuts.WickOddHighExpect": [
+    "YangEvenCuts.WickOddHighIndex",
+    "YangEvenCuts.WickExpectationProduct"
+  ],
+  "YangEvenCuts.WickOddHighIndex": [
+    "YangEvenCuts.WickLossSum",
+    "YangEvenCuts.WickOddCost"
+  ],
+  "YangEvenCuts.WickOddInverse": [
+    "YangEvenCuts.WickOddSplit"
+  ],
+  "YangEvenCuts.WickOddNumeric": [
+    "YangEvenCuts.WickSwapNumeric"
+  ],
+  "YangEvenCuts.WickOddOneExpect": [
+    "YangEvenCuts.WickOddOneIndex",
+    "YangEvenCuts.WickOddInverse"
+  ],
+  "YangEvenCuts.WickOddOneIndex": [
+    "YangEvenCuts.WickExpectationProduct",
+    "YangEvenCuts.WickOddCost"
+  ],
+  "YangEvenCuts.WickOddScaleSum": [
+    "YangEvenCuts.WickOddNumeric",
+    "YangEvenCuts.WickOddCost"
+  ],
+  "YangEvenCuts.WickOddSplit": [
+    "YangEvenCuts.WickOddFirst"
+  ],
+  "YangEvenCuts.WickOmega": [
+    "YangEvenCuts.WickSharpDerivative",
+    "YangEvenCuts.PhysicalPairCreation"
+  ],
+  "YangEvenCuts.WickOmegaBound": [
+    "YangEvenCuts.WickOmegaMass"
+  ],
+  "YangEvenCuts.WickOmegaGrade": [
+    "YangEvenCuts.WickOmegaBound",
+    "YangEvenCuts.WickCovarianceIdentity"
+  ],
+  "YangEvenCuts.WickOmegaIndex": [
+    "YangEvenCuts.WickOmega",
+    "YangEvenCuts.PhysicalAnnMass"
+  ],
+  "YangEvenCuts.WickOmegaMass": [
+    "YangEvenCuts.WickOmegaIndex"
+  ],
+  "YangEvenCuts.WickOmegaPowers": [
+    "YangEvenCuts.WickOmegaGrade",
+    "YangEvenCuts.WickNormalSupport"
+  ],
+  "YangEvenCuts.WickOneBodyExpBand": [
+    "YangEvenCuts.WickConjugationBound",
+    "YangEvenCuts.WickAuxNorm"
+  ],
+  "YangEvenCuts.WickOneBodyWeight": [
+    "YangEvenCuts.WickOneBodyExpBand",
+    "YangEvenCuts.WickDerivativeBound"
+  ],
+  "YangEvenCuts.WickOperatorPower": [
+    "YangEvenCuts.WickGaussianVectorMoment",
+    "YangEvenCuts.WickSampleAmplitude",
+    "YangEvenCuts.WickContinuationPhysical"
+  ],
+  "YangEvenCuts.WickOrderedAdjoint": [
+    "YangEvenCuts.WickSortedSubset"
+  ],
+  "YangEvenCuts.WickOrderedSequence": [
+    "YangEvenCuts.WickFactorialWeight",
+    "YangEvenCuts.OrderedPowerODE",
+    "YangEvenCuts.WickDerivativeBound",
+    "YangEvenCuts.WickCommBinomial"
+  ],
+  "YangEvenCuts.WickOrderedWeight": [
+    "YangEvenCuts.WickOrderedSequence",
+    "YangEvenCuts.WickOneBodyWeight"
+  ],
+  "YangEvenCuts.WickOrthonormalCombination": [
+    "YangEvenCuts.WickContinuationPhysical",
+    "YangEvenCuts.WickPreceding"
+  ],
+  "YangEvenCuts.WickPeak": [
+    "YangEvenCuts.WickCommScale",
+    "YangEvenCuts.GradeGramD",
+    "YangEvenCuts.SpectralSeparation"
+  ],
+  "YangEvenCuts.WickPerpProjection": [
+    "YangEvenCuts.WickSpectralFamily"
+  ],
+  "YangEvenCuts.WickPhaseClosed": [
+    "YangEvenCuts.WickSubsetPhase",
+    "Mathlib.Data.Nat.Choose.Basic"
+  ],
+  "YangEvenCuts.WickPhysicalAnnMass": [
+    "YangEvenCuts.WickAuxNorm",
+    "YangEvenCuts.WickOmegaMass"
+  ],
+  "YangEvenCuts.WickPhysicalDerivative": [
+    "YangEvenCuts.WickOmega",
+    "YangEvenCuts.WickOddFirst"
+  ],
+  "YangEvenCuts.WickPhysicalLower": [
+    "YangEvenCuts.WickDerivativeMatrix",
+    "YangEvenCuts.SkewNorm"
+  ],
+  "YangEvenCuts.WickPositiveFamilyPhysical": [
+    "YangEvenCuts.WickMarkedPhysicalSorted",
+    "YangEvenCuts.WickMarkedPairValid"
+  ],
+  "YangEvenCuts.WickPositiveFamilyScale": [
+    "YangEvenCuts.WickPositiveFamilyPhysical"
+  ],
+  "YangEvenCuts.WickPreceding": [
+    "YangEvenCuts.WickDropRatios",
+    "YangEvenCuts.WickBaseLinear"
+  ],
+  "YangEvenCuts.WickPrecedingAdmissible": [
+    "YangEvenCuts.WickSwapEndpoint"
+  ],
+  "YangEvenCuts.WickPrecedingDataSwap": [
+    "YangEvenCuts.WickPrecedingAdmissible"
+  ],
+  "YangEvenCuts.WickPrecedingProduct": [
+    "YangEvenCuts.WickContinuationPhysical",
+    "YangEvenCuts.WickResidualNormalize"
+  ],
+  "YangEvenCuts.WickPrimitiveBound": [
+    "YangEvenCuts.WickPrimitiveEval",
+    "YangEvenCuts.WickBaseLinear",
+    "YangEvenCuts.WickInductionScale"
+  ],
+  "YangEvenCuts.WickPrimitiveEmbedding": [
+    "YangEvenCuts.WickOmega",
+    "YangEvenCuts.PrimitiveProjection",
+    "YangEvenCuts.PhysicalStartingState",
+    "YangEvenCuts.WickCovarianceIdentity"
+  ],
+  "YangEvenCuts.WickPrimitiveEval": [
+    "YangEvenCuts.WickPrimitivePhase",
+    "YangEvenCuts.RotationParticleGram"
+  ],
+  "YangEvenCuts.WickPrimitiveEventual": [
+    "YangEvenCuts.WickPrimitiveBound",
+    "YangEvenCuts.WickFullInduction",
+    "YangEvenCuts.PairOccupationActual",
+    "YangEvenCuts.WickTestRMSScale"
+  ],
+  "YangEvenCuts.WickPrimitivePhase": [
+    "YangEvenCuts.WickNormalBlock",
+    "YangEvenCuts.WickPrimitiveEmbedding"
+  ],
+  "YangEvenCuts.WickQuadraticBlocks": [
+    "YangEvenCuts.WickNormalBound",
+    "YangEvenCuts.WickDerivativeMatrix"
+  ],
+  "YangEvenCuts.WickQuadraticOperators": [
+    "YangEvenCuts.WickQuadraticBlocks",
+    "YangEvenCuts.TwoFormCreation"
+  ],
+  "YangEvenCuts.WickQuadraticSpace": [
+    "YangEvenCuts.WickQuadraticBlocks"
+  ],
+  "YangEvenCuts.WickRegroup": [
+    "YangEvenCuts.WickSortedSubset"
+  ],
+  "YangEvenCuts.WickResidualGrade": [
+    "YangEvenCuts.WickExactCost"
+  ],
+  "YangEvenCuts.WickResidualNormalize": [
+    "YangEvenCuts.WickPreceding",
+    "YangEvenCuts.WickDoubleFormula"
+  ],
+  "YangEvenCuts.WickRightRecurrence": [
+    "YangEvenCuts.WickGradedComm",
+    "YangEvenCuts.WickMove",
+    "YangEvenCuts.WickContractionAppend"
+  ],
+  "YangEvenCuts.WickSampleAmplitude": [
+    "YangEvenCuts.WickSymmetricMoment"
+  ],
+  "YangEvenCuts.WickSharp": [
+    "YangEvenCuts.WickOrderedAdjoint"
+  ],
+  "YangEvenCuts.WickSharpBasis": [
+    "YangEvenCuts.WickSharp",
+    "YangEvenCuts.WickAnnPermutation",
+    "YangEvenCuts.WickGradeLoss"
+  ],
+  "YangEvenCuts.WickSharpDerivative": [
+    "YangEvenCuts.WickSharpWords"
+  ],
+  "YangEvenCuts.WickSharpGrade": [
+    "YangEvenCuts.WickSharpBasis"
+  ],
+  "YangEvenCuts.WickSharpWords": [
+    "YangEvenCuts.WickSharpGrade"
+  ],
+  "YangEvenCuts.WickSortedPhysical": [
+    "YangEvenCuts.WickMarkedSorted",
+    "YangEvenCuts.WickFamilySymmetricPhysical"
+  ],
+  "YangEvenCuts.WickSortedSubset": [
+    "YangEvenCuts.WickBilinear"
+  ],
+  "YangEvenCuts.WickSortedTargetAverage": [
+    "YangEvenCuts.WickSortedTargetEval"
+  ],
+  "YangEvenCuts.WickSortedTargetEval": [
+    "YangEvenCuts.WickMarkedTarget",
+    "YangEvenCuts.WickMarkedPower",
+    "YangEvenCuts.WickMarkedSampleReindex",
+    "YangEvenCuts.WickMarkedSorted"
+  ],
+  "YangEvenCuts.WickSortedWords": [
+    "YangEvenCuts.WickFock",
+    "YangEvenCuts.WickContractionAppend"
+  ],
+  "YangEvenCuts.WickSpectralFamily": [
+    "YangEvenCuts.WickPositiveFamilyScale",
+    "Mathlib.Analysis.InnerProductSpace.PiL2"
+  ],
+  "YangEvenCuts.WickStableClass": [
+    "YangEvenCuts.WickStableWords"
+  ],
+  "YangEvenCuts.WickStableEndpoint": [
+    "YangEvenCuts.WickStablePhysical"
+  ],
+  "YangEvenCuts.WickStableFactor": [
+    "YangEvenCuts.WickStableNumeric"
+  ],
+  "YangEvenCuts.WickStableNumeric": [
+    "YangEvenCuts.WickStableClass"
+  ],
+  "YangEvenCuts.WickStablePhysical": [
+    "YangEvenCuts.WickStableFactor",
+    "YangEvenCuts.WickLowerExpWeight"
+  ],
+  "YangEvenCuts.WickStableWords": [
+    "YangEvenCuts.WickDegreeBand",
+    "YangEvenCuts.WickOneBodyWeight"
+  ],
+  "YangEvenCuts.WickSubsetPhase": [
+    "YangEvenCuts.WickCrossSubsets"
+  ],
+  "YangEvenCuts.WickSwapCost": [
+    "YangEvenCuts.WickDropRatios"
+  ],
+  "YangEvenCuts.WickSwapEndpoint": [
+    "YangEvenCuts.WickSwapWeightBound"
+  ],
+  "YangEvenCuts.WickSwapExpansion": [
+    "YangEvenCuts.WickLossSum",
+    "YangEvenCuts.WickSwapNumeric"
+  ],
+  "YangEvenCuts.WickSwapNumeric": [
+    "YangEvenCuts.WickSwapCost",
+    "YangEvenCuts.WickStableNumeric"
+  ],
+  "YangEvenCuts.WickSwapWeightBound": [
+    "YangEvenCuts.WickSwapExpansion"
+  ],
+  "YangEvenCuts.WickSymmetricMoment": [
+    "YangEvenCuts.WickGaussianPermutation"
+  ],
+  "YangEvenCuts.WickTestGramRMS": [
+    "YangEvenCuts.WickTestTail",
+    "YangEvenCuts.WickInitialExp",
+    "YangEvenCuts.WickFiniteConvolution",
+    "YangEvenCuts.ConjugationResidual"
+  ],
+  "YangEvenCuts.WickTestRMSScale": [
+    "YangEvenCuts.WickInitialAlphaBounds"
+  ],
+  "YangEvenCuts.WickTestSymmRMS": [
+    "YangEvenCuts.FrameOneBodyExp",
+    "YangEvenCuts.WickTestTail",
+    "YangEvenCuts.MajoranaPowerJensen"
+  ],
+  "YangEvenCuts.WickTestTail": [
+    "YangEvenCuts.ConcentrationMoments"
+  ],
+  "YangEvenCuts.WickTriple": [
+    "YangEvenCuts.WickNormalOrder"
+  ],
+  "YangEvenCuts.WickWords": [
+    "YangEvenCuts.WickLabels"
+  ],
+  "YangEvenCuts": [
+    "YangEvenCuts.Arithmetic",
+    "YangEvenCuts.Foundations",
+    "YangEvenCuts.FlatCounting",
+    "YangEvenCuts.ScalarEstimates",
+    "YangEvenCuts.Statements",
+    "YangEvenCuts.PairedEmbedding",
+    "YangEvenCuts.CutSplits",
+    "YangEvenCuts.PairSigns",
+    "YangEvenCuts.PairedWedge",
+    "YangEvenCuts.PairedPowers",
+    "YangEvenCuts.FlatAttainment",
+    "YangEvenCuts.CoordinateFrame",
+    "YangEvenCuts.GramRayleigh",
+    "YangEvenCuts.WedgeRayleigh",
+    "YangEvenCuts.FockCAR",
+    "YangEvenCuts.FockAdjoint",
+    "YangEvenCuts.PairOperators",
+    "YangEvenCuts.ReusedSingularPair",
+    "YangEvenCuts.ReusedPairScalar",
+    "YangEvenCuts.ReusedHilbertFock",
+    "YangEvenCuts.WeightedPairCommutator",
+    "YangEvenCuts.PairCommutatorNorm",
+    "YangEvenCuts.AntisymTensor",
+    "YangEvenCuts.MixedDensity",
+    "YangEvenCuts.IteratedPairComm",
+    "YangEvenCuts.PairIterateBound",
+    "YangEvenCuts.QuadraticRankOne",
+    "YangEvenCuts.AlternatingSpace",
+    "YangEvenCuts.Hodge",
+    "YangEvenCuts.PhysicalTrace",
+    "YangEvenCuts.DensitySpectrum",
+    "YangEvenCuts.CutShuffle",
+    "YangEvenCuts.CutFactor",
+    "YangEvenCuts.PhysicalDetBridge",
+    "YangEvenCuts.PhysicalSpectrum",
+    "YangEvenCuts.SkewNormalForm",
+    "YangEvenCuts.WickContractionCost",
+    "YangEvenCuts.SkewExterior",
+    "YangEvenCuts.SkewFrame",
+    "YangEvenCuts.SpectralSeparation",
+    "YangEvenCuts.SpectralBlockIterate",
+    "YangEvenCuts.TransportIntegrals",
+    "YangEvenCuts.SkewNorm",
+    "YangEvenCuts.FrameWeights",
+    "YangEvenCuts.BandWordBounds",
+    "YangEvenCuts.BandWordAnalytic",
+    "YangEvenCuts.IteratedNExpansion",
+    "YangEvenCuts.OrderedPowerODE",
+    "YangEvenCuts.FrameCAR",
+    "YangEvenCuts.PairSpectralBands",
+    "YangEvenCuts.GenericPairCAR",
+    "YangEvenCuts.ExpansionInvariants",
+    "YangEvenCuts.GenericPairIterate",
+    "YangEvenCuts.TwoFormLowerBridge",
+    "YangEvenCuts.TwoFormCommutator",
+    "YangEvenCuts.MultiTokenBounds",
+    "YangEvenCuts.IteratedNBound",
+    "YangEvenCuts.BandProjection",
+    "YangEvenCuts.BandDecayScalar",
+    "YangEvenCuts.BandOffDiagonal",
+    "YangEvenCuts.GradeFock",
+    "YangEvenCuts.BandAdjoint",
+    "YangEvenCuts.BandOffDiagonalBoth",
+    "YangEvenCuts.GramSquareRoot",
+    "YangEvenCuts.TwoFormNilpotent",
+    "YangEvenCuts.BandDCommutator",
+    "YangEvenCuts.BandDDecay",
+    "YangEvenCuts.BandPartition",
+    "YangEvenCuts.BandSchur",
+    "YangEvenCuts.GeometricBandSchur",
+    "YangEvenCuts.DCommExponential",
+    "YangEvenCuts.ExponentialSandwich",
+    "YangEvenCuts.NilpotentComparison",
+    "YangEvenCuts.CoshQuadratic",
+    "YangEvenCuts.CoshScalarBounds",
+    "YangEvenCuts.ExpDuhamel",
+    "YangEvenCuts.ExpBandCommutator",
+    "YangEvenCuts.OrderedComparisonAssembly",
+    "YangEvenCuts.SpectralDiagAlgebra",
+    "YangEvenCuts.CoshConjugation",
+    "YangEvenCuts.WeightedBandNorms",
+    "YangEvenCuts.WeightedConjugation",
+    "YangEvenCuts.ConjugationResidual",
+    "YangEvenCuts.CoshResidualAssembly",
+    "YangEvenCuts.PolarizedBound",
+    "YangEvenCuts.TwoFormPolarization",
+    "YangEvenCuts.VolumeMultilinear",
+    "YangEvenCuts.HessianMaximum",
+    "YangEvenCuts.VolumeHessian",
+    "YangEvenCuts.MixedContractionComm",
+    "YangEvenCuts.HessianBlocks",
+    "YangEvenCuts.HessianGap",
+    "YangEvenCuts.HessianOperator",
+    "YangEvenCuts.ConcentrationMoments",
+    "YangEvenCuts.HessianContraction",
+    "YangEvenCuts.WeightedHessian",
+    "YangEvenCuts.VolumeHessianOperator",
+    "YangEvenCuts.RankOneMoments",
+    "YangEvenCuts.ShuffleAlgebra",
+    "YangEvenCuts.WedgeConvolution",
+    "YangEvenCuts.GradedWedgeAlgebra",
+    "YangEvenCuts.TwoFormCreation",
+    "YangEvenCuts.TwoFormGradeOperators",
+    "YangEvenCuts.VolumeTransfer",
+    "YangEvenCuts.SlotIntertwiner",
+    "YangEvenCuts.GradePowerTransfer",
+    "YangEvenCuts.GradePowerAdjoint",
+    "YangEvenCuts.ScaledOrderTransfer",
+    "YangEvenCuts.PhysicalOrderTransfer",
+    "YangEvenCuts.VolumeSymmetry",
+    "YangEvenCuts.WeightedGradeHessian",
+    "YangEvenCuts.SpectralCommute",
+    "YangEvenCuts.GradeSpectralInvariant",
+    "YangEvenCuts.VolumeMaximum",
+    "YangEvenCuts.MaximumTransfer",
+    "YangEvenCuts.RealComplexification",
+    "YangEvenCuts.GradeExponentialWeight",
+    "YangEvenCuts.GradeGramD",
+    "YangEvenCuts.ConcentrationStrip",
+    "YangEvenCuts.ComplexSpectralSandwich",
+    "YangEvenCuts.AnalyticSandwichBound",
+    "YangEvenCuts.MaximumSymmetry",
+    "YangEvenCuts.MaximumAttainment",
+    "YangEvenCuts.VolumeSlotPermutations",
+    "YangEvenCuts.GradeGramExpNorm",
+    "YangEvenCuts.BlockDiagonalD",
+    "YangEvenCuts.RealSpectralCoordinates",
+    "YangEvenCuts.PerturbedEigenline",
+    "YangEvenCuts.TransferConstant",
+    "YangEvenCuts.PhysicalWeightedHessian",
+    "YangEvenCuts.HessianDiagonalization",
+    "YangEvenCuts.AnalyticRankOne",
+    "YangEvenCuts.ComplexificationGap",
+    "YangEvenCuts.RealConjugation",
+    "YangEvenCuts.RealConcentrationAssembly",
+    "YangEvenCuts.JointConcentrationMoments",
+    "YangEvenCuts.GradeConcentrationMoments",
+    "YangEvenCuts.PhysicalMomentAssembly",
+    "YangEvenCuts.GramMomentError",
+    "YangEvenCuts.GramFourthError",
+    "YangEvenCuts.SlotMomentError",
+    "YangEvenCuts.ActualSlotMomentError",
+    "YangEvenCuts.ConcentrationScale",
+    "YangEvenCuts.ConcentrationScaleUpper",
+    "YangEvenCuts.GramPolarization",
+    "YangEvenCuts.NormalizedContraction",
+    "YangEvenCuts.ContractionErrorScaling",
+    "YangEvenCuts.PairGramOperator",
+    "YangEvenCuts.PairGramCoordinates",
+    "YangEvenCuts.QuantitativeRankTwo",
+    "YangEvenCuts.PairGramRankBound",
+    "YangEvenCuts.PhysicalConcentrationWeighted",
+    "YangEvenCuts.PhysicalSlotBundle",
+    "YangEvenCuts.PhysicalSlotRank",
+    "YangEvenCuts.PairGramMatrixBridge",
+    "YangEvenCuts.ConcentrationSigmaBounds",
+    "YangEvenCuts.TriangleWeights",
+    "YangEvenCuts.EnvelopeTransfer",
+    "YangEvenCuts.EnvelopeTransferDiscrete",
+    "YangEvenCuts.EnvelopeTransferMax",
+    "YangEvenCuts.EnvelopeEntropy",
+    "YangEvenCuts.EnvelopeStirling",
+    "YangEvenCuts.EnvelopeRatioBound",
+    "YangEvenCuts.DilationScalars",
+    "YangEvenCuts.DirectGramAnalyticConcentration",
+    "YangEvenCuts.OneBodyScalar",
+    "YangEvenCuts.TwoCopyTensor",
+    "YangEvenCuts.TwoCopyCAR",
+    "YangEvenCuts.FockDiagonalWeight",
+    "YangEvenCuts.TwoCopyRotationAlgebra",
+    "YangEvenCuts.TwoCopyDilationFactor",
+    "YangEvenCuts.TwoCopyOccupation",
+    "YangEvenCuts.TwoCopyLocalCommute",
+    "YangEvenCuts.NilpotentProduct",
+    "YangEvenCuts.TwoCopyFiniteExp",
+    "YangEvenCuts.TwoCopyDilationProduct",
+    "YangEvenCuts.PhysicalNormalizedHessian",
+    "YangEvenCuts.PhysicalConcentrationProduct",
+    "YangEvenCuts.PhysicalConcentrationMoments",
+    "YangEvenCuts.PhysicalConcentrationEndpoint",
+    "YangEvenCuts.ConcentrationLemma42",
+    "YangEvenCuts.TwoCopyCreationExp",
+    "YangEvenCuts.TwoCopySubsetExp",
+    "YangEvenCuts.TwoCopyGlobalFactor",
+    "YangEvenCuts.TwoCopyRemovalCoordinates",
+    "YangEvenCuts.TwoCopyExchange",
+    "YangEvenCuts.TwoCopyExchangeGeneral",
+    "YangEvenCuts.TwoCopyWeightedExpansion",
+    "YangEvenCuts.ExchangeLocalWeights",
+    "YangEvenCuts.TwoCopyExchangeCoordinates",
+    "YangEvenCuts.ExchangeShuffleSign",
+    "YangEvenCuts.ExchangeReturnParity",
+    "YangEvenCuts.ExchangeSwapSets",
+    "YangEvenCuts.ExchangeProductExpansion",
+    "YangEvenCuts.ExchangeGlobalExpansion",
+    "YangEvenCuts.ExchangeLabelEquiv",
+    "YangEvenCuts.ExchangeMaskWeights",
+    "YangEvenCuts.ExchangeMaskSign",
+    "YangEvenCuts.ExchangeContractionSquare",
+    "YangEvenCuts.ExchangeReindex",
+    "YangEvenCuts.ExchangeNormReturn",
+    "YangEvenCuts.WedgeOverlapSign",
+    "YangEvenCuts.WeightedOverlapScalars",
+    "YangEvenCuts.WeightedOverlapBound",
+    "YangEvenCuts.WedgeOverlapExpansion",
+    "YangEvenCuts.WedgeOverlapReindex",
+    "YangEvenCuts.WedgeOverlapCollapse",
+    "YangEvenCuts.WedgeMaskSign",
+    "YangEvenCuts.WedgeMaskEquiv",
+    "YangEvenCuts.WedgeFockNorm",
+    "YangEvenCuts.WeightedWedgeHomogeneous",
+    "YangEvenCuts.WedgeFockBilinear",
+    "YangEvenCuts.EvenFockPieces",
+    "YangEvenCuts.WeightedWedgePolynomial",
+    "YangEvenCuts.BlockSetEquiv",
+    "YangEvenCuts.BlockShuffle",
+    "YangEvenCuts.BlockFockTensor",
+    "YangEvenCuts.BlockWedgeTensor",
+    "YangEvenCuts.TensorPowerWedge",
+    "YangEvenCuts.EnvelopeFractionWeights",
+    "YangEvenCuts.EnvelopeTopPairing",
+    "YangEvenCuts.EnvelopeExactConstant",
+    "YangEvenCuts.EnvelopeMaximum",
+    "YangEvenCuts.FractionMerge",
+    "YangEvenCuts.EnvelopeEndpoint",
+    "YangEvenCuts.OneBodyTaylor",
+    "YangEvenCuts.ActualConcentrationScale",
+    "YangEvenCuts.OneBodyParameters",
+    "YangEvenCuts.ManyFractionVolume",
+    "YangEvenCuts.OneBodyStart",
+    "YangEvenCuts.OneBodyExtension",
+    "YangEvenCuts.OneBodyExtendedTaylor",
+    "YangEvenCuts.OneBodyTiltWeights",
+    "YangEvenCuts.OneBodyBaseline",
+    "YangEvenCuts.OneBodyGradeWeight",
+    "YangEvenCuts.OneBodyWeightedSlot",
+    "YangEvenCuts.OneBodyWeightNorm",
+    "YangEvenCuts.OneBodyInterior",
+    "YangEvenCuts.OneBodyClipInterior",
+    "YangEvenCuts.OneBodyAllTilts",
+    "YangEvenCuts.OneBodyMiddle",
+    "YangEvenCuts.ComplexRotationReturn",
+    "YangEvenCuts.RotationGramCoeff",
+    "YangEvenCuts.RotationGramSymmetry",
+    "YangEvenCuts.RotationParticleGram",
+    "YangEvenCuts.RotationReturnPolynomial",
+    "YangEvenCuts.PhysicalBlockOperators",
+    "YangEvenCuts.PhysicalRotationGauge",
+    "YangEvenCuts.HodgeMove",
+    "YangEvenCuts.PhysicalRotationReturn",
+    "YangEvenCuts.RotationAngles",
+    "YangEvenCuts.DoubleHodge",
+    "YangEvenCuts.HodgePairCreation",
+    "YangEvenCuts.HodgeCreationExp",
+    "YangEvenCuts.CreationStartNorm",
+    "YangEvenCuts.HodgeRotation",
+    "YangEvenCuts.PhysicalPairCreation",
+    "YangEvenCuts.PhysicalStartingState",
+    "YangEvenCuts.PhysicalCreationWedge",
+    "YangEvenCuts.PhysicalGaussian",
+    "YangEvenCuts.StartingStateProduct",
+    "YangEvenCuts.StartingTriangle",
+    "YangEvenCuts.StartingStateEven",
+    "YangEvenCuts.StartingStateBound",
+    "YangEvenCuts.StartingStateNormalized",
+    "YangEvenCuts.StartingTriangleWeights",
+    "YangEvenCuts.StartingScalarCancellation",
+    "YangEvenCuts.StartingEnvelopeCancel",
+    "YangEvenCuts.MaximizingPairHodge",
+    "YangEvenCuts.StartingScale",
+    "YangEvenCuts.StartingEnvelopeBound",
+    "YangEvenCuts.StartingMaxBound",
+    "YangEvenCuts.StartingReturnPolynomial",
+    "YangEvenCuts.StartingNumeric",
+    "YangEvenCuts.StartingEndpoint",
+    "YangEvenCuts.StartingReturnLower",
+    "YangEvenCuts.StartingAngleBound",
+    "YangEvenCuts.MajoranaCAR",
+    "YangEvenCuts.MajoranaWords",
+    "YangEvenCuts.MajoranaCharacters",
+    "YangEvenCuts.MajoranaParity",
+    "YangEvenCuts.MajoranaBasis",
+    "YangEvenCuts.MajoranaMoments",
+    "YangEvenCuts.MajoranaProjector",
+    "YangEvenCuts.MajoranaMomentOverlap",
+    "YangEvenCuts.MajoranaDoubled",
+    "YangEvenCuts.MajoranaBlockAction",
+    "YangEvenCuts.MajoranaRotationProduct",
+    "YangEvenCuts.MajoranaReturn",
+    "YangEvenCuts.MajoranaMomentDilation",
+    "YangEvenCuts.MajoranaManyBound",
+    "YangEvenCuts.MajoranaPullback",
+    "YangEvenCuts.MajoranaMixing",
+    "YangEvenCuts.MajoranaMixedExpansion",
+    "YangEvenCuts.MajoranaOutputProjection",
+    "YangEvenCuts.MajoranaTwoOutput",
+    "YangEvenCuts.MajoranaParityMixing",
+    "YangEvenCuts.MajoranaParityExpansion",
+    "YangEvenCuts.MajoranaOutputMoments",
+    "YangEvenCuts.MajoranaHistory",
+    "YangEvenCuts.MajoranaHistoryWeights",
+    "YangEvenCuts.MajoranaRightParity",
+    "YangEvenCuts.MajoranaCompression",
+    "YangEvenCuts.MajoranaHistoryCompression",
+    "YangEvenCuts.MajoranaPowerJensen",
+    "YangEvenCuts.MajoranaRepeatBound",
+    "YangEvenCuts.MajoranaHomogeneousReturn",
+    "YangEvenCuts.MajoranaZeroRows",
+    "YangEvenCuts.MajoranaSmallAngleNumeric",
+    "YangEvenCuts.MajoranaSmallAngleIndices",
+    "YangEvenCuts.MajoranaSmallAngleSelection",
+    "YangEvenCuts.MajoranaSmallAngleEndpoint",
+    "YangEvenCuts.PrimitiveMatrixCAR",
+    "YangEvenCuts.PrimitiveGramPowers",
+    "YangEvenCuts.PrimitiveGramIdentity",
+    "YangEvenCuts.PrimitiveRaised",
+    "YangEvenCuts.PrimitiveRaisedOrthogonality",
+    "YangEvenCuts.PrimitiveProjection",
+    "YangEvenCuts.PrimitiveExpansionCoefficients",
+    "YangEvenCuts.PrimitiveGramExpansion",
+    "YangEvenCuts.PrimitiveLevelSpan",
+    "YangEvenCuts.PrimitiveRatioBounds",
+    "YangEvenCuts.PrimitiveNormalized",
+    "YangEvenCuts.PrimitiveBinomial",
+    "YangEvenCuts.PrimitiveBinomialMoments",
+    "YangEvenCuts.PrimitiveRatioLowerExp",
+    "YangEvenCuts.PrimitiveBinomialMode",
+    "YangEvenCuts.PrimitiveBinomialModeBound",
+    "YangEvenCuts.PrimitiveSectorBound",
+    "YangEvenCuts.PrimitiveEUpper",
+    "YangEvenCuts.PrimitiveBinomialLocalization",
+    "YangEvenCuts.PrimitiveLocalizationSteps",
+    "YangEvenCuts.PrimitiveLocalizationNumeric",
+    "YangEvenCuts.PrimitiveLocalizationEndpoint",
+    "YangEvenCuts.PrimitiveLocalizationEventually",
+    "YangEvenCuts.WickLabels",
+    "YangEvenCuts.WickWords",
+    "YangEvenCuts.WickNormalOrder",
+    "YangEvenCuts.WickTriple",
+    "YangEvenCuts.WickListContraction",
+    "YangEvenCuts.WickHeadAlternation",
+    "YangEvenCuts.WickAlternation",
+    "YangEvenCuts.WickMove",
+    "YangEvenCuts.WickGradedComm",
+    "YangEvenCuts.WickContractionAppend",
+    "YangEvenCuts.WickRightRecurrence",
+    "YangEvenCuts.WickCrossMatching",
+    "YangEvenCuts.WickCrossDerivatives",
+    "YangEvenCuts.WickCrossProduct",
+    "YangEvenCuts.WickCrossScaled",
+    "YangEvenCuts.WickCrossInverse",
+    "YangEvenCuts.WickFock",
+    "YangEvenCuts.WickSortedWords",
+    "YangEvenCuts.WickFockRecurrence",
+    "YangEvenCuts.WickCostBounds",
+    "YangEvenCuts.WickExteriorWord",
+    "YangEvenCuts.WickCoefficientProduct",
+    "YangEvenCuts.WickCrossSubsets",
+    "YangEvenCuts.WickSubsetPhase",
+    "YangEvenCuts.WickPhaseClosed",
+    "YangEvenCuts.WickMultiContract",
+    "YangEvenCuts.WickLeftContract",
+    "YangEvenCuts.WickBilinear",
+    "YangEvenCuts.WickSortedSubset",
+    "YangEvenCuts.WickOrderedAdjoint",
+    "YangEvenCuts.WickRegroup",
+    "YangEvenCuts.WickSharp",
+    "YangEvenCuts.WickAnnPermutation",
+    "YangEvenCuts.WickExactCost",
+    "YangEvenCuts.WickExactFormula",
+    "YangEvenCuts.WickCommutatorFirst",
+    "YangEvenCuts.WickResidualGrade",
+    "YangEvenCuts.WickGradeLoss",
+    "YangEvenCuts.WickDoubleCost",
+    "YangEvenCuts.WickDoubleFormula",
+    "YangEvenCuts.WickSharpBasis",
+    "YangEvenCuts.WickSharpGrade",
+    "YangEvenCuts.WickSharpWords",
+    "YangEvenCuts.WickSharpDerivative",
+    "YangEvenCuts.WickOddFirst",
+    "YangEvenCuts.WickOddSplit",
+    "YangEvenCuts.WickOddInverse",
+    "YangEvenCuts.WickOddCost",
+    "YangEvenCuts.PhysicalOrderedAnn",
+    "YangEvenCuts.PhysicalAnnMass",
+    "YangEvenCuts.WickNormalBlock",
+    "YangEvenCuts.WickNormalComponent",
+    "YangEvenCuts.WickNormalSupport",
+    "YangEvenCuts.WickOmega",
+    "YangEvenCuts.WickExpCommutator",
+    "YangEvenCuts.WickCovarianceExp",
+    "YangEvenCuts.WickCovarianceIdentity",
+    "YangEvenCuts.WickNormalDecomp",
+    "YangEvenCuts.WickNormalBound",
+    "YangEvenCuts.WickOmegaIndex",
+    "YangEvenCuts.WickPhysicalDerivative",
+    "YangEvenCuts.WickDerivativeMatrix",
+    "YangEvenCuts.WickCovDerivative",
+    "YangEvenCuts.WickPhysicalLower",
+    "YangEvenCuts.WickOmegaMass",
+    "YangEvenCuts.WickCovDerivativeSkew",
+    "YangEvenCuts.WickOmegaBound",
+    "YangEvenCuts.WickOmegaGrade",
+    "YangEvenCuts.WickOmegaPowers",
+    "YangEvenCuts.WickCrudeNumeric",
+    "YangEvenCuts.WickCrudeBound",
+    "YangEvenCuts.WickDifferentialAux",
+    "YangEvenCuts.WickDifferential",
+    "YangEvenCuts.WickAuxNorm",
+    "YangEvenCuts.CommExpSeries",
+    "YangEvenCuts.WickConjugationSeries",
+    "YangEvenCuts.WickPhysicalAnnMass",
+    "YangEvenCuts.WickLowerNorm",
+    "YangEvenCuts.WickDerivativePieces",
+    "YangEvenCuts.WickDerivativeIterate",
+    "YangEvenCuts.WickDerivativeBound",
+    "YangEvenCuts.WickConjugationBound",
+    "YangEvenCuts.WickOneBodyExpBand",
+    "YangEvenCuts.WickOneBodyWeight",
+    "YangEvenCuts.WickCommBinomial",
+    "YangEvenCuts.WickFiniteConvolution",
+    "YangEvenCuts.WickFactorialWeight",
+    "YangEvenCuts.WickOrderedSequence",
+    "YangEvenCuts.WickOrderedWeight",
+    "YangEvenCuts.WickDegreeBand",
+    "YangEvenCuts.WickLowerExpWeight",
+    "YangEvenCuts.WickStableWords",
+    "YangEvenCuts.WickStableClass",
+    "YangEvenCuts.WickStableNumeric",
+    "YangEvenCuts.WickStableFactor",
+    "YangEvenCuts.FrameExteriorAction",
+    "YangEvenCuts.FrameExteriorBasis",
+    "YangEvenCuts.FrameExteriorOrthonormal",
+    "YangEvenCuts.FrameExteriorSign",
+    "YangEvenCuts.FrameExteriorMap",
+    "YangEvenCuts.FrameExteriorWedge",
+    "YangEvenCuts.FrameExteriorForms",
+    "YangEvenCuts.FrameOneBodyEigen",
+    "YangEvenCuts.FrameOneBodyTrace",
+    "YangEvenCuts.FrameOneBodyExp",
+    "YangEvenCuts.WickStablePhysical",
+    "YangEvenCuts.WickStableEndpoint",
+    "YangEvenCuts.FrameExteriorVolume",
+    "YangEvenCuts.FrameOneBodyNorm",
+    "YangEvenCuts.FrameMaxPhase",
+    "YangEvenCuts.FrameOneBodySquareNorm",
+    "YangEvenCuts.FrameOneBodyMax",
+    "YangEvenCuts.PairPerpBound",
+    "YangEvenCuts.WickInitialExp",
+    "YangEvenCuts.WickInitialNumeric",
+    "YangEvenCuts.WickInitialTests",
+    "YangEvenCuts.WickInitialScale",
+    "YangEvenCuts.WickInitialAlphaBounds",
+    "YangEvenCuts.WickInitialMembership",
+    "YangEvenCuts.WickInitialClassActual",
+    "YangEvenCuts.WickInitialScaleConditions",
+    "YangEvenCuts.WickInitialHScale",
+    "YangEvenCuts.WickInitialEventual",
+    "YangEvenCuts.WickTestTail",
+    "YangEvenCuts.WickTestGramRMS",
+    "YangEvenCuts.WickClassPairRMS",
+    "YangEvenCuts.WickTestRMSScale",
+    "YangEvenCuts.WickBaseNumeric",
+    "YangEvenCuts.WickBasePair",
+    "YangEvenCuts.WickTestSymmRMS",
+    "YangEvenCuts.WickQuadraticBlocks",
+    "YangEvenCuts.WickQuadraticSpace",
+    "YangEvenCuts.WickMixedLinear",
+    "YangEvenCuts.WickClassOneBodyRMS",
+    "YangEvenCuts.WickMixedBound",
+    "YangEvenCuts.WickQuadraticOperators",
+    "YangEvenCuts.WickBasePairScaled",
+    "YangEvenCuts.WickBaseAggregate",
+    "YangEvenCuts.FrameExteriorAnn",
+    "YangEvenCuts.PairOccupation",
+    "YangEvenCuts.PairOccupationFrame",
+    "YangEvenCuts.WickBaseOrthogonal",
+    "YangEvenCuts.PairOccupationActual",
+    "YangEvenCuts.WickBaseEndpoint",
+    "YangEvenCuts.WickBaseSharp",
+    "YangEvenCuts.WickBaseScale",
+    "YangEvenCuts.WickBaseLinear",
+    "YangEvenCuts.WickInductionScale",
+    "YangEvenCuts.WickDropRatios",
+    "YangEvenCuts.WickContinuation",
+    "YangEvenCuts.WickSwapCost",
+    "YangEvenCuts.WickContinuationNumeric",
+    "YangEvenCuts.WickContinuationPhysical",
+    "YangEvenCuts.WickPreceding",
+    "YangEvenCuts.WickSwapNumeric",
+    "YangEvenCuts.WickFamilyMoments",
+    "YangEvenCuts.WickFamilyMomentBound",
+    "YangEvenCuts.WickResidualNormalize",
+    "YangEvenCuts.WickLossIndex",
+    "YangEvenCuts.WickDoubleResidual",
+    "YangEvenCuts.WickLossSum",
+    "YangEvenCuts.WickSwapExpansion",
+    "YangEvenCuts.WickSwapWeightBound",
+    "YangEvenCuts.WickGaussianScalar",
+    "YangEvenCuts.WickFamilyPermutation",
+    "YangEvenCuts.WickGaussianPermutation",
+    "YangEvenCuts.WickSwapEndpoint",
+    "YangEvenCuts.WickSymmetricMoment",
+    "YangEvenCuts.WickGaussianPolar",
+    "YangEvenCuts.WickGaussianPolarMoment",
+    "YangEvenCuts.WickSampleAmplitude",
+    "YangEvenCuts.WickOrthonormalCombination",
+    "YangEvenCuts.WickFamilyWordPointwise",
+    "YangEvenCuts.WickGaussianVectorMoment",
+    "YangEvenCuts.WickGaussianNormMoment",
+    "YangEvenCuts.WickFamilySymmetricBound",
+    "YangEvenCuts.WickOperatorPower",
+    "YangEvenCuts.WickGaussianPointwise",
+    "YangEvenCuts.WickFamilySymmetricPhysical",
+    "YangEvenCuts.WickMarkedNumeric",
+    "YangEvenCuts.WickMarkedSorting",
+    "YangEvenCuts.WickIndependentExpectation",
+    "YangEvenCuts.WickMarkedSortedNumeric",
+    "YangEvenCuts.WickMarkedSorted",
+    "YangEvenCuts.WickMarkedTelescoping",
+    "YangEvenCuts.WickMarkedTokens",
+    "YangEvenCuts.WickMarkedConditionalError",
+    "YangEvenCuts.WickMarkedBudget",
+    "YangEvenCuts.WickMarkedJensen",
+    "YangEvenCuts.WickSortedPhysical",
+    "YangEvenCuts.WickMarkedInductionStep",
+    "YangEvenCuts.WickMarkedPower",
+    "YangEvenCuts.WickPrecedingAdmissible",
+    "YangEvenCuts.WickPrecedingDataSwap",
+    "YangEvenCuts.WickMarkedResidualTokens",
+    "YangEvenCuts.WickMarkedResidualValid",
+    "YangEvenCuts.WickMarkedLocalSwap",
+    "YangEvenCuts.WickMarkedTarget",
+    "YangEvenCuts.WickMarkedActualInduction",
+    "YangEvenCuts.WickMarkedSampleReindex",
+    "YangEvenCuts.WickSortedTargetEval",
+    "YangEvenCuts.WickSortedTargetAverage",
+    "YangEvenCuts.WickMarkedPairValid",
+    "YangEvenCuts.WickMarkedPhysicalSorted",
+    "YangEvenCuts.WickPositiveFamilyPhysical",
+    "YangEvenCuts.WickOddNumeric",
+    "YangEvenCuts.WickPositiveFamilyScale",
+    "YangEvenCuts.WickExpectationProduct",
+    "YangEvenCuts.WickOddHighIndex",
+    "YangEvenCuts.WickCommExpectation",
+    "YangEvenCuts.WickOddOneIndex",
+    "YangEvenCuts.WickOddOneExpect",
+    "YangEvenCuts.WickOddHighExpect",
+    "YangEvenCuts.WickOddScaleSum",
+    "YangEvenCuts.WickOddErrorExpect",
+    "YangEvenCuts.WickOddClosure",
+    "YangEvenCuts.WickEulerIdentity",
+    "YangEvenCuts.WickEulerDiagonal",
+    "YangEvenCuts.WickCommScale",
+    "YangEvenCuts.WickEulerMass",
+    "YangEvenCuts.WickEulerCS",
+    "YangEvenCuts.WickEulerPairing",
+    "YangEvenCuts.WickEulerMassScale",
+    "YangEvenCuts.WickEulerEndpoint",
+    "YangEvenCuts.WickEulerDouble",
+    "YangEvenCuts.WickEulerPairEndpoint",
+    "YangEvenCuts.WickPeak",
+    "YangEvenCuts.WickInverseMixedIndex",
+    "YangEvenCuts.WickPrecedingProduct",
+    "YangEvenCuts.WickInverseNumeric",
+    "YangEvenCuts.WickInverseMixedBound",
+    "YangEvenCuts.WickLeadingProduct",
+    "YangEvenCuts.WickInverseTwoPhysical",
+    "YangEvenCuts.WickContractOptimize",
+    "YangEvenCuts.WickSpectralFamily",
+    "YangEvenCuts.WickContractMap",
+    "YangEvenCuts.WickContractPhysical",
+    "YangEvenCuts.WickPerpProjection",
+    "YangEvenCuts.WickContractFamily",
+    "YangEvenCuts.WickContractBridge",
+    "YangEvenCuts.WickEvenNumeric",
+    "YangEvenCuts.WickEvenScalar",
+    "YangEvenCuts.WickEvenCloseNumeric",
+    "YangEvenCuts.WickEvenReduce",
+    "YangEvenCuts.WickEvenFamilyBound",
+    "YangEvenCuts.WickEvenClosure",
+    "YangEvenCuts.WickFullInduction",
+    "YangEvenCuts.WickPrimitiveEmbedding",
+    "YangEvenCuts.WickPrimitivePhase",
+    "YangEvenCuts.WickPrimitiveEval",
+    "YangEvenCuts.WickPrimitiveBound",
+    "YangEvenCuts.WickPrimitiveEventual",
+    "YangEvenCuts.PairModeFalling",
+    "YangEvenCuts.PairModePrimitiveUpper",
+    "YangEvenCuts.PairModeScalar",
+    "YangEvenCuts.PairModeIndex",
+    "YangEvenCuts.PairModeRate",
+    "YangEvenCuts.PairModeNumericEndpoint",
+    "YangEvenCuts.PairModeSigma",
+    "YangEvenCuts.PairModeRecovery",
+    "YangEvenCuts.PairModeCommon",
+    "YangEvenCuts.PairModeEndpoint",
+    "YangEvenCuts.PairAffineSupport",
+    "YangEvenCuts.PairAffineRow",
+    "YangEvenCuts.PairAffineMass",
+    "YangEvenCuts.PairAffineFrame",
+    "YangEvenCuts.PairAffineHomogeneous",
+    "YangEvenCuts.PairCentralSpectral",
+    "YangEvenCuts.PairCentralCenter",
+    "YangEvenCuts.PairCentralSigma",
+    "YangEvenCuts.PairCentralNormalize",
+    "YangEvenCuts.PairCentralNumeric",
+    "YangEvenCuts.PairAffineCreation",
+    "YangEvenCuts.PairCentralActual",
+    "YangEvenCuts.PairCentralCutoff",
+    "YangEvenCuts.PairCentralEventual",
+    "YangEvenCuts.TransportPolarBase",
+    "YangEvenCuts.TransportPolarCross",
+    "YangEvenCuts.TransportDeficit",
+    "YangEvenCuts.TransportPolarPower",
+    "YangEvenCuts.TransportDomination",
+    "YangEvenCuts.TransportPhysical",
+    "YangEvenCuts.TransportLayerNumeric",
+    "YangEvenCuts.TransportPolarIdentities",
+    "YangEvenCuts.TransportSquareRoot",
+    "YangEvenCuts.TransportRefinedShift",
+    "YangEvenCuts.TransportGradeShift",
+    "YangEvenCuts.TransportGradeDomination",
+    "YangEvenCuts.TransportPhysicalQuad",
+    "YangEvenCuts.TransportLayerConditions",
+    "YangEvenCuts.TransportSignedGrade",
+    "YangEvenCuts.TransportLayerDom",
+    "YangEvenCuts.TransportLayerNorm",
+    "YangEvenCuts.TransportOneStepAbstract",
+    "YangEvenCuts.TransportFactorBounds",
+    "YangEvenCuts.TransportCentralResidual",
+    "YangEvenCuts.TransportRefinedSigned",
+    "YangEvenCuts.TransportScalarResidual",
+    "YangEvenCuts.TransportOneStepNumeric",
+    "YangEvenCuts.TransportShiftH",
+    "YangEvenCuts.TransportWindowCutoff",
+    "YangEvenCuts.TransportPhysicalRefine",
+    "YangEvenCuts.TransportWindowEventual",
+    "YangEvenCuts.TransportCentralJoint",
+    "YangEvenCuts.TransportOneStepResidual",
+    "YangEvenCuts.TransportOneStepProjected",
+    "YangEvenCuts.TransportOneStepActual",
+    "YangEvenCuts.TransportSpectralSymbol",
+    "YangEvenCuts.TransportFourierRepresentation",
+    "YangEvenCuts.TransportSpectralExpansion",
+    "YangEvenCuts.TransportOneStepEventual",
+    "YangEvenCuts.TransportLogWindow",
+    "YangEvenCuts.TransportVolumeBound",
+    "YangEvenCuts.TransportCharacterBound",
+    "YangEvenCuts.TransportVolumeFourier",
+    "YangEvenCuts.TransportTiltExpansion",
+    "YangEvenCuts.TransportRootExp",
+    "YangEvenCuts.TransportVolumeExchange",
+    "YangEvenCuts.TransportYangRatio",
+    "YangEvenCuts.TransportStepFock",
+    "YangEvenCuts.TransportPhysicalCharacter",
+    "YangEvenCuts.TransportSlot",
+    "YangEvenCuts.TransportPhysicalDifference",
+    "YangEvenCuts.TransportCharacterDifference",
+    "YangEvenCuts.TransportFourierDifference",
+    "YangEvenCuts.TransportGaussianCharacter",
+    "YangEvenCuts.TransportCorrelation",
+    "YangEvenCuts.TransportPhysicalSecond",
+    "YangEvenCuts.TransportCharacterSecond",
+    "YangEvenCuts.TransportFourierSecond",
+    "YangEvenCuts.TransportFourierCost",
+    "YangEvenCuts.TransportCostSupport",
+    "YangEvenCuts.TransportGaussianMoments",
+    "YangEvenCuts.TransportGaussianLineCost",
+    "YangEvenCuts.TransportCostGaussian",
+    "YangEvenCuts.TransportGaussianPolynomial",
+    "YangEvenCuts.TransportCostPower",
+    "YangEvenCuts.TransportSmoothCutoff",
+    "YangEvenCuts.TransportGaussianMinScale",
+    "YangEvenCuts.TransportCostSeries",
+    "YangEvenCuts.TransportEdgeError",
+    "YangEvenCuts.TransportActualCostEdge",
+    "YangEvenCuts.TransportActualCostEdgeSecond",
+    "YangEvenCuts.TransportInterpolation",
+    "YangEvenCuts.TransportBilinearError",
+    "YangEvenCuts.TransportGaussianDerivative",
+    "YangEvenCuts.TransportGaussianEdge",
+    "YangEvenCuts.TransportGrid",
+    "YangEvenCuts.TransportGridBounds",
+    "YangEvenCuts.TransportGridEdges",
+    "YangEvenCuts.TransportInterpolationLipschitz",
+    "YangEvenCuts.TransportGridAnalytic",
+    "YangEvenCuts.TransportGridTail",
+    "YangEvenCuts.TransportRayDerivative",
+    "YangEvenCuts.TransportGridWindowEventual",
+    "YangEvenCuts.TransportSteinReal",
+    "YangEvenCuts.TransportSteinGaussian",
+    "YangEvenCuts.TransportSteinComplex",
+    "YangEvenCuts.TransportSteinProduct",
+    "YangEvenCuts.TransportSteinCorrelated",
+    "YangEvenCuts.TransportSteinPushforward",
+    "YangEvenCuts.TransportInterpPair",
+    "YangEvenCuts.TransportRayIntegral",
+    "YangEvenCuts.TransportInterpLinear",
+    "YangEvenCuts.TransportScaledStein",
+    "YangEvenCuts.TransportRayError",
+    "YangEvenCuts.TransportHeatCancel",
+    "YangEvenCuts.TransportHeatOne",
+    "YangEvenCuts.TransportGridCoeff",
+    "YangEvenCuts.TransportFiniteErrors",
+    "YangEvenCuts.TransportFiniteIntegrals",
+    "YangEvenCuts.TransportFiniteHeat",
+    "YangEvenCuts.TransportGridHeat",
+    "YangEvenCuts.TransportGaussianMarginals",
+    "YangEvenCuts.TransportHeatContinuity",
+    "YangEvenCuts.TransportGaussianNull",
+    "YangEvenCuts.TransportMomentBounds",
+    "YangEvenCuts.TransportGaussianTailMoments",
+    "YangEvenCuts.TransportGridErrorAll",
+    "YangEvenCuts.TransportErrorExpectation",
+    "YangEvenCuts.TransportGridHeatZero",
+    "YangEvenCuts.TransportGridRayBound",
+    "YangEvenCuts.TransportDerivativeNumeric",
+    "YangEvenCuts.TransportGridRayExpectation",
+    "YangEvenCuts.TransportFTCBound",
+    "YangEvenCuts.TransportStirlingSharp",
+    "YangEvenCuts.TransportLocalTaylor",
+    "YangEvenCuts.TransportLocalSlot",
+    "YangEvenCuts.TransportMultinomialLog",
+    "YangEvenCuts.TransportMultinomialLocal",
+    "YangEvenCuts.TransportRelativeError",
+    "YangEvenCuts.TransportLocalUniform",
+    "YangEvenCuts.TransportGaussianHat",
+    "YangEvenCuts.TransportDensityVariation",
+    "YangEvenCuts.TransportDensityCovariance",
+    "YangEvenCuts.TransportGaussianDensityLaw",
+    "YangEvenCuts.TransportGaussianCenteredLaw",
+    "YangEvenCuts.TransportBinomialTail",
+    "YangEvenCuts.TransportMultinomialMarginal",
+    "YangEvenCuts.TransportRoundKernel",
+    "YangEvenCuts.TransportRoundInterpolation",
+    "YangEvenCuts.TransportRoundTail",
+    "YangEvenCuts.TransportRoundedMass",
+    "YangEvenCuts.TransportHeatEnvelope",
+    "YangEvenCuts.TransportHeatSymbols",
+    "YangEvenCuts.TransportGridHeatFormula",
+    "YangEvenCuts.TransportHeatMoment",
+    "YangEvenCuts.TransportHeatNormCombine",
+    "YangEvenCuts.TransportGridHeatBound",
+    "YangEvenCuts.TransportHeatIntegrated",
+    "YangEvenCuts.TransportCovarianceParams",
+    "YangEvenCuts.TransportHeatScale",
+    "YangEvenCuts.TransportMultinomialTriangle",
+    "YangEvenCuts.TransportMultiTail",
+    "YangEvenCuts.TransportRoundedTailMass",
+    "YangEvenCuts.TransportRoundedLocal",
+    "YangEvenCuts.TransportPaperHeat",
+    "YangEvenCuts.TransportDistributionMatching",
+    "YangEvenCuts.TransportCenteredTriangle",
+    "YangEvenCuts.TransportCenteredLocal",
+    "YangEvenCuts.TransportRoundedBadTail",
+    "YangEvenCuts.TransportRoundedUniform",
+    "YangEvenCuts.TransportLatticeMatch",
+    "YangEvenCuts.TransportLatticeRate",
+    "YangEvenCuts.TransportPaperMatch",
+    "YangEvenCuts.TransportRoundedHeat",
+    "YangEvenCuts.TransportBinomialWeight",
+    "YangEvenCuts.TransportRawGrid",
+    "YangEvenCuts.TransportRawGridBound",
+    "YangEvenCuts.TransportHeatCharacteristic",
+    "YangEvenCuts.TransportPaperWeights",
+    "YangEvenCuts.TransportNeighbor",
+    "YangEvenCuts.TransportNeighborGrid",
+    "YangEvenCuts.TransportY",
+    "YangEvenCuts.TransportYNorm",
+    "YangEvenCuts.TransportWeightedY",
+    "YangEvenCuts.TransportTriangleCollapse",
+    "YangEvenCuts.TransportRawExpectation",
+    "YangEvenCuts.TransportWeightedExpansion",
+    "YangEvenCuts.TransportWeightedTerm",
+    "YangEvenCuts.TransportPhysicalExpectation",
+    "YangEvenCuts.TransportProjectionError",
+    "YangEvenCuts.TransportGridOrigin",
+    "YangEvenCuts.TransportIterate",
+    "YangEvenCuts.TransportPhysicalEstimate",
+    "YangEvenCuts.TransportRhoEntropy",
+    "YangEvenCuts.TransportComparison",
+    "YangEvenCuts.TransportNeighborDrift",
+    "YangEvenCuts.TransportSort",
+    "YangEvenCuts.TransportSortedNeighbor",
+    "YangEvenCuts.TransportAnchoredDrift",
+    "YangEvenCuts.TransportNearNumeric",
+    "YangEvenCuts.TransportNear",
+    "YangEvenCuts.TransportNearMax",
+    "YangEvenCuts.TransportComparisonBundle",
+    "YangEvenCuts.TransportChebMoments",
+    "YangEvenCuts.TransportChebSelect",
+    "YangEvenCuts.TransportSelection",
+    "YangEvenCuts.TransportYSupport",
+    "YangEvenCuts.TransportNormalize",
+    "YangEvenCuts.TransportInverseInputs",
+    "YangEvenCuts.InverseGaugeParity",
+    "YangEvenCuts.InversePhysicalExchangeSign",
+    "YangEvenCuts.InverseMixedExpansion",
+    "YangEvenCuts.InverseMixedReturn",
+    "YangEvenCuts.InverseH",
+    "YangEvenCuts.InverseOverlapExpansion",
+    "YangEvenCuts.InverseOverlapReindex",
+    "YangEvenCuts.InverseOverlapCollapse",
+    "YangEvenCuts.InverseWedgeSign",
+    "YangEvenCuts.InverseWedgeMask",
+    "YangEvenCuts.InverseOverlapNorm",
+    "YangEvenCuts.InverseSignedFactor",
+    "YangEvenCuts.InverseHFactor",
+    "YangEvenCuts.InverseReturnBound",
+    "YangEvenCuts.InverseLVolume",
+    "YangEvenCuts.InverseMExpansion",
+    "YangEvenCuts.InverseInitialReturn",
+    "YangEvenCuts.InverseM1",
+    "YangEvenCuts.InverseDegreeMean",
+    "YangEvenCuts.InverseToggle",
+    "YangEvenCuts.InversePairStationarity",
+    "YangEvenCuts.InversePairDerivative",
+    "YangEvenCuts.InverseDampNumeric",
+    "YangEvenCuts.InverseOrbit",
+    "YangEvenCuts.InversePBounds",
+    "YangEvenCuts.InverseDeficitNumeric",
+    "YangEvenCuts.InverseOrbitStationary",
+    "YangEvenCuts.InverseOrbitParity",
+    "YangEvenCuts.InverseMode",
+    "YangEvenCuts.InverseGram",
+    "YangEvenCuts.InverseToggleReturn",
+    "YangEvenCuts.InverseContraction",
+    "YangEvenCuts.InverseDyadic",
+    "YangEvenCuts.InverseAttenuation",
+    "YangEvenCuts.InverseOrbitContinuity",
+    "YangEvenCuts.InversePhysicalDeficit",
+    "YangEvenCuts.InverseRotationCre",
+    "YangEvenCuts.InversePlanePolynomial",
+    "YangEvenCuts.InversePlaneAction",
+    "YangEvenCuts.InversePlaneReturn",
+    "YangEvenCuts.InverseTensorMap",
+    "YangEvenCuts.InverseModeCovariance",
+    "YangEvenCuts.InverseModeReturn",
+    "YangEvenCuts.InverseOrbitDeficit",
+    "YangEvenCuts.InverseFreshProduct",
+    "YangEvenCuts.InverseFreshBand",
+    "YangEvenCuts.InverseHistoryAngle",
+    "YangEvenCuts.InverseWindowCount",
+    "YangEvenCuts.InverseWindowEndpoint",
+    "YangEvenCuts.InverseOperatorGroup",
+    "YangEvenCuts.InverseOrbitGroupImage",
+    "YangEvenCuts.InverseGroupParity",
+    "YangEvenCuts.InverseGroupMixedReturn",
+    "YangEvenCuts.InversePairedProduct",
+    "YangEvenCuts.InversePreservingOptimizer",
+    "YangEvenCuts.InverseVacuumTest",
+    "YangEvenCuts.InverseDampScale",
+    "YangEvenCuts.InverseOddSpan",
+    "YangEvenCuts.InverseOddRotation",
+    "YangEvenCuts.InverseOddPlane",
+    "YangEvenCuts.InverseOddCoordinates",
+    "YangEvenCuts.InverseOddMode",
+    "YangEvenCuts.InverseOddGroup",
+    "YangEvenCuts.InverseVacuumGraph",
+    "YangEvenCuts.InverseGraphDegreeTwo",
+    "YangEvenCuts.InverseGraphRecurrence",
+    "YangEvenCuts.InverseGraphUniqueness",
+    "YangEvenCuts.InverseGraphForm",
+    "YangEvenCuts.InverseGraphFrame",
+    "YangEvenCuts.InverseGraphNormal",
+    "YangEvenCuts.InverseGraphPairRows",
+    "YangEvenCuts.InversePairSet",
+    "YangEvenCuts.InverseGraphProduct",
+    "YangEvenCuts.InverseGraphNormalize",
+    "YangEvenCuts.InverseVacuumDense",
+    "YangEvenCuts.InverseFrameCompact",
+    "YangEvenCuts.InversePairedCompact",
+    "YangEvenCuts.InversePairedRecovery",
+    "YangEvenCuts.InverseRecoveryScale",
+    "YangEvenCuts.InverseQuarterTurn",
+    "YangEvenCuts.InverseRotationLaw",
+    "YangEvenCuts.InverseReturnSymmetry",
+    "YangEvenCuts.InverseDeficitRate",
+    "YangEvenCuts.InverseFirstRecovery",
+    "YangEvenCuts.InverseTriangleRecovery",
+    "YangEvenCuts.InverseWeightedRecovery",
+    "YangEvenCuts.InverseLocalScalars",
+    "YangEvenCuts.InverseLocalSpectrum",
+    "YangEvenCuts.InverseLocalFactorSign",
+    "YangEvenCuts.InverseLocalOccupancy",
+    "YangEvenCuts.InverseLocalEntry",
+    "YangEvenCuts.InverseLocalTensor",
+    "YangEvenCuts.InverseTensorSpectrum",
+    "YangEvenCuts.InverseLocalLine",
+    "YangEvenCuts.InverseLocalFrame",
+    "YangEvenCuts.InverseLocalDiagonal",
+    "YangEvenCuts.InverseLocalGeneral",
+    "YangEvenCuts.InverseProductCoord",
+    "YangEvenCuts.InverseMatrixEnergy",
+    "YangEvenCuts.InverseProductLocal",
+    "YangEvenCuts.InverseProductGap",
+    "YangEvenCuts.InverseProductPositiveD",
+    "YangEvenCuts.InverseLocalZCenter",
+    "YangEvenCuts.InverseProductEnergy",
+    "YangEvenCuts.InverseProductPhase",
+    "YangEvenCuts.InverseProductTop",
+    "YangEvenCuts.InverseLocalZLipschitz",
+    "YangEvenCuts.InverseProductZBounds",
+    "YangEvenCuts.InverseBernoulli",
+    "YangEvenCuts.InverseBernoulliWindow",
+    "YangEvenCuts.InverseDiffuseNumeric",
+    "YangEvenCuts.InverseTopDiffuse",
+    "YangEvenCuts.InverseDiffuseFrame",
+    "YangEvenCuts.InverseWeightedPower",
+    "YangEvenCuts.InversePairedExponential",
+    "YangEvenCuts.InverseFrameExponential",
+    "YangEvenCuts.InverseEventual",
+    "YangEvenCuts.InverseTransportBridge",
+    "YangEvenCuts.SubsetElementary",
+    "YangEvenCuts.SubsetSimplex",
+    "YangEvenCuts.SubsetUpper",
+    "YangEvenCuts.SubsetLower",
+    "YangEvenCuts.SubsetSmallDegree",
+    "YangEvenCuts.SubsetRatio",
+    "YangEvenCuts.SubsetLogConcave",
+    "YangEvenCuts.SubsetInclusion",
+    "YangEvenCuts.SubsetCovRows",
+    "YangEvenCuts.SubsetVariance",
+    "YangEvenCuts.SubsetVarianceBound",
+    "YangEvenCuts.SubsetComplexVariance",
+    "YangEvenCuts.SubsetInclusionRatio",
+    "YangEvenCuts.SubsetPairDifference",
+    "YangEvenCuts.SubsetInclusionBound",
+    "YangEvenCuts.SubsetOmissionNumeric",
+    "YangEvenCuts.SubsetOmission",
+    "YangEvenCuts.SubsetNormalizedPower",
+    "YangEvenCuts.SubsetPairLower",
+    "YangEvenCuts.SubsetRemainingMean",
+    "YangEvenCuts.SubsetPairLowerError",
+    "YangEvenCuts.SubsetPairCreation",
+    "YangEvenCuts.SubsetCenteredVariance",
+    "YangEvenCuts.SubsetContractPowerBound",
+    "YangEvenCuts.SubsetComplexPairLower",
+    "YangEvenCuts.SubsetComplexPairNorm",
+    "YangEvenCuts.SubsetComplexPairEstimate",
+    "YangEvenCuts.SubsetFrameOperators",
+    "YangEvenCuts.SubsetCrossSupport",
+    "YangEvenCuts.SubsetCrossLower",
+    "YangEvenCuts.SubsetTwoFormSplit",
+    "YangEvenCuts.SubsetPerpendicular",
+    "YangEvenCuts.SubsetCreationBound",
+    "YangEvenCuts.SubsetFramePair",
+    "YangEvenCuts.SubsetPowerScale",
+    "YangEvenCuts.SubsetPolarSelection",
+    "YangEvenCuts.SubsetCentralScale",
+    "YangEvenCuts.SubsetGradeProjection",
+    "YangEvenCuts.SubsetExponentialGrade",
+    "YangEvenCuts.SubsetBinomialWindow",
+    "YangEvenCuts.SubsetTransportSelect",
+    "YangEvenCuts.SubsetPolarApprox",
+    "YangEvenCuts.SubsetPolarTelescope",
+    "YangEvenCuts.SubsetClipLog",
+    "YangEvenCuts.SubsetAlignmentNumeric",
+    "YangEvenCuts.SubsetGradeOperator",
+    "YangEvenCuts.SubsetOrthogonalSplit",
+    "YangEvenCuts.SubsetShiftExpect",
+    "YangEvenCuts.SubsetPhaseUndo",
+    "YangEvenCuts.SubsetCentralWindow",
+    "YangEvenCuts.SubsetCentralDiffuse",
+    "YangEvenCuts.SubsetCentralSelection",
+    "YangEvenCuts.SubsetCentralOperators",
+    "YangEvenCuts.SubsetAlignment",
+    "YangEvenCuts.SubsetPolarUniform",
+    "YangEvenCuts.SubsetShiftOverlap",
+    "YangEvenCuts.SubsetShiftResidual",
+    "YangEvenCuts.SubsetCentralUniform",
+    "YangEvenCuts.SubsetCentralExpect",
+    "YangEvenCuts.SubsetReturnGrade",
+    "YangEvenCuts.SubsetCentralAlignment",
+    "YangEvenCuts.SubsetGradePolarCaps",
+    "YangEvenCuts.SubsetGradePolar",
+    "YangEvenCuts.SubsetCentralPolarStep",
+    "YangEvenCuts.SubsetReturnErrorDefs",
+    "YangEvenCuts.SubsetCentralReturn",
+    "YangEvenCuts.SubsetReturnRates",
+    "YangEvenCuts.SubsetReturnCompare",
+    "YangEvenCuts.SubsetReturnCutoff",
+    "YangEvenCuts.SubsetGradeReturnEventual",
+    "YangEvenCuts.SubsetReverseDiffuse",
+    "YangEvenCuts.SubsetOneBodyDiagonal",
+    "YangEvenCuts.SubsetOneBodyVariance",
+    "YangEvenCuts.SubsetOneBodySingles",
+    "YangEvenCuts.SubsetOneBodyOffdiag",
+    "YangEvenCuts.SubsetOneBodyOffdiagNorm",
+    "YangEvenCuts.SubsetOneBodyExpect",
+    "YangEvenCuts.SubsetFrameGram",
+    "YangEvenCuts.SubsetFrameOneBody",
+    "YangEvenCuts.SubsetFrameCovariance",
+    "YangEvenCuts.SubsetCenteredCloseness",
+    "YangEvenCuts.SubsetGramCloseness",
+    "YangEvenCuts.SubsetBestCompact",
+    "YangEvenCuts.SubsetBestMap",
+    "YangEvenCuts.SubsetGramDeviation",
+    "YangEvenCuts.SubsetBestQualify",
+    "YangEvenCuts.SubsetBestPhase",
+    "YangEvenCuts.SubsetGramTriangle",
+    "YangEvenCuts.SubsetBestGlobal",
+    "YangEvenCuts.SubsetBestQuantitative",
+    "YangEvenCuts.SubsetBestEventual",
+    "YangEvenCuts.SubsetTangentPower",
+    "YangEvenCuts.SubsetTangentGlobal",
+    "YangEvenCuts.SubsetTangentStationary",
+    "YangEvenCuts.SubsetTangentEndpoint",
+    "YangEvenCuts.SubsetTangentSectors",
+    "YangEvenCuts.SubsetTangentEventual",
+    "YangEvenCuts.SectorYangRatios",
+    "YangEvenCuts.SectorPairedScalar",
+    "YangEvenCuts.SectorYangShift",
+    "YangEvenCuts.SectorPairedFinite",
+    "YangEvenCuts.SectorPairedNumeric",
+    "YangEvenCuts.SectorPairedInduction",
+    "YangEvenCuts.SectorPairedEqualityNumeric",
+    "YangEvenCuts.SectorPairedBridge",
+    "YangEvenCuts.SectorPairedEqualitySplit",
+    "YangEvenCuts.SectorPairedUniform",
+    "YangEvenCuts.SectorPatterns",
+    "YangEvenCuts.SectorBlockWedge",
+    "YangEvenCuts.SectorBlockNorm",
+    "YangEvenCuts.SectorPairedGeneral",
+    "YangEvenCuts.SectorPairedStrict",
+    "YangEvenCuts.SectorPairedForces",
+    "YangEvenCuts.SectorPhaseExchange",
+    "YangEvenCuts.SectorPhaseConnectivity",
+    "YangEvenCuts.SectorPhaseFactor",
+    "YangEvenCuts.SectorPhaseCommon",
+    "YangEvenCuts.SectorTriplePairing",
+    "YangEvenCuts.SectorPhaseSum",
+    "YangEvenCuts.SectorTripleSum",
+    "YangEvenCuts.SectorTriplePhaseActual",
+    "YangEvenCuts.SectorPhasePower",
+    "YangEvenCuts.SectorTripleCommonEndpoint",
+    "YangEvenCuts.SectorThreeRatio",
+    "YangEvenCuts.SectorThreeCounts",
+    "YangEvenCuts.SectorThreeSupport",
+    "YangEvenCuts.SectorFillNorm",
+    "YangEvenCuts.SectorFillWedge",
+    "YangEvenCuts.SectorFillWeighted",
+    "YangEvenCuts.SectorPureBound",
+    "YangEvenCuts.SectorPureScalar",
+    "YangEvenCuts.SectorPureOptimized",
+    "YangEvenCuts.SectorColorLabels",
+    "YangEvenCuts.SectorColorCount",
+    "YangEvenCuts.SectorColorExact",
+    "YangEvenCuts.SectorColorSigns",
+    "YangEvenCuts.SectorColorRetention",
+    "YangEvenCuts.SectorColorStrip",
+    "YangEvenCuts.SectorColorTwirl",
+    "YangEvenCuts.SectorColorUniform",
+    "YangEvenCuts.SectorThreeCost",
+    "YangEvenCuts.SectorColorArray",
+    "YangEvenCuts.SectorColorRebuild",
+    "YangEvenCuts.SectorColorSignErase",
+    "YangEvenCuts.SectorColorExpansion",
+    "YangEvenCuts.SectorColorReindex",
+    "YangEvenCuts.SectorColorAverage",
+    "YangEvenCuts.SectorColorAverageVolume",
+    "YangEvenCuts.SectorColorRestore",
+    "YangEvenCuts.SectorColorGrouping",
+    "YangEvenCuts.SectorColorArrayReindex",
+    "YangEvenCuts.SectorColorFullAverage",
+    "YangEvenCuts.SectorColorGroupedBound",
+    "YangEvenCuts.SectorThreeEndpoint",
+    "YangEvenCuts.StringSecondSingular",
+    "YangEvenCuts.StringScale",
+    "YangEvenCuts.StringMaps",
+    "YangEvenCuts.StringNormalized",
+    "YangEvenCuts.StringArea",
+    "YangEvenCuts.StringAreaPhysical",
+    "YangEvenCuts.StringTransport",
+    "YangEvenCuts.StringComparable",
+    "YangEvenCuts.StringPartners",
+    "YangEvenCuts.StringAdjacentLoss",
+    "YangEvenCuts.StringReverse",
+    "YangEvenCuts.StringDeflateScalar",
+    "YangEvenCuts.StringIntervalScalar",
+    "YangEvenCuts.StringIntervalPrefix",
+    "YangEvenCuts.StringIntervalRatio",
+    "YangEvenCuts.StringDeflateReindex",
+    "YangEvenCuts.StringDeflateInner",
+    "YangEvenCuts.StringDeflateTangent",
+    "YangEvenCuts.StringDeflateOperator",
+    "YangEvenCuts.StringDeflateBound",
+    "YangEvenCuts.StringDeflateLocalWeight",
+    "YangEvenCuts.StringDeflateSum",
+    "YangEvenCuts.StringDeflateUniform",
+    "YangEvenCuts.StringDeflateEndpoint",
+    "YangEvenCuts.StringWalk",
+    "YangEvenCuts.StringWalkPhysical",
+    "YangEvenCuts.StringAdjoint",
+    "YangEvenCuts.StringExtendEndpoints",
+    "YangEvenCuts.StringExtendInterval",
+    "YangEvenCuts.StringExtendWedge",
+    "YangEvenCuts.StringExtendRate",
+    "YangEvenCuts.RigidityScalar",
+    "YangEvenCuts.RigidityComparableScalar",
+    "YangEvenCuts.RigidityDual",
+    "YangEvenCuts.RigidityIndex",
+    "YangEvenCuts.RigidityMaskBound",
+    "YangEvenCuts.RigidityReference",
+    "YangEvenCuts.RigidityQuadraticCost",
+    "YangEvenCuts.RigidityQuadraticSum",
+    "YangEvenCuts.RigidityTangent",
+    "YangEvenCuts.RigidityQuadraticReference",
+    "YangEvenCuts.RigidityQuadraticImproved",
+    "YangEvenCuts.RigidityComparableAssembly",
+    "YangEvenCuts.RigiditySplit",
+    "YangEvenCuts.RigiditySeparatedLoss",
+    "YangEvenCuts.RigidityComparableContradiction",
+    "YangEvenCuts.RigidityWeightedLossScalar",
+    "YangEvenCuts.RigidityWeightedLoss",
+    "YangEvenCuts.RigidityShiftCost",
+    "YangEvenCuts.RigidityTail",
+    "YangEvenCuts.RigiditySeparatedScalar",
+    "YangEvenCuts.RigidityShiftSum",
+    "YangEvenCuts.RigiditySeparatedPhysical",
+    "YangEvenCuts.RigidityHigherSum",
+    "YangEvenCuts.RigidityHigherPhysical",
+    "YangEvenCuts.RigidityZeroLoss",
+    "YangEvenCuts.RigidityOneError",
+    "YangEvenCuts.RigidityLowDecompose",
+    "YangEvenCuts.RigiditySeparatedAssembly",
+    "YangEvenCuts.RigidityOneZero",
+    "YangEvenCuts.RigidityExtendMaps",
+    "YangEvenCuts.RigidityShiftedY",
+    "YangEvenCuts.RigidityShiftedYSum",
+    "YangEvenCuts.RigidityShiftedZ",
+    "YangEvenCuts.RigidityShiftedZSum",
+    "YangEvenCuts.RigidityDeflateRate",
+    "YangEvenCuts.RigiditySingleAssembly",
+    "YangEvenCuts.RigiditySeparatedContradiction",
+    "YangEvenCuts.RigiditySeparatedCutoff",
+    "YangEvenCuts.RigidityStringBridge",
+    "YangEvenCuts.RigidityDeficitRate",
+    "YangEvenCuts.RigiditySeparatedEndpoint",
+    "YangEvenCuts.RigiditySeparatedLimit",
+    "YangEvenCuts.TransportComparisonBundleAll",
+    "YangEvenCuts.TransportSelectionAll",
+    "YangEvenCuts.SubsetGradeReturnAll",
+    "YangEvenCuts.SubsetBestAll",
+    "YangEvenCuts.SubsetTangentAll",
+    "YangEvenCuts.RigidityReferencePerturb",
+    "YangEvenCuts.RigidityFrameBridge",
+    "YangEvenCuts.RigidityComparableReferences",
+    "YangEvenCuts.RigidityCoordinateData",
+    "YangEvenCuts.RigidityComparableEndpoint",
+    "YangEvenCuts.RigidityDiffuseString",
+    "YangEvenCuts.RigidityStringPartners",
+    "YangEvenCuts.RigidityPairedFinish",
+    "YangEvenCuts.RigidityComparableLimit",
+    "YangEvenCuts.RigidityBadSequence",
+    "YangEvenCuts.RigiditySequenceLimits",
+    "YangEvenCuts.RigiditySeparatedData",
+    "YangEvenCuts.RigidityPowerLimit",
+    "YangEvenCuts.RigidityComparableSequence",
+    "YangEvenCuts.RigidityReindex",
+    "YangEvenCuts.RigiditySeparatedSequence",
+    "YangEvenCuts.RigidityAllMaxTheorem",
+    "YangEvenCuts.RigidityCommonFrame",
+    "YangEvenCuts.TripleYangTheorem",
+    "YangEvenCuts.SharpYangWedge",
+    "YangEvenCuts.SharpYangPermutation",
+    "YangEvenCuts.SharpYangDensitySpectral",
+    "YangEvenCuts.SharpYangDensityAttainment",
+    "YangEvenCuts.SharpYangB26",
+    "YangEvenCuts.SharpYangProportional",
+    "YangEvenCuts.SharpYangPhysicalSupport",
+    "YangEvenCuts.CopyContractionPowers",
+    "YangEvenCuts.AlternatingContraction",
+    "YangEvenCuts.RigidityDeflateExactRate",
+    "YangEvenCuts.NormalOrderMin",
+    "YangEvenCuts.NormalOrderTermRecurrence",
+    "YangEvenCuts.NormalOrderRetained",
+    "YangEvenCuts.NormalOrderSum",
+    "YangEvenCuts.MajoranaRowRealization",
+    "YangEvenCuts.InverseToggleSU2",
+    "YangEvenCuts.InversePlaneChart",
+    "YangEvenCuts.MajoranaMultiProjection",
+    "YangEvenCuts.MajoranaMultiLift",
+    "YangEvenCuts.MajoranaMultiExpansion",
+    "YangEvenCuts.MajoranaMultiPhysical",
+    "YangEvenCuts.MajoranaMultiRows",
+    "YangEvenCuts.MajoranaMultiRowPhysical",
+    "YangEvenCuts.MajoranaAnyFrame",
+    "YangEvenCuts.MajoranaOrthogonalMix",
+    "YangEvenCuts.ContourResolvent",
+    "YangEvenCuts.InverseEvenPhaseFactor",
+    "YangEvenCuts.PublicEndpointExact",
+    "YangEvenCuts.FlatHodgeComplement"
+  ]
+}

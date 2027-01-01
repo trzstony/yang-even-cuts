@@ -1,0 +1,9 @@
+.elan/
+.lake/
+build/
+*.olean
+*.ilean
+
+.cache/
+ScratchCheck.lean
+scratch-check.log
