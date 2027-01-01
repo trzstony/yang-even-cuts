@@ -1,50 +1,43 @@
-# Sharp Yang bounds for growing even fermionic cuts — Lean 4 formalization
+# Sharp Yang bounds for growing even fermionic cuts — Lean 4 formalization (v3)
 
-This Lean 4 project formalizes Zhao–Yu v2, **Sharp Yang bounds for growing even fermionic cuts**. It is pinned to the original manuscript commit `f514d0846b9cd2a45988037b82f3c733e3a9b8cc` at [trzstony/yang-even-cuts](https://github.com/trzstony/yang-even-cuts). The exact manuscript TeX is supplied in `paper/`, unmodified; the PDF is at the [pinned v2 repository commit](https://github.com/trzstony/yang-even-cuts/blob/f514d0846b9cd2a45988037b82f3c733e3a9b8cc/Yang-B26.pdf).
+This project formalizes Zhao–Yu's v3 manuscript, **Sharp Yang bounds for growing even fermionic cuts**, pinned to commit `7be675b06143cc85b78b6fe3c7e8639c76059c31` at [trzstony/yang-even-cuts](https://github.com/trzstony/yang-even-cuts). The original TeX is supplied without edits in `paper/Yang-B26.tex`; `paper/SHA256SUMS` identifies the exact source.
 
 ## Main declarations
 
-All names are in namespace `YangEvenCuts`.
+Namespace `YangEvenCuts`.
 
 | Declaration | Result |
 |---|---|
-| `sharp_yang_triple : TripleYangClaim` | Theorem 1.1: uniform sufficiently-large threshold, exact maximum and both common-frame equality directions. |
-| `sharp_yang_all_permutations` | All six orderings of the three half-degrees, including repeated degrees. |
-| `sharp_yang_wedge_ordered`, `sharp_yang_wedge_all_permutations` | Sharp exterior multiplication bounds and the exact two-input equality condition. |
-| `sharp_yang_B26` | Corollary 1.2: actual binomial-rescaled physical partial trace of every PSD trace-one density operator; all eigenvalues bounded and a paired pure state attains the bound. |
-| `sharp_yang_B26_proportional` | Sufficiently large proportional even cuts. |
-| `sharp_yang_physical_support`, `physicalCut_trace_exact` | Antisymmetric left-particle support and literal complex trace equal to the binomial coefficient. |
-| `physicalCut_bridge`, `physicalCut_rankOne_bridge`, `physicalCut_nonzero_eigenvalue_iff` | Exact physical/determinant normalization, reduction and eigenvalue bridges. |
-| `flat_hodge_complement` | Hodge complement of a normalized flat power in any orthonormal frame, up to a unit phase. |
-| `yang_eq_B26Value`, `B26Value_literal` | Exact factorial/binomial conversion. |
+| `v3Sharp_yang_triple : TripleYangV3Claim` | Absolute sufficiently-large minimum half-degree threshold, exact triple maximum, both directions of common-frame equality. No restriction on growth of either larger degree. |
+| `sharp_yang_v3_all_permutations` | All six orders, including repeated degrees. |
+| `sharp_yang_v3_wedge_ordered`, `sharp_yang_v3_wedge_all_permutations` | Sharp exterior-product maximum and exact common-frame equality. |
+| `sharp_yang_v3_B26` | Physical B26 corollary for every PSD trace-one density operator, exact binomial-rescaled partial trace, upper bound on all eigenvalues and pure-attainment eigenvalue. |
+| `sharp_yang_v3_range_iff`, `sharp_yang_v3_B26_proportional` | Absolute minimum threshold and proportional even cuts. |
+| `sharp_yang_physical_support`, `physicalCut_trace_exact` | Antisymmetric left-particle support and exact complex trace. |
+| `physicalCut_bridge`, `physicalCut_rankOne_bridge`, `physicalCut_nonzero_eigenvalue_iff` | Exact physical/determinant reduction and normalization. |
+| `flat_hodge_complement`, `yang_eq_B26Value`, `B26Value_literal` | Hodge complement, exact formula and binomial specialization. |
 
-The statements use the actual finite complex graded exterior coordinate model, the actual unitary orthonormal-frame action, normalized powers and mixed-state density matrices. No main assertion is conditional on an unproved project-specific mathematical premise.
+The checked model is the finite complex graded exterior-coordinate space, unitary frame action, normalized powers and actual tensor partial trace. The former v2 endpoints remain as separately verified historical results; the unrestricted v3 proof does not invoke the v2 theorem as a premise.
 
 ## Reproduce
 
-Lean **4.36.0**, Mathlib **v4.36.0** (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). The Lake manifest pins all dependency revisions. With elan installed, from this directory:
+Lean **4.36.0**, Mathlib **v4.36.0** (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). Use the supplied Lake manifest to pin all dependencies.
 
 ```sh
 lean --version
 lake exe cache get
 lake build
 lake env lean scripts/Audit.lean
-lake env lean scripts/PublicEndpoints.lean
+lake env lean scripts/V3PublicEndpoints.lean
+lake env lean scripts/V3DependencyAudit.lean
 ```
 
-The first build is substantial, even after fetching Mathlib's compiled cache. The source archive intentionally excludes the local compiler, Mathlib cache and compiled artifacts. Do not use `lake update` if reproducing the pinned build. `scripts/verify.sh` runs the same checks after dependency setup. The audit traverses the transitive axioms of every project declaration, including intermediate and private ones, and rejects every axiom outside `propext`, `Classical.choice`, and `Quot.sound`.
+The first build takes time even with Mathlib's cache. The source archive excludes compiled artifacts and toolchains. The axiom audit checks every project declaration, including intermediate proofs; only `propext`, `Classical.choice`, `Quot.sound` are permitted. See the final verification log/report.
 
-## Correspondence and verification
+## Correspondence and scope
 
-- `PAPER-CROSSWALK.md`: manuscript-line ranges, labeled results, checked declaration/module mapping and alternate derivations.
-- `DOT-COVERAGE.md`: current section-level coverage checklist, followed by the chronological proof-development ledger (earlier session "next" boxes are historical).
-- `DEPENDENCIES.md`: module development and proof dependency map.
-- `CORRECTIONS.md`: finite constants, repaired details and equivalent proof routes; manuscript unchanged.
-- `THIRD_PARTY/`: attribution and licensing of reused setup.
-- `logs/`: fresh-build, full project-axiom and public-signature logs, included with the verified final archive.
+`PAPER-CROSSWALK.md` maps v3 changes and the unchanged sections. `baseline-v2/` retains the detailed independently verified v2 ledger, crosswalk and attribution context. `DOT-COVERAGE.md`, `V3-COVERAGE.md`, `V3-DEPENDENCIES.md`, and `V3-CORRECTIONS.md` record the v3 changes, proof dependency graph, and alternate derivations. The manuscript remains unchanged. Kernel acceptance concerns the Lean statements; correspondence to the manuscript is documented by the definitions and the crosswalk.
 
-Kernel acceptance pertains to the Lean statements; correspondence to the prose manuscript is documented separately, including alternative rigorous derivations.
-
-**Verification result:** clean build passed for every one of the 1194 source modules, with 5067 named source theorems/lemmas and 13151 audited declarations (10889 theorem declarations). All use only the three standard axioms. See VERIFY.md and the complete logs.
+**Final verification:** 1264 modules built, all 13,739 project declarations audited with only the three standard axioms. See VERIFY.md.
 
 For readable build and audit results, see [verification evidence](logs/SUMMARY.md). Full lengthy build logs are gzip-compressed; extract with `gzip -dk <file>.gz`. Source proof files and the pinned Lake configuration are unchanged.

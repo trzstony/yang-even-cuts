@@ -1,0 +1,36 @@
+import YangEvenCuts
+open YangEvenCuts
+#check TripleYangV3Claim
+#check v3Sharp_yang_triple
+#check sharp_yang_v3_all_permutations
+#check sharp_yang_v3_wedge_ordered
+#check sharp_yang_v3_wedge_all_permutations
+#check sharp_yang_v3_B26
+#check physicalCut_trace_exact
+#check sharp_yang_physical_support
+#check flat_hodge_complement
+#print axioms v3Sharp_yang_triple
+#print axioms sharp_yang_v3_all_permutations
+#print axioms sharp_yang_v3_wedge_ordered
+#print axioms sharp_yang_v3_wedge_all_permutations
+#print axioms sharp_yang_v3_B26
+#print axioms physicalCut_trace_exact
+#print axioms sharp_yang_physical_support
+#print axioms flat_hodge_complement
+#print axioms v3Primitive_bound_eventual
+#print axioms v3PairMode_middle_eventual
+#print axioms v3Transport_near_eventual
+#print axioms v3Rigidity_all_max
+#check sharp_yang_v3_range_iff
+#check sharp_yang_v3_B26_proportional
+#check v3PairMode_leading_planes_eventual
+#check v3_primitive_window_scale
+#check v3_inverse_loss_scale
+#check v3_pairKappa_ratio
+#check v3_lattice_density_sum
+#print axioms sharp_yang_v3_B26_proportional
+#print axioms v3PairMode_leading_planes_eventual
+#print axioms v3_primitive_window_scale
+#print axioms v3_inverse_loss_scale
+#print axioms v3_pairKappa_ratio
+#print axioms v3_lattice_density_sum

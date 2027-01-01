@@ -1,0 +1,7 @@
+import YangEvenCuts.V3FullInduction
+#print axioms YangEvenCuts.v3PhysicalClass_stability
+#print axioms YangEvenCuts.v3Physical_continuation
+#print axioms YangEvenCuts.v3Physical_positive_family_scaled
+#print axioms YangEvenCuts.v3Physical_inverse_two
+#print axioms YangEvenCuts.v3Euler_endpoint_pairs
+#print axioms YangEvenCuts.v3Physical_full_induction

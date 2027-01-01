@@ -4,7 +4,7 @@ Preprint v3 · 31 December 2026
 
 [Read the paper (PDF)](Yang-B26.pdf) · [LaTeX source](Yang-B26.tex) · [File checksums](SHA256SUMS) · [Open Quantum Problems B26](https://openquantumproblems.com/p/B26)
 
-[Explore the research archive](#research-materials-for-exploring-yangs-conjecture)
+[Lean 4 formalization](#lean-4-formalization) · [Explore the research archive](#research-materials-for-exploring-yangs-conjecture)
 
 ## Result
 
@@ -21,6 +21,34 @@ Yang’s paired state attains the bound. Theorem 1.1 gives the sharp complex ext
 **Version 3 removes the restriction $s\le Cr^2$ from versions 1 and 2.** Both larger half-degrees can grow arbitrarily fast. For example, the theorem now covers $(r,s,t)=(d,d^3,d^3)$ for all sufficiently large $d$. Section 5.2 normalizes the Wick operators before multiplying them, so the error estimates remain uniform in the larger degrees.
 
 This is partial progress on B26. The argument gives no numerical cutoff. It leaves odd cuts and the general bounded-minimum case outside its scope and does not classify mixed maximizers.
+
+## Lean 4 formalization
+
+The v3 theorem and its physical density-matrix corollary have been formalized in **Lean 4.36.0 / Mathlib v4.36.0**. The [Lean project](lean/) contains the checked source, pinned dependencies and reproducible verification evidence. This is the unrestricted result with an absolute minimum half-degree threshold; it does not assume the earlier quadratic growth restriction.
+
+| Paper result | Lean declaration |
+|---|---|
+| Theorem 1.1, sharp volume bound and common-frame equality | [`v3Sharp_yang_triple`](lean/YangEvenCuts/V3TripleYangTheorem.lean) ([precise statement](lean/YangEvenCuts/V3Statements.lean)) |
+| Exterior-product inequalities and equality in every ordering | [`sharp_yang_v3_wedge_all_permutations`](lean/YangEvenCuts/V3SharpYangPermutation.lean) |
+| Corollary 1.2, physical mixed-state density-matrix bound, normalization and paired attainment | [`sharp_yang_v3_B26`](lean/YangEvenCuts/V3SharpYangB26.lean) |
+
+**Verification:** the independent clean project rebuild completed all 9,232 jobs. The audit checked 13,739 project declarations in 1,264 source modules, including intermediate proofs, with only `propext`, `Quot.sound` and `Classical.choice`. There are no unproved proof placeholders or custom axioms. The unrestricted endpoint's 74,815-declaration transitive dependency audit also confirms it does not depend on the restricted v2 result.
+
+- [Verification report and pinned versions](lean/VERIFY.md)
+- [Exact public signatures, build and axiom evidence](lean/logs/SUMMARY.md)
+- [Paper-to-Lean crosswalk](lean/PAPER-CROSSWALK.md) and [section-by-section coverage](lean/DOT-COVERAGE.md)
+- [Third-party provenance](lean/THIRD_PARTY/PROVENANCE.md) and [AI-use disclosure for the Lean work](lean/AI-USE.md)
+- [Historical v2 Lean project (immutable commit)](https://github.com/trzstony/yang-even-cuts/tree/a2a22e3bcf1953aed75835143b14ef9d09b7f282/lean)
+
+To reproduce the Lean build, install elan, clone this repository, and run:
+
+```sh
+cd lean
+lake exe cache get
+./scripts/verify.sh
+```
+
+The kernel checks the formal declarations; their correspondence with the prose manuscript is documented in the crosswalk. This is not a separate kernel implementation check or an independent human referee report. The theorem remains partial progress on B26, as explained above.
 
 ## Revision history
 
@@ -47,7 +75,7 @@ For the numerical arrays and compressed JSON data, see the [full release and ext
 
 ## Review and AI use
 
-OpenAI models were used extensively for literature searches, mathematical discovery, proof development, drafting and error analysis. The broader project used ChatGPT Pro and Codex, including the Danus and Pharos research workflows. Separate Codex sessions running gpt-6-astra through Pharos proposed and checked intermediate arguments. Codex reconstructed the complex proof, checked the translation to B26 and prepared the LaTeX. AI reviewers examined the earlier manuscript and the revised estimates. These reviews can share errors. There is no formal proof certificate or independent human referee report.
+OpenAI models were used extensively for literature searches, mathematical discovery, proof development, drafting and error analysis. The broader project used ChatGPT Pro and Codex, including the Danus and Pharos research workflows. Separate Codex sessions running gpt-6-astra through Pharos proposed and checked intermediate arguments. Codex reconstructed the complex proof, checked the translation to B26 and prepared the LaTeX. AI reviewers examined the earlier manuscript and the revised estimates. These reviews can share errors. The Lean formalization was subsequently developed and checked with OpenAI ChatGPT/Codex assistance. Its source and kernel-checking evidence are linked above; there is no independent human referee report.
 
 The proof is self-contained and uses no computational certificates. Section 1 gives the normalizations and related work. The main estimates are Proposition 5.1, the neighboring-degree comparison in §7, the inverse estimate in §8 and the two rigidity arguments in §12. Corrections are welcome through repository issues. Please cite the version and the relevant section or equation.
 

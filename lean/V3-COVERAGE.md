@@ -1,0 +1,4 @@
+# V3 coverage against pinned manuscript
+The current section-level coverage is tracked in DOT-COVERAGE.md. For full correspondence to the exact v3 diff and all unchanged v2 claims, see PAPER-CROSSWALK.md and the baseline-v2 directory.
+
+All mathematical changes in the source diff are individually kernel-checked: absolute theorem/range, actual physical B26 and phase equality; explicit §3 inequalities; uniform normalized Wick crude estimate and differential; p/q-scale stability with extreme degree disparity; stable class continuation, positive-family, Euler and full induction; relative inverse product; initial alpha and the primitive upper endpoint; common-pair and actual leading-plane coefficient bound; unconditional transport comparison, 1100-step iteration and selection; returned grade and stationarity; κ ratio; bad sequence and both ratio regimes. The old proof modules remain unchanged. Final integrated build and complete axiom audit passed. See VERIFY.md.

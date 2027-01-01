@@ -38,13 +38,13 @@
 \newcommand{\Ad}{\operatorname{Ad}}
 \newcommand{\Span}{\operatorname{span}}
 \title{\color{ink}Sharp Yang bounds for growing even fermionic cuts\\[4pt]
-\large The range in which the middle half-degree grows at most quadratically in the smallest}
+\large Exact pairing and rigidity for all sufficiently large minimum half-degrees}
 \author{Tianrun Zhao and Nengkun Yu}
-\date{Preprint v2 \enspace$\cdot$\enspace 31 December 2026}
+\date{Preprint v3 \enspace$\cdot$\enspace 31 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study the largest eigenvalue of a fermionic reduced density matrix on a finite complex one-particle space. For even particle, orbital and cut sizes let $r\le s\le t$ be half the three degrees of the associated exterior volume form, in increasing order. For each fixed $C_0>0$ we give an argument for Yang's exact bound and pairing rigidity when $r$ is sufficiently large and $s\le C_0r^2$, uniformly in $t$. In particular this includes all sufficiently large proportional even cuts. We give no numerical threshold. A rotation estimate forces large primitive correlations at an intermediate order. A comparison of normally ordered products then detects a common two-form. We compare nearby degrees, recover a power of a two-form and exclude the remaining transverse directions at a maximum.
+We study the largest eigenvalue of a fermionic reduced density matrix on a finite complex one-particle space. Suppose that the cut size, the number of particles outside the cut and the number of unoccupied orbitals are even. We give a proof of Yang's exact bound whenever the smallest of these three numbers is sufficiently large, uniformly in the other two. We characterize equality in the associated exterior-product inequality. A rotation argument forces a large primitive correlation at an intermediate order. We normalize the Wick operators before taking products so that the error bounds depend only on the smallest degree. This identifies a common two-form at a maximum. We then compare nearby degrees, recover a power of a two-form and exclude the remaining transverse directions. The threshold is not explicit.
 \end{abstract}
 \setcounter{tocdepth}{1}\tableofcontents
 \section{The statement and the reduction to three factors}\label{intro}
@@ -54,7 +54,7 @@ Write $V=\C^{2n}$. The increasing coordinate wedges are orthonormal. The inner p
 \]
 For a two-form $w$ write $Q_j(w)=w^j/\|w^j\|$ when defined. In a unitary frame $e_1,\ldots,e_{2n}$ put $f_h=e_{2h-1}e_{2h}$. A flat pairing form is $\omega=\sum_{h=1}^n f_h$. Then $\omega^j/j!$ is the sum of the $\binom nj$ corresponding products of plane areas.
 \begin{theorem}\label{yang}
-For each $C_0>0$ there is $r_0(C_0)$ such that if $r_0\le r\le s\le t$ are integers and $s\le C_0r^2$, then
+There is an absolute integer $r_0$ such that for every triple of integers $r_0\le r\le s\le t$,
 \[
  \max_{\|x_i\|=1,\ \deg x_i=2r_i}|[x_1x_2x_3]|^2=Y(r,s,t),
  \qquad (r_1,r_2,r_3)=(r,s,t).
@@ -88,9 +88,9 @@ Yang's two-particle theorem \cite{yang} motivates the general question in \cite[
  \left(\max_{1\le j\le 2r} j^2(2r+1-j)\right)
  \left(\frac{1}{2s}+\frac{1}{2(t-r)}\right)\le 2 .
 \]
-Nie \cite[Theorem 1.1]{nie} gives an explicit cubic sufficient condition in the even case and also treats other parities. Those conditions allow the first degree to stay fixed. Here the smallest half-degree must be large, the middle one can range from $r$ to $C_0r^2$, and the largest one has no upper restriction.
+Nie \cite[Theorem 1.1]{nie} gives an explicit cubic sufficient condition in the even case and also treats other parities. Those conditions allow the first degree to stay fixed. Here the smallest half-degree must be sufficiently large. We allow arbitrary growth of both larger degrees.
 
-The entropy estimate $F\le W$ below occurs in Kuprel \cite[Theorem A]{kuprel}. For proportional cuts Nie \cite[Theorem 36.1]{nie} obtains an upper bound $O_\eta(M^{49/200})$ times the paired value, including parities outside this paper. In the even proportional case the present conclusion gives the paired value exactly. For $K,N-K,M-N\ge\eta M$ with fixed $\eta>0$, the hypotheses eventually hold since $r\ge\eta M/2$ and $s\le M/2$. We give no specific finite cutoff, no result for odd cuts in this paper, and no classification of mixed maximizers.
+The entropy estimate $F\le W$ below occurs in Kuprel \cite[Theorem A]{kuprel}. For proportional cuts Nie \cite[Theorem 36.1]{nie} obtains an upper bound $O_\eta(M^{49/200})$ times the paired value, including parities outside this paper. In the even proportional case the present conclusion gives the paired value exactly. For $K,N-K,M-N\ge\eta M$ with fixed $\eta>0$, the hypotheses eventually hold since $r\ge\eta M/2$. We give no specific finite cutoff, no result for odd cuts in this paper, and no classification of mixed maximizers.
 
 \paragraph{Relation to Nie's version 6.0.}
 Our one-body estimate \eqref{onetest} adapts Nie's exponential moment bound at a maximizing triple \cite[\S36.1]{nie}. We keep the dependence on the degree ratios explicit so that the estimate applies outside the proportional regime. Section~\ref{window} uses Nie's Clifford coefficients and many-copy rotation method \cite[\S\S36.2 and 36.5]{nie}. Nie bounds the overlap of the entire rotated product with the input. In \eqref{manyret} we estimate the probability of projecting the first output onto a prescribed vector, which gives a product of bounds at different angles. Our use of quadratic observables in Sections~\ref{concentration}--\ref{wick} is related to Nie's simultaneous measurements and state selection \cite[\S\S36.7--36.8]{nie}. Here we obtain concentration at the original maximum and use it in an induction on the degree of Wick products.
@@ -98,7 +98,10 @@ Our one-body estimate \eqref{onetest} adapts Nie's exponential moment bound at a
 The stationarity argument in Section~\ref{best} adapts Nie's critical-pair argument \cite[\S7]{nie}. For a unit two-form $g$, Nie maximizes the absolute overlap with $g^k/\sqrt{k!}$. We maximize the absolute overlap with the normalized power $Q_k(g)=g^k/\|g^k\|$ whenever $g^k\ne0$. Section~\ref{sectors} adapts the paired equality argument and the decomposition by singly occupied planes from \cite[\S8]{nie}. For two paired inputs the bound is Roos's subset convolution inequality \cite[Theorem 4.1]{roos} applied to the coefficient magnitudes. We use the loss on each single-occupancy pattern in \eqref{weightedloss}, following Nie's estimate for the cost of singletons. We give proofs of all these estimates here.
 
 \paragraph{Plan.}
-We first prove weighted bounds and an intermediate-order lower bound on the middle marginal. The next task is to rule out such a large marginal in the absence of a common pair direction. To see the scale of the argument, let $R_i=r_i(1-r_i/n)$ and let $\iota_w$ be the adjoint of multiplication by $w$. The first conclusion, in Section~\ref{mode}, is the existence of a unit two-form $w$ for which $\|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})$ simultaneously at a maximum. This controls a two-particle observable. The exact proof also needs a norm approximation to $x_1$. Shifting the three degrees and applying an inverse estimate to an inhomogeneous volume functional bridges that gap. The last step uses stationarity and an estimate on the part transverse to the manifold of powers. All estimates are along arbitrary sequences in the stated range. Implicit constants may depend on $C_0$ and on any additional parameters explicitly fixed in a lemma. In particular they are uniform in $t$. Sections~\ref{weight}--\ref{mode} show where the restriction on $s$ suffices. The comparison in Section~\ref{transport} uses this range also for finitely many neighboring triples with an enlarged constant. Sections~\ref{inverse}--\ref{rigidity} require no further bound on $s/r^2$.
+We first prove weighted bounds and an intermediate-order lower bound on the middle marginal. The next task is to rule out such a large marginal in the absence of a common pair direction. To see the scale of the argument, let $R_i=r_i(1-r_i/n)$ and let $\iota_w$ be the adjoint of multiplication by $w$. The first conclusion, in Section~\ref{mode}, is the existence of a unit two-form $w$ for which $\|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})$ simultaneously at a maximum. This controls a two-particle observable. The exact proof also needs a norm approximation to $x_1$. Shifting the three degrees and applying an inverse estimate to an inhomogeneous volume functional bridges that gap. The last step uses stationarity and an estimate on the part transverse to the manifold of powers. We work along arbitrary sequences with $r\to\infty$, uniformly in $s,t$ except where a lemma explicitly fixes extra parameters.
+
+\paragraph{The change from the quadratic range.}
+The \href{https://github.com/trzstony/yang-even-cuts/blob/f514d0846b9cd2a45988037b82f3c733e3a9b8cc/Yang-B26.tex}{previous version} required $s\le C_0r^2$. In Section~\ref{stability} we choose the exponential parameter proportional to $\sqrt{r/s}/\log(2r+2)$. We control each Wick letter after division by its natural induction bound. A rough estimate from the weighted Euler identity then bounds every short product at a cost depending only on $r$. This avoids a loss proportional to the logarithm of $s$, even for products whose intermediate norm is very small. The same normalization lets us absorb the continuation error relative to the size of a two-form test.
 \section{Weighted multiplication}\label{weight}
 Use $d=2n$, $\F=\bigwedge\C^d$, and $L_u,\iota_u=L_u^*$ for multiplication and removal. In a coordinate basis put $\ee_j=L_{e_j}$, $\iota_j=\iota_{e_j}$. These satisfy $\iota_j\ee_k+\ee_k\iota_j=\delta_{jk}$ and the two same-type anticommutators vanish. For a list $I$ let $e_I$ be its ordered wedge and $\iota_I=\iota_{e_I}$. We write $x_I=\la e_I,x\ra$ and $b_I=\prod_{i\in I}b_i$ for a vector of weights $b$. Let $D_A$ multiply $e_I$ by $\prod_{i\in I} A_i$, with a scalar standing for a constant list.
 \begin{lemma}\label{dilate}
@@ -272,7 +275,7 @@ To prove it, the coordinate relations give $[C,U]=d-2j$ and $CG_j=(q-j+1)G_{j-1}
 \]
 Indeed the coefficient before raising $\Pi_i G_i$ is the displayed binomial ratio, bounded factorwise by $b^{j-i}$.
 
-By \eqref{ret} the return is a binomial average of $s_j$. Choosing mean $j$ gives $s_j\lesssim\sqrt{1+j}$, since the mode has probability $\gtrsim(1+\mathrm{variance})^{-1/2}$ by Chebyshev. A binomial variable of mean $\mu$ has probability $\le2e^{-\mu/12}$ outside $[\mu/2,3\mu/2]$ by exponential Markov with multipliers $1/2,3/2$, using $\E z^X\le e^{\mu(z-1)}$ for a binomial $X$ and $z>0$. Hence by Cauchy--Schwarz the tail in \eqref{smallangle} is $O(\sqrt{1+\mu}\,e^{-\mu/24})$. Some $j\asymp L$, $j\le3L$, has $s_j\ge e^{-C\log^2 p}$. For $i\le j$ use the exact expansion at $k=\lfloor i/(1-b)\rfloor\le2i$. The ratio there is at least $b^{k-i}\exp(-2k^2/q)$ by bounding each numerator below by $q-k$. Since $i$ is a mode at parameters $(k,1-b)$, $E_i\lesssim(1+i)e^{8i^2/q}$. Now localize the second binomial average at mean $j(1-b)\ge j/2$. On the two retained intervals we have $i\ge j/4\ge e^{-4}L/8$ and $i\le j\le3L$. Its tail is $O((1+j)e^{-j/24})$, giving \eqref{primitive}. Both tails are negligible since $L\ge\log^3(p+2)$.
+By \eqref{ret} the return is a binomial average of $s_j$. Choosing mean $j$ gives $s_j\lesssim\sqrt{1+j}$, since the mode has probability $\gtrsim(1+\mathrm{variance})^{-1/2}$ by Chebyshev. A binomial variable of mean $\mu$ has probability $\le2e^{-\mu/12}$ outside $[\mu/2,3\mu/2]$ by exponential Markov with multipliers $1/2,3/2$, using $\E z^X\le e^{\mu(z-1)}$ for a binomial $X$ and $z>0$. Hence by Cauchy--Schwarz the tail in \eqref{smallangle} is $O(\sqrt{1+\mu}\,e^{-\mu/24})$. Some $j\asymp L$, $j\le3L$, has $s_j\ge e^{-C\log^2 p}$. For $i\le j$ use the exact expansion at $k=\lfloor i/(1-b)\rfloor\le2i$. In particular $k\le6L\le q/2$ eventually. The ratio there is at least $b^{k-i}\exp(-2k^2/q)$ by bounding each numerator below by $q-k$. Since $i$ is a mode at parameters $(k,1-b)$, $E_i\lesssim(1+i)e^{8i^2/q}$. Here $8i^2/q\le72p^{-1/3}$, uniformly even if $q/p$ diverges. Now localize the second binomial average at mean $j(1-b)\ge j/2$. On the two retained intervals we have $i\ge j/4\ge e^{-4}L/8$ and $i\le j\le3L$. Its tail is $O((1+j)e^{-j/24})$, giving \eqref{primitive}. Both tails are negligible since $L\ge\log^3(p+2)$.
 
 \section{Concentration at a maximum}\label{concentration}
 Here and below, a unit two-form $w$ has a unitary frame in which $w=\sum b_j f_j$ with $f_j=e_{2j-1}e_{2j}$, $b_j\ge0$ and $\sum b_j^2=1$. Indeed choose a pair maximizing the coefficient in modulus, fix its phase and vary each vector in orthogonal directions with real and imaginary parameters. All cross coefficients vanish, so induction on the complement applies. With $A=\iota_w$ one has $J_0=[A,A^*]=\sum b_j^2(1-N_j)$, where $N_j$ counts occupied coordinates in plane $j$. In particular $\|J_0\|\le1$. Polarization gives $\|[\iota_v,L_w]\|\le 2\|v\|\|w\|$.
@@ -295,7 +298,7 @@ After $h\ge1$ commutations of $T$ with $N$, there are at most $2^h h!$ terms wit
 \[
  \|(\operatorname{ad}_N)^h(T)P_j\|\le40^h h!(j+1+h)^h .
 \]
-For $l=|k-j|\ge2$, the $N$ spectra are separated by $(l-1)(k+j+1)$. Inverting the block commutator $h$ times divides the bound by at least this gap to power $h$. Indeed for $k>j$ the inverse is $Y\mapsto\int_0^\infty e^{-sN_k}Ye^{sN_j}\dd s$, with reversed signs and a minus for $k<j$. Taking $h=\lfloor l/400\rfloor$ for $l\ge800$, and $h=1$ otherwise, gives $\|P_kTP_j\|\le Ce^{-c_1 l}$. For the chosen large-$l$ value, $h!\le h^h$, $j+1+h\le k+j+1+h\le 2(k+j+1)$, so the ratio is bounded by $(80h/(l-1))^h$. Thus $P_k[D,T]P_j$ decays exponentially too, at cost $l+2$ after subtracting $j$ from $D$. For adjacent and equal bands invert $D[D,T]+[D,T]D=[N,T]$ at cost $1/(k+j)$ by the corresponding decaying integral. The right block is bounded by $j+1$ for $A$, $k+1$ for $A^*$.
+For $l=|k-j|\ge2$, the $N$ spectra are separated by $(l-1)(k+j+1)$. Inverting the block commutator $h$ times divides the bound by at least this gap to power $h$. Indeed for $k>j$ the inverse is $Y\mapsto\int_0^\infty e^{-sN_k}Ye^{sN_j}\dd s$, with reversed signs and a minus for $k<j$. Taking $h=\lfloor l/400\rfloor$ for $l\ge800$, and $h=1$ for $2\le l<800$, gives $\|P_kTP_j\|\le Ce^{-c_1 l}$. For the chosen large-$l$ value, $h!\le h^h$, $j+1+h\le k+j+1+h\le 2(k+j+1)$, so the ratio is bounded by $(80h/(l-1))^h$. Thus $P_k[D,T]P_j$ decays exponentially too, at cost $l+2$ after subtracting $j$ from $D$. For adjacent and equal bands invert $D[D,T]+[D,T]D=[N,T]$ at cost $1/(k+j)$ by the corresponding decaying integral. The right block is bounded by $j+1$ for $A$, $k+1$ for $A^*$.
 
 Let $G=\cosh(uD)$ and $E=G^{1/2}TG^{-1/2}-T$. Integrating the exponential commutator gives
 $\|P_k[G,T]P_j\|\le Cu e^{u(1+\max(k,j))}e^{-c_2 l}$.
@@ -341,15 +344,23 @@ by commuting one adjoint at a time. In the second equality write $\|ABx\|^2=\la 
 \end{proof}
 
 \section{A high-order estimate from quadratic tests}\label{wick}
-The aim is to bound the primitive matrix from Section~\ref{window} by a power of the largest pair occupation. We first bound all normally ordered tests after subtracting contractions at a reference occupation. In the induction it is essential to sum a whole family of directions perpendicular to the leading pair. Bounding each direction by its norm alone loses a factor growing with the order.
 
-We work along the sequences of Theorem~\ref{yang}, with $r\to\infty$. The input $y$ below is the middle slot of a maximizing triple. Set $b=q/d$, $S=q(1-b)/2$, $J=\lfloor q^{1/1000}\rfloor$, $m=\lfloor q^{1/20}\rfloor$. Here $J$ is an integer, unrelated to complementation. Let $w_0$ be a unit leading eigenform of $G_2(y)$, and let $\mu=\|\iota_{w_0}y\|^2/S$. For any unit two-form, plane coordinates and Cauchy--Schwarz give $\|\iota_w y\|^2\le q/2$ by counting full planes. Thus $0\le\mu\le2$.
-\begin{proposition}\label{wickbound}
-With $\tau=\max(1/2,\sqrt\mu,\mu)+q^{-1/100}$, for $1\le j\le J$,
+The aim is to bound the primitive matrix from Section~\ref{window} by a power of the largest pair occupation. The orders and all error tolerances will depend on $p=2r$. The size of an operator of coefficient degree $2h$ is measured on the scale $q^{h/2}$, where $q=2s$. Keeping these two roles separate is essential when $q$ grows very rapidly compared with $p$.
+
+Let $y$ be the middle input of a maximizing triple and set
 \[
- \|\Pi_j G_j(y)\|_{\HS}^2\le (2S\tau)^j/j! .
+ b=q/d,\quad S=q(1-b)/2,\quad
+ J=\lfloor p^{1/1000}\rfloor,\qquad m=\lfloor p^{1/20}\rfloor .
+\]
+Here $J$ is an integer, unrelated to complementation. Let $w_0$ be a unit leading eigenform of $G_2(y)$ and put $\mu=\|\iota_{w_0}y\|^2/S$. In plane coordinates, Cauchy--Schwarz and a count of full planes give $\|\iota_w y\|^2\le q/2$ for every unit two-form $w$. Thus $0\le\mu\le2$ since $q/4\le S\le q/2$.
+\begin{proposition}\label{wickbound}
+Put $\tau=\max(1/2,\sqrt\mu,\mu)+p^{-1/100}$. For all sufficiently large $p$, uniformly in $q\ge p$ and $l\ge q$,
+\[
+ \|\Pi_j G_j(y)\|_{\HS}^2\le (2S\tau)^j/j!\qquad (1\le j\le J).
 \]
 \end{proposition}
+
+We give the proof in four steps. Once the exponential bounds \eqref{tests} below are established, the argument uses only those bounds, the unit norms of $y,w_0$, the degree $q$ of $y$, $0\le\mu\le2$ and $p\le q\le d/2$. In particular the estimate for a whole family of test directions in \eqref{family} will have no dependence on the dimension of that family.
 
 \subsection{Coefficient algebra}
 Use an auxiliary space with $2d$ orthonormal labels $e_i,f_i$, acting by $c(e_i)=\ee_i,c(f_i)=\iota_i$ and linear extension. Define $D(e_i,f_h)=b\delta_{ih}$, $D(f_i,e_h)=(1-b)\delta_{ih}$, zero on like labels. For an exterior coefficient $v$ let $W(v)$ be the following Wick operator (distinct from the scalar entropy bound). On a word sum over partial matchings. Each pair in original order contributes $-D$, remaining labels act in order, and the sign moves pairs to the front in consecutive blocks. In the sum of the two orders of adjacent labels, assignments pairing one of the two labels to a third label cancel by the shuffle sign. The unpaired and mutually paired terms then cancel by $c(t)c(u)+c(u)c(t)=(D(t,u)+D(u,t))I$. Thus the expression is alternating. Reversal and label exchange with conjugation define $v^\sharp$, giving $W(v^\sharp)=W(v)^*$.
@@ -371,62 +382,135 @@ Two consequences are useful. In a commutator with one even degree the zero-loss 
 \end{equation}
 Here $t$ ranges over all labels and the error consists of products of degrees $a-h,a-h$, $h\ge2$, costing at most $2(8J)^h\|v\|^2$. Indeed the exterior terms anticommute, while after one pairing the two remaining even lists commute in the exterior algebra. The two weights sum to one, and $\partial_{t^*}v^\sharp=(\partial_t v)^\sharp$ for odd degree with $t^*$ the exchanged label. Returning to adjoint-first products gives the stated error bound by the two expansions.
 
-\subsection{Stable classes of test vectors}
-Set $E_w=(1+L_w\iota_w)^{1/2}$, $Z_H=\widehat H-b\tr H$, and test all Hermitian $H$ of Hilbert--Schmidt norm one and all unit $w$ equal or perpendicular to $w_0$. Put $d(w_0)=\sqrt{S\mu}$, $d(w)=0$ on the perpendicular. With $\alpha=c_0 q^{-1/4}/\log(q+2)$ for sufficiently small fixed $c_0=c_0(C_0)>0$ we have
-\begin{equation}\label{tests}
- \|e^{\alpha Q}y\|\le q^2,\qquad Q=Z_H\ \text{or}\ E_w-d(w).
+We will use the following weighted Euler identity twice. On coefficient degree $a$, let $L$ weight each monomial additively by $1-b$ per creation label and $b$ per removal label. Then
+\begin{equation}\label{rowid}
+ \begin{split}
+ W(Lv)&=\sum_t R_t W(\partial_t v),\qquad
+ R_{e_i}=(1-b)\ee_i,\quad R_{f_i}=b\iota_i,\\
+ L v^\sharp&=((a-L)v)^\sharp,\qquad
+ \sum_t R_tR_t^*=(1-b)^2N+b^2(d-N)
+ \end{split}
 \end{equation}
-Indeed \eqref{onetest} applies as $\gamma^2\ge r/(2s)$ and $\alpha^2s/r=O_{C_0}(1)$. Here $S=R_2$ and $E_w=\sqrt S\,D_2$ on the middle slot. By Lemma~\ref{conc} the center for $E_w$ differs from $d(w)$ by $O(\sqrt S\,\sigma)$, including on the perpendicular by the second eigenvalue bound. Now $\alpha\sqrt S\,\sigma\lesssim c_0 q^{1/4}/\sqrt r=O_{C_0}(c_0)$, so $2\alpha\sqrt S\,\sigma\le c$ in that lemma for sufficiently small $c_0$, proving \eqref{tests}. This is where the quadratic restriction enters.
+where $N$ is ordinary exterior degree. In the first identity the zero-pair terms count each present label with its weight. The one-pair corrections vanish by $\partial_{f_i}\partial_{e_i}+\partial_{e_i}\partial_{f_i}=0$, as both weights are $b(1-b)$. The other two identities follow by exchange of labels and the coordinate anticommutators.
 
-For $1\le j\le J$ define $\mathcal A_j$ to be the unit vectors $\xi$ of ordinary degrees within $6mJ(J-j)$ of $q$, satisfying \eqref{tests} with right side $\exp(L_j)$ where $L_j=q^{1/14}(1-j/(2J))$. Here a restriction on degrees means a restriction on the support, allowing sums of degrees. We have $\mathcal A_j\subseteq\mathcal A_{j-1}$ for $j\ge2$, and every class contains $y$. Let $\theta=e^{-q^{1/15}}$. We use the following stability property for $2\le j\le J$.
-\begin{quote}
-If $\xi\in\mathcal A_j$ and $V$ is a linear combination of words of length at most $3m$ in $W(v)$ with homogeneous $\|v\|\le1$ of degree at most $2J$, and total absolute scalar weight at most one, then $V\xi/\|V\xi\|\in\mathcal A_{j-1}$ whenever $\|V\xi\|\ge\theta$.
-\end{quote}
-Here and below the empty word is allowed. To verify this, on inputs of degrees at most $2q$ we have $\|W(v)\|\le q^{Ca}\|v\|$ for coefficient degree $a\le2J$. Let $W_0$ denote the prescription at $b=0$, which places all creators before removals. Consider one component of $v$ with $h$ creation and $a-h$ removal labels and put the creation labels first. Against a unit test vector $\eta$ and a unit input $\xi$, with degrees at most $3q$ and $2q$ respectively, the component contributes at most
+\subsection{Stable classes of test vectors}\label{stability}
+Set $E_w=(I+L_w\iota_w)^{1/2}$, $Z_H=\widehat H-b\tr H$. Test every Hermitian $H$ of Hilbert--Schmidt norm one and every unit $w$ equal or perpendicular to $w_0$. Put $d(w_0)=\sqrt{S\mu}$, $d(w)=0$ on the perpendicular. For an absolute constant $c_0>0$ sufficiently small, set
 \[
- \|v\|\left(\sum_{|I|=h,\,|K|=a-h}
-      |\la\iota_I\eta,\iota_K\xi\ra|^2\right)^{1/2}
- \le \|v\|\sqrt{\binom{3q}h\binom{2q}{a-h}} .
+ \alpha=\frac{c_0}{\log(p+2)}\sqrt{\frac p q}.
 \]
-The test may be so restricted because $a\le2J$. With $\Omega=\sum_i e_i f_i$ on the label space the matching rule gives $W(v)=W_0(\exp(-b\partial_\Omega)v)$, by separating the pairs contributed by the change in $D$. This formula can first be read on words with all creation labels first. The factor $1/h!$ removes the order of the $h$ selected pairs. Since $b\sqrt d\le\sqrt q$, one contraction by $b\Omega$ costs at most $\sqrt{q\binom a2}$. Summing gives the crude bound independently of $d$.
-
-For $B=\widehat H$ or $\iota_w$, $[B,c(t)]=c(Mt)$ with $\|M\|_{\HS}\le\sqrt2$ by the coordinate relations (blocks $H,-H^T$ or the conjugated skew matrix of $w$). Write $\widehat M$ for its additive action on exterior coefficients and $t_1,\ldots,t_{2d}$ for the ordered coordinate labels. Define the bilinear form $D'(t,u)=D(Mt,u)+D(t,Mu)$. Commuting through a Wick product gives
+We have
+\begin{equation}\label{tests}
+ \|e^{\alpha Q}y\|\le p^2,\qquad Q=Z_H\ \text{or}\ E_w-d(w).
+\end{equation}
+Indeed, in \eqref{onetest}, $\gamma^2=r(s+t)/(t(r+s))\ge p/(2q)$, so $\alpha^2/\gamma^2\le2c_0^2/\log^2(p+2)$ and the norm is $O(p^{1/4})$. Also $S=R_2$ and $E_w=\sqrt S\,D_2$ on the middle slot. Lemma~\ref{conc} gives a center for $E_w$ within $O(\sqrt S\,\sigma)$ of $d(w)$, using the second eigenvalue estimate on the perpendicular. From \eqref{K},
 \[
- [B,W(v)]=W(\widehat M v)+W(\mathcal D v),\qquad
+ 2\alpha\sqrt S\,\sigma\lesssim
+ \frac{c_0}{\log(p+2)}\sqrt{\frac p q}\sqrt q\,\frac{\log(p+2)}{\sqrt p}
+ \lesssim c_0 .
+\]
+Choosing $c_0$ so that this is at most the constant $c$ in Lemma~\ref{conc} bounds the second norm in \eqref{tests} by an absolute constant.
+
+\paragraph{Normalization before taking products.}
+Set
+\[
+ B=2S\tau,\qquad T_0=1,\qquad
+ T_{2j}=(B^j/j!)^{1/2},\quad T_{2j-1}=3J T_{2j-2}\quad(1\le j\le J).
+\]
+A letter is $W(v)/T_a$ with $v$ homogeneous of coefficient degree $0\le a\le2J$ and $\|v\|\le1$. Its adjoint is again a letter. We need a rough bound for such letters on arbitrary inputs of degree at most $2q$, including sums of degrees. An estimate costing even one positive power of $q$ per letter could make the stability argument depend on an upper bound for $q$.
+
+Let $P=\one_{\{N\le2q\}}$ and $A_a=\sup_{\|v\|=1,\ \deg v=a}\|W(v)P\|_{\op}$. We claim
+\begin{equation}\label{crude}
+ A_a\le (100J)^a q^{\lfloor a/2\rfloor/2}\qquad(0\le a\le2J).
+\end{equation}
+Start with $A_0=1$. For odd $a$, apply \eqref{oddwick} in a unit vector in the range of $P$. Move the first factor of each error product to the other side of the inner product by adjunction. Both factors now act on the original vector, so
+\[
+ A_a^2\le a A_{a-1}^2+2\sum_{h=2}^a(8J)^h A_{a-h}^2 .
+\]
+The induction closes since $\lfloor(a-h)/2\rfloor\le\lfloor a/2\rfloor$ and $a/(100J)^2+2\sum_{h\ge2}(8J/(100J)^2)^h<1$.
+
+For even $a\ge2$, first take $v$ supported on monomials with at least $a/2$ creation labels. Here $L\ge a/2$ since $b\le1/2$. Use \eqref{rowid} with $L^{-1}v$. Against any unit test vector for the output we may restrict to $N\le 2q+a\le3q$, where the row square $\sum R_tR_t^*$ is at most $4q$ since $b^2d\le q$. Cauchy--Schwarz and $\sum_t\|\partial_t L^{-1}v\|^2=a\|L^{-1}v\|^2$ give
+\[
+ \|W(v)P\|_{\op}\le4\sqrt{q/a}\, A_{a-1}\|v\|.
+\]
+For the remaining monomials $W(v)$ strictly lowers ordinary degree, since each matched pair removes one label of each type. Thus $W(v)P=PW(v)P$ and $\|W(v)P\|_{\op}\le\|W(v^\sharp)P\|_{\op}$. Now $v^\sharp$ belongs to the first group. Adding the two estimates gives $A_a\le8\sqrt q\,A_{a-1}$, proving \eqref{crude}.
+
+Since $B\ge q/4$, $T_a\ge(q/(4J))^{\lfloor a/2\rfloor/2}$. In particular
+\begin{equation}\label{normalized}
+ \max_{0\le h\le a\le 2J} A_h/T_a
+ \le (100J)^{2J}(4J)^{J/2}\le \exp(CJ\log p).
+\end{equation}
+Indeed the leftover power of $q$ has exponent $(\lfloor h/2\rfloor-\lfloor a/2\rfloor)/2\le0$. This bound also covers the lower coefficient degrees produced by commutators.
+
+\paragraph{Propagation of the tests.}
+For $1\le j\le J$ let $\mathcal A_j$ consist of unit vectors $\xi$ supported in ordinary degrees within $6mJ(J-j)$ of $q$ and satisfying $\|e^{\alpha Q}\xi\|\le e^{L_j}$ for all tests in \eqref{tests}, with $L_j=p^{1/14}(1-j/(2J))$. Then $\mathcal A_j\subseteq\mathcal A_{j-1}$ for $j\ge2$, and every class contains $y$. Put $\theta=e^{-p^{1/15}}$. We claim the following for $2\le j\le J$.
+\begin{quote}
+If $\xi\in\mathcal A_j$ and $V$ is a linear combination of words of length at most $3m$ in the normalized letters, with total absolute scalar weight at most one, then $V\xi/\|V\xi\|\in\mathcal A_{j-1}$ whenever $\|V\xi\|\ge\theta$. The empty word is allowed.
+\end{quote}
+
+For $\mathsf A=\widehat H$ or $\iota_w$, $[\mathsf A,c(t)]=c(Mt)$ with $\|M\|_{\HS}\le\sqrt2$ by the coordinate relations (blocks $H,-H^T$ or the conjugated skew matrix of $w$). Write $\widehat M$ for its additive action on exterior coefficients and $t_1,\ldots,t_{2d}$ for the ordered coordinate labels. Define the bilinear form $D'(t,u)=D(Mt,u)+D(t,Mu)$. Commuting through a Wick product gives
+\[
+ [\mathsf A,W(v)]=W(\widehat M v)+W(\mathcal D v),\qquad
  \mathcal D=\sum_{\alpha<\beta}D'(t_\alpha,t_\beta)
               \partial_{t_\beta}\partial_{t_\alpha}.
 \]
-Indeed $\widehat M$ differentiates both the unpaired labels and the matched scalars $-D$. Only the former are differentiated by the commutator, so the latter must be canceled with a plus sign. The two removals have precisely the sign of moving the chosen pair to the front. With our antilinear contraction convention, the coefficient vector for $\mathcal D$ has entries $\overline{D'(t_\alpha,t_\beta)}$. Commuting $B$ through the anticommutator of two labels gives skewness of $D'$, and $\|D'\|_{\HS}\le2\sqrt2$ since $\|D\|_{\op}\le1$. On the sum of coefficient norms in degrees through $a$ this operation costs $Ca$ by the contraction-list identity. Hence the $h$-fold commutator costs $q^{Ca}(Ca)^h\|v\|$ on the same input range.
-It follows that
+Indeed $\widehat M$ differentiates both the unpaired labels and the matched scalars $-D$. Only the former are differentiated by the commutator, so the latter must be canceled with a plus sign. The two removals have precisely the sign of moving the chosen pair to the front. With our antilinear contraction convention, the coefficient vector for $\mathcal D$ has entries $\overline{D'(t_\alpha,t_\beta)}$. Commuting $\mathsf A$ through the anticommutator of two labels gives skewness of $D'$, and $\|D'\|_{\HS}\le2\sqrt2$ since $\|D\|_{\op}\le1$. On coefficient degree $a$ the sum of the norms of the two outputs is at most
 \[
- \|e^{\alpha Q} W(v)\xi\|\le e^{CJ\log q}\|v\|\|e^{\alpha Q}\xi\| .
+ \left(a\|M\|_{\op}+\sqrt{\binom a2}
+ \left(\sum_{i<j}|D'(t_i,t_j)|^2\right)^{1/2}\right)\|v\|
+ \le Ca\|v\|
 \]
-For $Z_H$ expand the conjugation series. For $E_w$ use Lemma~\ref{ordered} to compare the norm with the $\ell^2$ norm of $( (2\alpha)^h\|\iota_w^h\xi\|/\sqrt{(2h)!})_h$. Moving $\iota_w^h$ past $W(v)$ by the binomial rule gives a convolution with weights at most $(2\alpha Ca)^l/l!$ besides the crude factor, since $\binom hl\sqrt{(2h-2l)!/(2h)!}\le1/l!$. Removals preserve the degree upper bound. The scalar center cancels. The class assertion follows since $6mJ^2=o(q^{1/3})$ and
-$CmJ\log q+q^{1/15}<L_{j-1}-L_j$ eventually.
-
-Let $Z$ be the two-dimensional coefficient space spanned by the unit creation coefficient of $w_0$ and its sharp, with this basis denoted $z_1,z_2$. On every class,
-\begin{equation}\label{base}
- \sum_{i=1}^2\|W(z_i)\xi\|^2\le2S(\mu+q^{-1/6}),\qquad
- \|W(u)\xi\|\le q^{1/3}\|u\|\quad(u\perp Z,\ \deg u=2).
+by the contraction-list identity. Iterating never raises the coefficient degree. Thus for every letter $U=W(v)/T_a$, by \eqref{normalized},
+\[
+ \|(\operatorname{ad}_{\mathsf A}^h U)P\|_{\op}\le e^{CJ\log p}(Ca)^h\qquad(h\ge1).
+\]
+For $h=0$ the bound is $e^{CJ\log p}$. We deduce, whenever $P\xi=\xi$, that
+\begin{equation}\label{lettertest}
+ \|e^{\alpha Q} U\xi\|\le e^{CJ\log p}\|e^{\alpha Q}\xi\|.
 \end{equation}
-Indeed the spectral tails for $|Z_H|$ and $(E_w-d(w))_+$ are bounded by $2e^{2q^{1/14}-2\alpha t}$ at $t$, by using both signs of $H$. Integrating above $2q^{1/14}/\alpha$ gives root mean squares $\le4q^{1/14}/\alpha=O(q^{9/28}\log q)=o(q^{1/3})$. Both creation and removal norms are bounded by $\|E_w\xi\|$. The mixed coefficient block acts by $Z_H$ extended linearly to general matrices, which split into two Hermitian parts. This proves \eqref{base}, since $S\asymp q$.
+For $Z_H$ expand the conjugation series, observing that $e^{\alpha Z_H}$ preserves degree. For $E_w$ use Lemma~\ref{ordered} at $2\alpha$ to compare $\|e^{\alpha E_w}\xi\|$ to the $\ell^2$ norm of $((2\alpha)^h\|\iota_w^h\xi\|/\sqrt{(2h)!})_{h\ge0}$. Indeed $2\alpha$ tends uniformly to zero. Expand
+\[
+ \iota_w^h U=\sum_{k=0}^h\binom hk
+ (\operatorname{ad}_{\iota_w}^k U)\,\iota_w^{h-k}.
+\]
+All inputs to the commutators remain in the range of $P$. Since $\binom hk\sqrt{(2h-2k)!/(2h)!}\le1/k!$, the resulting convolution costs at most $e^{CJ\log p}\sum_{k\ge0}(2\alpha Ca)^k/k!$ in $\ell^2$. This is absorbed in \eqref{lettertest}, and the scalar center cancels.
+
+Each letter shifts ordinary degree by at most $2J$. Thus every intermediate input in the class assertion lies in the range of $P$, and the final support fits the next class, as $6mJ^2=o(p^{1/3})$. Apply \eqref{lettertest} to each word and use the triangle inequality. After division by the output norm, the extra cost on the logarithmic scale is at most
+\[
+ CmJ\log p+p^{1/15}<L_{j-1}-L_j=\frac{p^{1/14}}{2J}
+\]
+for large $p$, since $1/20+1/1000<1/15<1/14-1/1000$. This proves the class assertion.
+
+\paragraph{Quadratic bounds on each class.}
+Let $Z$ be spanned by the unit creation coefficient of $w_0$ and its sharp, with this orthonormal basis denoted by $z_1,z_2$. On every class we have
+\begin{equation}\label{base}
+ \begin{split}
+ \sum_{i=1}^2\|W(z_i)\xi\|^2&\le2S(\mu+p^{-1/6}),\\
+ \|W(u)\xi\|&\le \sqrt q\,p^{-1/6}\|u\|\qquad(u\perp Z,\ \deg u=2).
+ \end{split}
+\end{equation}
+Indeed the spectral tails of $|Z_H|$ and $(E_w-d(w))_+$ are bounded by $2e^{2p^{1/14}-2\alpha t}$ at $t>0$, using both signs of $H$. Integrating above $2p^{1/14}/\alpha$ yields root mean squares bounded by
+\[
+ \eta=\frac{4p^{1/14}}{\alpha}
+ =O(\sqrt q\,p^{-3/7}\log(p+2))=o(\sqrt q\,p^{-1/6}).
+\]
+Both creation and removal by a unit $w$ have norm on $\xi$ at most $\|E_w\xi\|$, by the two-form commutator bound. This is at most $d(w)+\eta$. Thus the sum in \eqref{base} is bounded by $2(\sqrt{S\mu}+\eta)^2$. In $Z^\perp$ the pure creation and removal blocks each cost at most $\eta$ times the respective coefficient norm. The mixed block acts by $Z_H$ extended to general matrices, costing at most $\sqrt2\,\eta$ times its Hilbert--Schmidt norm by splitting into two Hermitian parts. Cauchy--Schwarz gives $2\eta\|u\|$ for the three blocks together, proving \eqref{base}.
 
 \subsection{Induction and an estimate for positive families}
-Set $B=2S\tau$, $T_{2j}=(B^j/j!)^{1/2}$, $T_{2j-1}=3J T_{2j-2}$. We prove
+We prove
 \[
  \|W(v)\xi\|\le T_a\|v\|,\qquad \xi\in\mathcal A_j,\quad a=2j-1,2j .
 \]
-Degree one follows by the anticommutator and degree two by \eqref{base} and Cauchy--Schwarz, since $2S q^{-1/6}+q^{2/3}<2S q^{-1/100}$. At step $j\ge2$ call $W(v)/T_a$ for $\|v\|\le1$, $a\le2j-2$, a preceding letter. Any word in preceding letters of length at most $3m$ applied to $\xi\in\mathcal A_j$ has norm at most one. The letter of degree zero has $T_0=1$. All preceding letters and their adjoints are covered by the induction hypothesis on $\mathcal A_{j-1}$. In fact for any average $V$ as in the class assertion using preceding letters, and any continuation $E$ by preceding letters within the length bound,
+Degree one follows by the anticommutator and degree two by \eqref{base} and Cauchy--Schwarz, since $2S p^{-1/6}+q p^{-1/3}<2S p^{-1/100}$. At step $j\ge2$ call $W(v)/T_a$ for $\|v\|\le1$, $a\le2j-2$, a preceding letter. Any word in preceding letters of length at most $3m$ applied to $\xi\in\mathcal A_j$ has norm at most one. The letter of degree zero has $T_0=1$. All preceding letters and their adjoints are covered by the induction hypothesis on $\mathcal A_{j-1}$. In fact for any average $V$ as in the class assertion using preceding letters, and any continuation $E$ by preceding letters within the length bound,
 \begin{equation}\label{continue}
- \|EV\xi\|\le\|V\xi\|+\delta,\qquad \delta=e^{-q^{1/16}} .
+ \|EV\xi\|\le\|V\xi\|+\delta,\qquad \delta=e^{-p^{1/16}} .
 \end{equation}
-Until the norm crosses below $\theta$, each normalized intermediate vector belongs to $\mathcal A_{j-1}$ by applying the class assertion to the entire expression, since $T_a\ge1$. After a crossing the final norm is at most $\theta e^{CmJ\log q}\le\delta$ by the crude bound. For a single word starting from the empty prefix, each letter therefore keeps the norm at most one up to the first crossing. If a crossing occurs the terminal norm is at most $\delta<1$. This gives the asserted bound of one.
+Until the norm crosses below $\theta$, each normalized intermediate vector belongs to $\mathcal A_{j-1}$ by applying the class assertion to the entire expression, since appending letters preserves the bound on the sum of absolute scalar weights. After a crossing the final norm is at most $\theta e^{CmJ\log p}\le\delta$ by \eqref{normalized}. For a single word starting from the empty prefix, each letter therefore keeps the norm at most one up to the first crossing. If a crossing occurs the terminal norm is at most $\delta<1$. This gives the asserted bound of one.
 
-Swapping two preceding letters with one even degree costs a sum of preceding products of total absolute weight at most $q^{-2/5}$. Indeed, for positive degrees $a,c\le2J$ with one even,
+Swapping two preceding letters with one even degree costs a sum of preceding products of total absolute weight at most $p^{-2/5}$. Indeed, for positive degrees $a,c\le2J$ with one even,
 \[
- 2\sum_{h=1}^{\min(a,c)}(8J)^h T_{a-h}T_{c-h}/(T_aT_c)\le q^{-2/5}.
+ 2\sum_{h=1}^{\min(a,c)}(8J)^h T_{a-h}T_{c-h}/(T_aT_c)\le p^{-2/5}.
 \]
-The one-step ratios from even and odd degrees are $3J\sqrt{j'/B}$ at $2j'$ and $1/(3J)$ at $2j'-1$. The first terms are $O(J^4/q+J^{3/2}/\sqrt q)$, the second $O(J^3/q)$, and every further pair of drops costs $O(J^3/q)$.
+Here $B\ge q/4\ge p/4$. The one-step ratios from even and odd degrees are $3J\sqrt{j'/B}$ at $2j'$ and $1/(3J)$ at $2j'-1$. The first terms are $O(J^4/q+J^{3/2}/\sqrt q)$, the second $O(J^3/q)$, and every further pair of drops costs $O(J^3/q)$. These bounds are uniform since $J\le p^{1/1000}$ and $q\ge p$.
 
 Put $T=T_{2j-2}$. For $H=\sum g_i v_i v_i^*\succeq0$ on coefficient degree $2j-2$ with orthonormal $v_i$, we claim
 \begin{equation}\label{family}
@@ -445,9 +529,9 @@ Start at $\E R=1$ and use $s!\ge(s/e)^s$.
 
 In any word of length at most $2m$ in preceding letters mark $s\le m$ pairs $A_i^*,A_i$ in arbitrary locations. Draw the index of each pair independently from $g$, keeping the unmarked letters fixed. We claim the averaged expectation on $\xi$ has modulus at most $2^m\beta^s$.
 
-Induct on $s$, starting from the word bound. Fix a permutation of the marked adjoints on the left and a separate permutation of the marked direct letters on the right. Sort into these orders by at most $4m^2$ adjacent swaps without interchanging unmarked letters. Choose the swaps by position, independently of sample values. In the telescoping difference each term has exactly one commutator. At least one of the two letters in it is marked, hence even. Condition on the samples of the one or two touched pairs, leaving both occurrences of each such pair unmarked. This conditioning leaves the other pair samples independent, even if some drawn indices coincide. Expanding the commutator gives words of the same length with total absolute weight at most $q^{-2/5}$. Induction on the remaining pairs bounds the total relative error by
+Induct on $s$, starting from the word bound. Fix a permutation of the marked adjoints on the left and a separate permutation of the marked direct letters on the right. Sort into these orders by at most $4m^2$ adjacent swaps without interchanging unmarked letters. Choose the swaps by position, independently of sample values. In the telescoping difference each term has exactly one commutator. At least one of the two letters in it is marked, hence even. Condition on the samples of the one or two touched pairs, leaving both occurrences of each such pair unmarked. This conditioning leaves the other pair samples independent, even if some drawn indices coincide. Expanding the commutator gives words of the same length with total absolute weight at most $p^{-2/5}$. Induction on the remaining pairs bounds the total relative error by
 \[
- 4m^2 q^{-2/5}\max(\beta^{-1},\beta^{-2})=o(1)
+ 4m^2 p^{-2/5}\max(\beta^{-1},\beta^{-2})=o(1)
 \]
 since $\beta\ge4e/m$.
 
@@ -455,52 +539,55 @@ Average the two orders independently. The sorted expectation becomes $\E\la V_I\
 \[
  2^{-m}(m/s)^s+2^{-m}\delta m^m=o(1)
 \]
-uniformly for $1\le s\le m$, since $(m/s)^s\le e^{m/e}$ and $m\log m=o(q^{1/16})$. Together the two bounds close the induction. For $P=\sum g_i A_i^*A_i$, expand $\la \xi,P^m\xi\ra$ with all $m$ pairs marked. Jensen gives $\la\xi,P\xi\ra\le2\beta$, proving \eqref{family} after rescaling.
+uniformly for $1\le s\le m$, since $(m/s)^s\le e^{m/e}$ and $m\log m=o(p^{1/16})$. Together the two bounds close the induction. For $P=\sum g_i A_i^*A_i$, expand $\la \xi,P^m\xi\ra$ with all $m$ pairs marked. Jensen gives $\la\xi,P\xi\ra\le2\beta$, proving \eqref{family} after rescaling.
 
 \subsection{Closing the induction}
 For odd $a=2j-1$, \eqref{oddwick} gives
 \[
  \|W(v)\xi\|^2+\|W(v)^*\xi\|^2\le
- \sum_t\|W(\partial_t v)\xi\|^2+q^{-2/5} T^2\|v\|^2.
+ \sum_t\|W(\partial_t v)\xi\|^2+p^{-2/5} T^2\|v\|^2.
 \]
-Indeed $2\sum_{h\ge2}(8J)^h T_{a-h}^2/T^2=O(J^5/q)$ over valid indices by the ratios above. This proves the odd step by $\sum_t\|\partial_t v\|^2=a\|v\|^2$, since $a+q^{-2/5}\le(3J)^2$. Consequently the expectation of the commutator of two degree-$2j$ Wick operators with unit coefficients costs at most $q^{-2/5}T_{2j}^2$ by the same swap calculation and Cauchy--Schwarz on the residual factors.
+Indeed $2\sum_{h\ge2}(8J)^h T_{a-h}^2/T^2=O(J^5/q)$ over valid indices by the ratios above. This proves the odd step by $\sum_t\|\partial_t v\|^2=a\|v\|^2$, since $a+p^{-2/5}\le(3J)^2$. Consequently the expectation of the commutator of two degree-$2j$ Wick operators with unit coefficients costs at most $p^{-2/5}T_{2j}^2$ by the same swap calculation and Cauchy--Schwarz on the residual factors.
 
-Let $v$ be a unit top right singular vector of $u\mapsto W(u)\xi$ on degree $2j$, with norm value $F_0>T_{2j}$, seeking a contradiction. Let $L$ weight a monomial by $(1-b)$ per creation and $b$ per removal, additively. Then
-\[
- W(Lv)=\sum_t R_t W(\partial_t v),\quad
- R_{e_i}=(1-b)\ee_i,\quad R_{f_i}=b\iota_i,\qquad
- L v^\sharp=((2j-L)v)^\sharp.
-\]
-The zero-pair terms count each present label with its weight. The one-pair corrections are a sum of contractions $b(1-b)(\partial_{f_i}\partial_{e_i}+\partial_{e_i}\partial_{f_i})$ and vanish. Test this identity against $W(v)\xi$ and also use $v^\sharp$ in place of $v$. The sum of the real parts on the left is $2j F_0^2(1+O(q^{-2/5}))$ by moving the adjoints in the second term with the commutator bound, then using the singular vector equation. In detail, writing $V'=W(v)$ and $H'=W((2j-L)v)$, the second inner product is $\la (V')^*\xi,(H')^*\xi\ra$. After commuting $V'$ and $(H')^*$ its real part becomes $\Re\la V'\xi,H'\xi\ra$ up to $O(jq^{-2/5}T_{2j}^2)$, since $\|(2j-L)v\|\le2j$. The same bound with unit coefficients gives $\|W(v^\sharp)\xi\|^2=F_0^2(1+O(q^{-2/5}))$. On both outputs $\sum R_tR_t^*=(1-b)^2 N+b^2(d-N)=2S+O(q^{1/3}+2J)$, with $N$ ordinary degree. Cauchy--Schwarz on both lists and the odd estimate on each derivative give
+Let $v$ be a unit top right singular vector of $u\mapsto W(u)\xi$ on degree $2j$, with norm value $F_0>T_{2j}$, seeking a contradiction. Test \eqref{rowid} against $W(v)\xi$ and also use $v^\sharp$ in place of $v$. The sum of the real parts on the left is $2j F_0^2(1+O(p^{-2/5}))$ by moving the adjoints in the second term with the commutator bound, then adding $Lv+(2j-L)v=2jv$. In detail, writing $V'=W(v)$ and $H'=W((2j-L)v)$, the second inner product is $\la (V')^*\xi,(H')^*\xi\ra$. After commuting $V'$ and $(H')^*$ its real part becomes $\Re\la V'\xi,H'\xi\ra$ up to $O(jp^{-2/5}T_{2j}^2)$, since $\|(2j-L)v\|\le2j$. The same bound with unit coefficients gives $\|W(v^\sharp)\xi\|^2=F_0^2(1+O(p^{-2/5}))$. On both outputs $\sum R_tR_t^*=(1-b)^2 N+b^2(d-N)=2S+O(p^{1/3}+2J)$, with $N$ ordinary degree. Cauchy--Schwarz on both lists and the odd estimate on each derivative give
 \begin{equation}\label{Euler}
- j^2 F_0^2\le 2S(1+O(q^{-2/5}))
- \left(\sum_{a}\|W(\partial_a v)\xi\|^2+jq^{-2/5}T^2\right)
+ j^2 F_0^2\le 2S(1+O(p^{-2/5}))
+ \left(\sum_{a}\|W(\partial_a v)\xi\|^2+jp^{-2/5}T^2\right)
 \end{equation}
-where $a$ ranges over an orthonormal two-label basis. Indeed $\partial_{t^*}v^\sharp=-(\partial_t v)^\sharp$ in even degree, so the two derivative lists give the two terms on the odd left side, and each unordered pair occurs twice. Thus the first squared Cauchy--Schwarz factor is at most $4S F_0^2(1+O(q^{-2/5}))$ and the second is at most twice the parenthesis on the right. The sum is invariant under unitary basis change.
+where $a$ ranges over an orthonormal two-label basis. Indeed $\partial_{t^*}v^\sharp=-(\partial_t v)^\sharp$ in even degree, so the two derivative lists give the two terms on the odd left side, and each unordered pair occurs twice. Thus the first squared Cauchy--Schwarz factor is at most $4S F_0^2(1+O(p^{-2/5}))$ and the second is at most twice the parenthesis on the right. The sum is invariant under unitary basis change.
 
 For unit $a$ of degree two and unit $u$ of degree $2j-2$, the inverse product rule gives
-$\|W(ua)\xi\|\le T(\|W(a)\xi\|+q^{1/4})$.
-For the leading product, use \eqref{continue} with $V=W(a)/T_2$ and $E=W(u)/T$, giving a bound $T(\|W(a)\xi\|+T_2\delta)$. For each contraction term use the word bound after normalization. Their total cost is at most $(8J)T_{2j-3}T_1+(8J)^2T_{2j-4}=o(T)$. Since $T_2\delta=o(1)$ this suffices. The singular vector equation gives $\la W(v)\xi,W(ua)\xi\ra=F_0^2\la v,ua\ra$. Optimizing over $u$ now gives
+$\|W(ua)\xi\|\le T(\|W(a)\xi\|+\sqrt q\,p^{-1/4})$.
+For the leading product, use \eqref{continue} with $V=W(a)/T_2$ and $E=W(u)/T$, giving a bound $T(\|W(a)\xi\|+T_2\delta)$. For each contraction term use the word bound after normalization. Their total cost is at most $(8J)T_{2j-3}T_1+(8J)^2T_{2j-4}=o(T)$. Here $T_{2j-4}/T=\sqrt{(j-1)/B}$ and the cost divided by $T$ is $O(J^{7/2}/\sqrt q)$. The continuation error satisfies
 \[
- F_0\|\partial_a v\|\le T(\|W(a)\xi\|+q^{1/4}).
+ T_2\delta=O(\sqrt q\,e^{-p^{1/16}})=o(\sqrt q\,p^{-1/4}).
 \]
-By \eqref{base}, $M_0=\sum_{i=1}^2\|\partial_{z_i}v\|^2\le 2S T^2(\mu+O(q^{-1/6}))/F_0^2$, and the squared norm of the antilinear map $a\mapsto\partial_a v$ on $Z^\perp$ is $O(jq^{-1/3})$. Use a basis starting with $z_1,z_2$. For the remaining vectors let $H$ be the sum of outer products of $\partial_a v$. It has this same operator norm bound and trace at most $\binom{2j}2$. In fact it is $D_0D_0^*$ where the columns of $D_0$ are these contracted vectors. Applying $D_0$ to conjugated coordinates represents the antilinear contraction. The trace follows by summing squared contraction norms. The sum of squared output norms against these columns is unchanged on replacing them by the eigenvectors of $H$ scaled by square roots of eigenvalues, by linearity of $u\mapsto W(u)\xi$. By \eqref{family} their contribution in \eqref{Euler} is $O(T^2(jq^{-1/3}+j^2/m))\le T^2 q^{-1/25}$. The first two contribute at most $T^2 M_0$. Thus for $u_0=j F_0^2/(2S T^2)>\tau$,
+This relative estimate suffices since $\sqrt q\,p^{-1/4}\ge p^{1/4}$. The singular vector equation gives $\la W(v)\xi,W(ua)\xi\ra=F_0^2\la v,ua\ra$. Optimizing over $u$ now gives
 \[
- u_0\le(1+O(q^{-2/5}))\left((\mu+O(q^{-1/6}))/u_0+O(q^{-1/25})\right).
+ F_0\|\partial_a v\|\le T(\|W(a)\xi\|+\sqrt q\,p^{-1/4}).
 \]
-This first bounds $u_0$, then gives $u_0^2\le\mu+O(q^{-1/25})$, contradicting $\tau^2\ge\mu+q^{-1/50}$. The induction is complete.
+By \eqref{base}, $M_0=\sum_{i=1}^2\|\partial_{z_i}v\|^2\le 2S T^2(\mu+O(p^{-1/6}))/F_0^2$, and the squared norm of the antilinear map $a\mapsto\partial_a v$ on $Z^\perp$ is $O(jp^{-1/3})$. For the latter bound we used $qT^2/F_0^2<qj/B\le4j$. Use a basis starting with $z_1,z_2$. For the remaining vectors let $H$ be the sum of outer products of $\partial_a v$. It has this same operator norm bound and trace at most $\binom{2j}2$. In fact it is $D_0D_0^*$ where the columns of $D_0$ are these contracted vectors. Applying $D_0$ to conjugated coordinates represents the antilinear contraction. The trace follows by summing squared contraction norms. The sum of squared output norms against these columns is unchanged on replacing them by the eigenvectors of $H$ scaled by square roots of eigenvalues, by linearity of $u\mapsto W(u)\xi$. By \eqref{family} their contribution in \eqref{Euler} is $O(T^2(jp^{-1/3}+j^2/m))\le T^2 p^{-1/25}$. The first two contribute at most $T^2 M_0$. Thus for $u_0=j F_0^2/(2S T^2)>\tau$,
+\[
+ u_0\le(1+O(p^{-2/5}))\left((\mu+O(p^{-1/6}))/u_0+O(p^{-1/25})\right).
+\]
+This first bounds $u_0$, then gives $u_0^2\le\mu+O(p^{-1/25})$, contradicting $\tau^2\ge\mu+p^{-1/50}$. The induction is complete.
 
-Finally send a level-$j$ matrix $M$ isometrically to $\Phi(M)=\sum M_{I,K} e_I f_{k_j}\cdots f_{k_1}$. The matching contraction $\sum\partial_{f_i}\partial_{e_i}$ sends it to $\Phi(CM)$ by the reversed order. For $CM=0$ all positive matching sums therefore vanish, and $W(\Phi(M))=\sum M_{I,K}\ee_I\iota_K$. Its expectation on $y$ is $\tr(MG_j(y))$. Duality over $M$ of unit Hilbert--Schmidt norm in $\ker C$, closed under adjoints, gives Proposition~\ref{wickbound}.
+Finally send a level-$j$ matrix $M$ isometrically to $\Phi(M)=\sum M_{I,K} e_I f_{k_j}\cdots f_{k_1}$. The matching contraction $\sum\partial_{f_i}\partial_{e_i}$ sends it to $\Phi(CM)$ by the reversed order. For $h$ matched pairs we obtain $(-b)^h/h!$ times the unmatched operator for $\Phi(C^hM)$, since distinct pair removals commute and each unordered set occurs $h!$ times. For $CM=0$ all positive matching sums therefore vanish, and $W(\Phi(M))=\sum M_{I,K}\ee_I\iota_K$. Its expectation on $y$ is $\tr(MG_j(y))$. Duality over $M$ of unit Hilbert--Schmidt norm in $\ker C$, closed under adjoints, gives Proposition~\ref{wickbound}.
 
 \section{Locating the common pair}\label{mode}
 Take $L=p^{1/1000}/20$ in \eqref{primitive}. At the resulting index $j\asymp p^{1/1000}$, $j\le J$, Proposition~\ref{wickbound} gives
 \[
  e^{-C\log^2 p}\le E_j\le\tau^j q^j/\fall qj\le\tau^j e^{j^2/q},
 \]
-where $\fall qj=q(q-1)\cdots(q-j+1)$. Here $3L\le J$ eventually since $p\le q$, and $-\log(1-h/q)\le2h/q$ for $0\le h<j$. Thus $\log\tau\ge-C(\log^2 p)/j-j/q$. If $\mu<1$, the maximum defining $\tau-q^{-1/100}$ must eventually equal $\sqrt\mu$. We obtain $\mu\ge1-O(r^{-1/1100})$ since $p^{-1/1000}\log^2 p=O(r^{-1/1100})$. Lemma~\ref{conc} then gives, for $w=w_0$,
+where $\fall qj=q(q-1)\cdots(q-j+1)$. Here $3L\le J$ eventually by the choice of $L$, and $-\log(1-h/q)\le2h/q$ for $0\le h<j$. Thus $\log\tau\ge-C(\log^2 p)/j-j/q$. If $\mu<1$, the maximum defining $\tau-p^{-1/100}$ must eventually equal $\sqrt\mu$. We obtain $\mu\ge1-O(r^{-1/1100})$ since $p^{-1/1000}\log^2 p=O(r^{-1/1100})$. Lemma~\ref{conc} then gives, for $w=w_0$,
 \begin{equation}\label{pairmode}
  \|\iota_w x_i\|^2/R_i\ge1-O(r^{-1/1100})\qquad(i=1,2,3).
 \end{equation}
+The plane coefficients $b_j$ of this $w$ also satisfy $\max_j b_j^2\le4/s$. Indeed the leading eigenvalue of $G_2(y)$ is $S\mu\ge s/4$ eventually. For every unit plane area $f_j$ in its plane frame we have
+\[
+ 1\ge\|\iota_{f_j}y\|^2=\la f_j,G_2(y)f_j\ra
+ \ge S\mu\,|\la f_j,w\ra|^2 .
+\]
 
 We record the sharp two-form bound with its two supporting affine estimates. In the plane frame of unit $w$ put $\widehat H=\sum b_j^2 N_j$, $g=\la u,\widehat H u\ra$, $\lambda=\|\iota_w u\|^2$ for unit $u$ of degree $2m$. Then
 \begin{equation}\label{affine}
@@ -629,22 +716,22 @@ Indeed $D(\mathbf h)\prod_i\sqrt{\binom n{h_i}}=n!/\prod_i h_i!$ and the powers 
  \frac{e^{-l^\top(\Sigma')^{-1}l/2}}{2\pi\sqrt{\det\Sigma'}}
  (1+O(K^3/\sqrt r)).
 \]
-Indeed $\det\Sigma'=rst/n$, $l^\top(\Sigma')^{-1}l=\sum\ell_i^2/r_i$, and the log error is $O(1/r+\sum_i(|\ell_i|/r_i+|\ell_i|^3/r_i^2))$. In particular $\sum_i|\ell_i|^3/r_i^2=O(K^3/\sqrt r)$ since $R_i\le r_i$, even for the third shift. The binomial tail with $u=K\sqrt{R_i}$ follows by applying the generating function bound from Section~\ref{window} at $z=1\pm u/r_i$ to give $2\exp(-u^2/(3r_i))$ for $u/r_i$ small. Each rounding hat, the product of $(1-|x_i-l_i|)_+$ in the two coordinates, integrates to one, and the log density varies by $O(K/\sqrt r)$ on its support. Multiplying the total error by $\rho_*$ proves \eqref{transportest}.
+Indeed $\det\Sigma'=rst/n$, $l^\top(\Sigma')^{-1}l=\sum\ell_i^2/r_i$, and the log error is $O(1/r+\sum_i(|\ell_i|/r_i+|\ell_i|^3/r_i^2))$. In particular $\sum_i|\ell_i|^3/r_i^2=O(K^3/\sqrt r)$ since $R_i\le r_i$, even for the third shift. The binomial tail with $u=K\sqrt{R_i}$ follows by applying the generating function bound from Section~\ref{window} at $z=1\pm u/r_i$ to give $2\exp(-u^2/(3r_i))$ for $u/r_i$ small. Each rounding hat, the product of $(1-|x_i-l_i|)_+$ in the two coordinates, integrates to one, and the log density varies by $O(K/\sqrt r)$ on its support. On the inner region the sum of the displayed Gaussian densities at lattice points is at most two for large $r$, by comparison with the multinomial masses. Hence the relative errors sum to an absolute error $O(K^3/\sqrt r)$, uniformly in both larger degrees. Multiplying the total error by $\rho_*$ proves \eqref{transportest}.
 
 \subsection{Closing the neighboring comparison}
 Using \eqref{many} and telescoping the projection errors (with $\rho\lesssim r^{1/4}$), we have
 \[
  \rho(\mathbf r)\le1+C r^{-1/4000}\rho_* .
 \]
-Iterate along maximizing neighbors for 1100 steps, sorting after each step. While the minimum is between $r/2$ and $2r$, each coordinate changes relatively by at most $200\sqrt{2\log(2r)/r}$, also after sorting by monotonicity of order statistics. Since the number of steps is fixed, induction keeps all sorted coordinates within ten percent of the starting values for large $r$. Indeed $s'/r'^2\le1.1C_0/(0.9)^2<2C_0$ throughout. Using the comparison with that enlarged constant, every factor in the iteration is bounded by $a=C(2C_0) r^{-1/4000}$ after adjusting for the drift of the minimum. Hence
+Iterate along maximizing neighbors for 1100 steps, sorting after each step. While the minimum is between $r/2$ and $2r$, each coordinate changes relatively by at most $200\sqrt{2\log(2r)/r}$, also after sorting by monotonicity of order statistics. Since the number of steps is fixed, induction keeps all sorted coordinates within ten percent of the starting values for large $r$. Thus each step has coefficient at most $a=C' r^{-1/4000}$ after adjusting for the drift of the minimum. Hence
 \[
  \rho(\mathbf r)\le\sum_{j=0}^{1099} a^j + O(a^{1100}r^{1/4})
 \]
 by the original entropy bound at the terminal triple. The exponent of $r$ in the last error is $-1/40$, so
 \begin{equation}\label{near}
- 1\le\rho(\mathbf r)\le1+O_{C_0}(r^{-1/4000}).
+ 1\le\rho(\mathbf r)\le1+O(r^{-1/4000}).
 \end{equation}
-Applying this conclusion with $2C_0$ to the first neighbors gives $\rho_*\le2$ eventually. By \eqref{transportest} the expectation has modulus $\ge1-O(r^{-1/4000})$. Multiply the scalar integrand by a phase making its expectation positive. The nonnegative deficit of the real part from one then has mean $O(r^{-1/4000})$. The event $|u_i|\le4\sqrt{R_i}$ for all $i$ has probability at least $13/16$ by Chebyshev. At some such point the absolute volume $\left|\W(Y_1,Y_2,Y_3)\right|$ and each norm are at least $1-O(r^{-1/4000})$. Fix these $Y_i$ from now on.
+Applying this conclusion to the first neighbors gives $\rho_*\le2$ eventually. By \eqref{transportest} the expectation has modulus $\ge1-O(r^{-1/4000})$. Multiply the scalar integrand by a phase making its expectation positive. The nonnegative deficit of the real part from one then has mean $O(r^{-1/4000})$. The event $|u_i|\le4\sqrt{R_i}$ for all $i$ has probability at least $13/16$ by Chebyshev. At some such point the absolute volume $\left|\W(Y_1,Y_2,Y_3)\right|$ and each norm are at least $1-O(r^{-1/4000})$. Fix these $Y_i$ from now on.
 
 \section{Near equality in the weighted volume}\label{inverse}
 We prove the needed inverse estimate. Write $a=r/n,b=s/n,c=t/n,\lambda=r/s$. Let $X,Y,Z$ be unit even forms with $|\W(X,Y,Z)|\ge1-O(r^{-\eta})$ for fixed $\eta>0$, $\la Y,NY\ra=O(s)$, and $X$ supported in ordinary degrees $[r,3r]$, where $N$ is ordinary degree. Then for some unit two-form $v=\sum\sqrt{t_i} f_i$ in a unitary plane frame, scalar $T>0$ and phase $\zeta$,
@@ -986,7 +1073,7 @@ By \eqref{affine} and complementation, with $a$ as above,
  F_-\ge(p-1)(a-p/n),\quad F_+\ge(n-p-1)(p/n-a),
  \quad F_+-F_-=2(a-p/n).
 \]
-Thus $(n-p-1)F_-/(n-p+1)\le F_+\le (p+1)F_-/(p-1)$. Since $p,n-p\ge s/2$, the normalized losses $1-\|A_pu\|^2$ and $1-\|A_{p-1}^*u\|^2$ each bound the other up to $1+C/s$. A normalized step by a contraction $A$ has reverse loss at most the step loss because $\|A^*Au\|\ge\|Au\|^2$.
+Thus $(n-p-1)F_-/(n-p+1)\le F_+\le (p+1)F_-/(p-1)$. Since $\kappa_{p+1}/\kappa_p=(1+1/p)/(1+1/(n-p))$ and $p,n-p\ge s/2$, the normalized losses $1-\|A_pu\|^2$ and $1-\|A_{p-1}^*u\|^2$ each bound the other up to $1+C/s$. A normalized step by a contraction $A$ has reverse loss at most the step loss because $\|A^*Au\|\ge\|Au\|^2$.
 
 By \eqref{string}, $|\la z,A_{s,r}y\ra|\to1$. Normalize after each step from $y$ to half-degree $m$. The sum of step losses is at most $-\log\|A_{s,r}y\|^2=o(1)$. At some index $a_0$ the forward loss is $o(1/r)$, hence so is the backward loss. Extend from there in both directions using normalized steps and adjoints down to $s-q$ and up to $m+q$. Every step loss stays $o_K(1/r)$ since the factor is at most $(1+C/s)^{(K+1)r}$. This ensures nonzero denominators and all partial products of norms tend to one.
 
@@ -1085,12 +1172,18 @@ After division by $D$ the bound is
  C\sqrt{(K+1)\lambda}\ c_K h\|y_1\|\|z'_0\|
  \le (C'/\sqrt{K+1}+o_K(1))h\sqrt\Delta .
 \]
-All leading constants are independent of $K$. Taking the limit superior of the ratio to $h\sqrt\Delta$ first, then sending $K$ to infinity, proves the required little-oh estimate. Since $a\to1$ and $2h\sqrt\Delta\le h^2+\Delta$, this contradicts \eqref{need}.
+All leading constants are independent of $K$. Since $h,\Delta>0$, we may divide by $h\sqrt\Delta$. For each fixed $K$ along this same sequence, \eqref{need} and the preceding estimates give
+\[
+ \sqrt2=\lim\sqrt{2a}\le
+ \limsup\frac{|\la z,Ey\ra|}{D h\sqrt\Delta}
+ \le \frac{C}{\sqrt{K+1}},
+\]
+where the lower bound uses $h^2/2+a\Delta\ge\sqrt{2a}\,h\sqrt\Delta$. Sending $K$ to infinity is a contradiction.
 
-Both alternatives are impossible. Any failure of the asserted threshold for fixed $C_0$ would supply just such a sequence. This proves Theorem~\ref{yang}, including the common-frame equality statement. \hfill$\square$
+Both alternatives are impossible. If no absolute threshold existed, we could choose a sequence of triples with $r\to\infty$ and a maximizing triple outside the common pairing orbit at each index. A subsequence would have $r/s$ bounded below or $r/s\to0$, giving one of the two contradictions above. This proves Theorem~\ref{yang}, including the common-frame equality statement. \hfill$\square$
 
 \section*{Scope of verification and AI use}
-The proof concerns the even-cut range of Corollary~\ref{b26}. It is an asymptotic existence statement with an exact conclusion. It does not give the full conjecture. The arguments were developed with substantial use of OpenAI models, including Codex, in an iterative research workflow. AI assistance included literature searches, proposing arguments, checking signs and parameter ranges, and revising proofs. Model-based checks were used on intermediate results, including separate Codex sessions running the model \texttt{gpt-6-astra} through Pharos. Codex reconstructed the proof, drafted the text and checked it against the earlier arguments. Separate AI reviewers examined the manuscript for errors and rechecked the revised arguments. These checks can miss errors. This manuscript has no formal proof certificate or independent human referee report. No numerical experiment is used as a premise.
+The proof concerns the even-cut range of Corollary~\ref{b26}. It is an asymptotic existence statement with an exact conclusion. It does not give the full conjecture. The arguments were developed with substantial use of OpenAI models, including Codex, in an iterative research workflow. AI assistance included literature searches, proposing arguments, checking signs and parameter ranges, and revising proofs. Model-based checks were used on intermediate results, including separate Codex sessions running the model \texttt{gpt-6-astra} through Pharos. Codex reconstructed the proof, drafted the text and checked it against the earlier arguments. Separate AI reviewers examined the earlier manuscript and the changes to the scale of the Wick estimates. These checks can miss errors. This manuscript has no formal proof certificate or independent human referee report. No numerical experiment is used as a premise.
 
 \begin{thebibliography}{9}
 \bibitem{yang} C.~N. Yang, \emph{Concept of off-diagonal long-range order and the quantum phases of liquid He and of superconductors}, Rev. Mod. Phys. \textbf{34} (1962), 694--704. \href{https://doi.org/10.1103/RevModPhys.34.694}{doi:10.1103/RevModPhys.34.694}.

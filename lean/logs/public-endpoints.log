@@ -1,128 +1,71 @@
-def YangEvenCuts.TripleYangClaim : Prop :=
-∀ (C₀ : ℝ),
-  0 < C₀ →
-    ∃ r₀,
-      1 ≤ r₀ ∧
-        ∀ (r s t : ℕ),
-          r₀ ≤ r →
-            r ≤ s →
-              s ≤ t →
-                ↑s ≤ C₀ * ↑r ^ 2 →
-                  (∀ (x : YangEvenCuts.Form (2 * (r + s + t)) (2 * r)) (y : YangEvenCuts.Form (2 * (r + s + t)) (2 * s))
-                      (z : YangEvenCuts.Form (2 * (r + s + t)) (2 * t)),
-                      YangEvenCuts.IsUnit x →
-                        YangEvenCuts.IsUnit y →
-                          YangEvenCuts.IsUnit z →
-                            ‖YangEvenCuts.volume3 x y z‖ ^ 2 ≤ YangEvenCuts.yang r s t ∧
-                              (‖YangEvenCuts.volume3 x y z‖ ^ 2 = YangEvenCuts.yang r s t ↔
-                                YangEvenCuts.CommonFrame x y z)) ∧
-                    ∃ x y z,
-                      YangEvenCuts.IsUnit x ∧
-                        YangEvenCuts.IsUnit y ∧
-                          YangEvenCuts.IsUnit z ∧ ‖YangEvenCuts.volume3 x y z‖ ^ 2 = YangEvenCuts.yang r s t
-def YangEvenCuts.CommonFrame : {r s t : ℕ} →
-  YangEvenCuts.Form (2 * (r + s + t)) (2 * r) →
-    YangEvenCuts.Form (2 * (r + s + t)) (2 * s) → YangEvenCuts.Form (2 * (r + s + t)) (2 * t) → Prop :=
-fun {r s t} x y z =>
-  ∃ e ζ₁ ζ₂ ζ₃,
-    ‖ζ₁‖ = 1 ∧
-      ‖ζ₂‖ = 1 ∧
-        ‖ζ₃‖ = 1 ∧
-          YangEvenCuts.normSq (YangEvenCuts.twoPower (YangEvenCuts.flatTwoForm e) r) > 0 ∧
-            YangEvenCuts.normSq (YangEvenCuts.twoPower (YangEvenCuts.flatTwoForm e) s) > 0 ∧
-              YangEvenCuts.normSq (YangEvenCuts.twoPower (YangEvenCuts.flatTwoForm e) t) > 0 ∧
-                (∀ (I : YangEvenCuts.DetIndex (2 * (r + s + t)) (2 * r)),
-                    x I = ζ₁ * YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) r I) ∧
-                  (∀ (I : YangEvenCuts.DetIndex (2 * (r + s + t)) (2 * s)),
-                      y I = ζ₂ * YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) s I) ∧
-                    ∀ (I : YangEvenCuts.DetIndex (2 * (r + s + t)) (2 * t)),
-                      z I = ζ₃ * YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) t I
-def YangEvenCuts.WedgeCommonFrame : {r s t : ℕ} →
-  YangEvenCuts.Form (2 * (r + s + t)) (2 * r) → YangEvenCuts.Form (2 * (r + s + t)) (2 * s) → Prop :=
-fun {r s t} x y =>
-  ∃ e a b,
-    ‖a‖ = 1 ∧
-      ‖b‖ = 1 ∧
-        (∀ (I : YangEvenCuts.DetIndex (2 * (r + s + t)) (2 * r)),
-            x I = a * YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) r I) ∧
-          ∀ (J : YangEvenCuts.DetIndex (2 * (r + s + t)) (2 * s)),
-            y J = b * YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) s J
-def YangEvenCuts.SharpYangRange : ℝ → ℕ → ℕ → ℕ → ℕ → Prop :=
-fun C N a b c =>
-  ∃ r s t,
-    N ≤ r ∧
-      r ≤ s ∧
-        s ≤ t ∧
-          ↑s ≤ C * ↑r ^ 2 ∧
-            (a = r ∧ b = s ∧ c = t ∨
-              a = r ∧ b = t ∧ c = s ∨
-                a = s ∧ b = r ∧ c = t ∨ a = s ∧ b = t ∧ c = r ∨ a = t ∧ b = r ∧ c = s ∨ a = t ∧ b = s ∧ c = r)
-def YangEvenCuts.B26Value : ℕ → ℕ → ℕ → ℝ :=
-fun a b c => ↑((a + b).choose a) * ↑((a + c).choose a) / ↑((a + b + c).choose a)
-def YangEvenCuts.physicalCut : {d k l : ℕ} →
-  Matrix (YangEvenCuts.DetIndex d (k + l)) (YangEvenCuts.DetIndex d (k + l)) ℂ →
-    Matrix (YangEvenCuts.TensorIndex d k) (YangEvenCuts.TensorIndex d k) ℂ :=
-fun {d k l} ρ => ↑((k + l).choose k) • YangEvenCuts.particleTrace (YangEvenCuts.tensorDensity ρ)
-def YangEvenCuts.rigidityPairedState : (a b c : ℕ) →
-  YangEvenCuts.Frame (2 * (a + b + c)) → YangEvenCuts.Form (2 * (a + b + c)) (2 * a + 2 * b) :=
-fun a b c e => YangEvenCuts.regrade ⋯ (YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) (a + b))
-YangEvenCuts.sharp_yang_triple : YangEvenCuts.TripleYangClaim
-YangEvenCuts.sharp_yang_all_permutations (C : ℝ) (hC : 0 < C) :
-  ∃ N, 1 ≤ N ∧ ∀ (a b c : ℕ), YangEvenCuts.SharpYangRange C N a b c → YangEvenCuts.PhysicalTripleSharp (a + b + c) a b c
-YangEvenCuts.sharp_yang_wedge_ordered (C : ℝ) (hC : 0 < C) :
+YangEvenCuts.TripleYangV3Claim : Prop
+YangEvenCuts.v3Sharp_yang_triple : TripleYangV3Claim
+YangEvenCuts.sharp_yang_v3_all_permutations :
+  ∃ N, 1 ≤ N ∧ ∀ (a b c : ℕ), SharpYangV3Range N a b c → PhysicalTripleSharp (a + b + c) a b c
+YangEvenCuts.sharp_yang_v3_wedge_ordered :
   ∃ N,
     1 ≤ N ∧
       ∀ (r s t : ℕ),
         N ≤ r →
           r ≤ s →
             s ≤ t →
-              ↑s ≤ C * ↑r ^ 2 →
-                (∀ (x : YangEvenCuts.Form (2 * (r + s + t)) (2 * r)) (y : YangEvenCuts.Form (2 * (r + s + t)) (2 * s)),
-                    YangEvenCuts.IsUnit x →
-                      YangEvenCuts.IsUnit y →
-                        YangEvenCuts.normSq (YangEvenCuts.wedge x y) ≤ YangEvenCuts.yang r s t ∧
-                          (YangEvenCuts.normSq (YangEvenCuts.wedge x y) = YangEvenCuts.yang r s t ↔
-                            YangEvenCuts.WedgeCommonFrame x y)) ∧
-                  ∃ x y,
-                    YangEvenCuts.IsUnit x ∧
-                      YangEvenCuts.IsUnit y ∧ YangEvenCuts.normSq (YangEvenCuts.wedge x y) = YangEvenCuts.yang r s t
-YangEvenCuts.sharp_yang_wedge_all_permutations (C : ℝ) (hC : 0 < C) :
+              (∀ (x : Form (2 * (r + s + t)) (2 * r)) (y : Form (2 * (r + s + t)) (2 * s)),
+                  YangEvenCuts.IsUnit x →
+                    YangEvenCuts.IsUnit y →
+                      normSq (wedge x y) ≤ yang r s t ∧ (normSq (wedge x y) = yang r s t ↔ WedgeCommonFrame x y)) ∧
+                ∃ x y, YangEvenCuts.IsUnit x ∧ YangEvenCuts.IsUnit y ∧ normSq (wedge x y) = yang r s t
+YangEvenCuts.sharp_yang_v3_wedge_all_permutations :
   ∃ N,
     1 ≤ N ∧
       ∀ (a b c : ℕ),
-        YangEvenCuts.SharpYangRange C N a b c →
-          (∀ (x : YangEvenCuts.Form (2 * (a + b + c)) (2 * a)) (y : YangEvenCuts.Form (2 * (a + b + c)) (2 * b)),
+        SharpYangV3Range N a b c →
+          (∀ (x : Form (2 * (a + b + c)) (2 * a)) (y : Form (2 * (a + b + c)) (2 * b)),
               YangEvenCuts.IsUnit x →
                 YangEvenCuts.IsUnit y →
-                  YangEvenCuts.normSq (YangEvenCuts.wedge x y) ≤ YangEvenCuts.yang a b c ∧
-                    (YangEvenCuts.normSq (YangEvenCuts.wedge x y) = YangEvenCuts.yang a b c ↔
-                      YangEvenCuts.WedgeCommonFrame x y)) ∧
-            ∃ x y,
-              YangEvenCuts.IsUnit x ∧
-                YangEvenCuts.IsUnit y ∧ YangEvenCuts.normSq (YangEvenCuts.wedge x y) = YangEvenCuts.yang a b c
-YangEvenCuts.sharp_yang_B26 (C : ℝ) (hC : 0 < C) :
+                  normSq (wedge x y) ≤ yang a b c ∧ (normSq (wedge x y) = yang a b c ↔ WedgeCommonFrame x y)) ∧
+            ∃ x y, YangEvenCuts.IsUnit x ∧ YangEvenCuts.IsUnit y ∧ normSq (wedge x y) = yang a b c
+YangEvenCuts.sharp_yang_v3_B26 :
   ∃ N₀,
     1 ≤ N₀ ∧
       ∀ (a b c : ℕ),
-        YangEvenCuts.SharpYangRange C N₀ a b c →
+        SharpYangV3Range N₀ a b c →
           2 ≤ a →
             0 < b →
               0 < c →
                 (∀
                     (ρ :
-                      Matrix (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b))
-                        (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) ℂ)
+                      Matrix (DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) (DetIndex (2 * (a + b + c)) (2 * a + 2 * b))
+                        ℂ)
                     (hp : ρ.PosSemidef) (ht : ρ.trace = 1),
-                    have γ := YangEvenCuts.physicalCut ρ;
+                    have γ := physicalCut ρ;
                     γ.PosSemidef ∧
                       γ.trace.re = ↑((2 * a + 2 * b).choose (2 * a)) ∧
-                        ∀ (j : YangEvenCuts.TensorIndex (2 * (a + b + c)) (2 * a)),
-                          ⋯.eigenvalues j ≤ YangEvenCuts.B26Value a b c) ∧
-                  ∀ (e : YangEvenCuts.Frame (2 * (a + b + c))),
-                    let ψ := YangEvenCuts.rigidityPairedState a b c e;
+                        ∀ (j : TensorIndex (2 * (a + b + c)) (2 * a)), ⋯.eigenvalues j ≤ B26Value a b c) ∧
+                  ∀ (e : Frame (2 * (a + b + c))),
+                    let ψ := rigidityPairedState a b c e;
                     let ρ := Matrix.vecMulVec ψ (star ψ);
-                    ∃ j, ⋯.eigenvalues j = YangEvenCuts.B26Value a b c
-YangEvenCuts.sharp_yang_B26_proportional (η : ℝ) (hη : 0 < η) :
+                    ∃ j, ⋯.eigenvalues j = B26Value a b c
+YangEvenCuts.physicalCut_trace_exact {d k l : ℕ} (ρ : Matrix (DetIndex d (k + l)) (DetIndex d (k + l)) ℂ)
+  (hp : ρ.PosSemidef) (ht : ρ.trace = 1) : (physicalCut ρ).trace = ↑((k + l).choose k)
+YangEvenCuts.sharp_yang_physical_support (a b c : ℕ)
+  (ρ : Matrix (DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) (DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) ℂ)
+  (U : TensorIndex (2 * (a + b + c)) (2 * a)) : ∃ ψ, antiEmbed ψ = fun T => physicalCut ρ T U
+YangEvenCuts.flat_hodge_complement (r t : ℕ) (e : Frame (2 * (r + t))) :
+  ∃ ζ, ‖ζ‖ = 1 ∧ hodge ⋯ (Q (flatTwoForm e) r) = ζ • Q (flatTwoForm e) t
+'YangEvenCuts.v3Sharp_yang_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.sharp_yang_v3_all_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.sharp_yang_v3_wedge_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.sharp_yang_v3_wedge_all_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.sharp_yang_v3_B26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.physicalCut_trace_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.sharp_yang_physical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.flat_hodge_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3Primitive_bound_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3PairMode_middle_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3Transport_near_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3Rigidity_all_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+YangEvenCuts.sharp_yang_v3_range_iff (N a b c : ℕ) : SharpYangV3Range N a b c ↔ N ≤ a ∧ N ≤ b ∧ N ≤ c
+YangEvenCuts.sharp_yang_v3_B26_proportional (η : ℝ) (hη : 0 < η) :
   ∃ D,
     ∀ (a b c : ℕ),
       D ≤ a + b + c →
@@ -134,48 +77,47 @@ YangEvenCuts.sharp_yang_B26_proportional (η : ℝ) (hη : 0 < η) :
                   0 < c →
                     ∀
                       (ρ :
-                        Matrix (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b))
-                          (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) ℂ)
-                      (hp : ρ.PosSemidef) (ht : ρ.trace = 1) (j : YangEvenCuts.TensorIndex (2 * (a + b + c)) (2 * a)),
-                      ⋯.eigenvalues j ≤ YangEvenCuts.B26Value a b c
-YangEvenCuts.sharp_yang_physical_support (a b c : ℕ)
-  (ρ :
-    Matrix (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b))
-      (YangEvenCuts.DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) ℂ)
-  (U : YangEvenCuts.TensorIndex (2 * (a + b + c)) (2 * a)) :
-  ∃ ψ, YangEvenCuts.antiEmbed ψ = fun T => YangEvenCuts.physicalCut ρ T U
-YangEvenCuts.physicalCut_trace_exact {d k l : ℕ}
-  (ρ : Matrix (YangEvenCuts.DetIndex d (k + l)) (YangEvenCuts.DetIndex d (k + l)) ℂ) (hp : ρ.PosSemidef)
-  (ht : ρ.trace = 1) : (YangEvenCuts.physicalCut ρ).trace = ↑((k + l).choose k)
-YangEvenCuts.physicalCut_bridge {d k l : ℕ}
-  (ρ : Matrix (YangEvenCuts.DetIndex d (k + l)) (YangEvenCuts.DetIndex d (k + l)) ℂ) (hp : ρ.PosSemidef)
-  (ht : ρ.trace = 1) : YangEvenCuts.physicalCut ρ = YangEvenCuts.tensorDensity (YangEvenCuts.mixedCutRDM ρ)
-YangEvenCuts.physicalCut_nonzero_eigenvalue_iff {d k l : ℕ}
-  (ρ : Matrix (YangEvenCuts.DetIndex d (k + l)) (YangEvenCuts.DetIndex d (k + l)) ℂ) (hp : ρ.PosSemidef)
-  (ht : ρ.trace = 1) (z : ℂ) (hz : z ≠ 0) :
-  (∃ x, x ≠ 0 ∧ (YangEvenCuts.physicalCut ρ).mulVec x = z • x) ↔
-    ∃ x, x ≠ 0 ∧ (YangEvenCuts.mixedCutRDM ρ).mulVec x = z • x
-YangEvenCuts.physicalCut_rankOne_bridge {d k l : ℕ} (ψ : YangEvenCuts.Form d (k + l)) :
-  YangEvenCuts.physicalCut (Matrix.vecMulVec ψ (star ψ)) = YangEvenCuts.tensorDensity (YangEvenCuts.pureCutMatrix ψ)
-YangEvenCuts.B26Value_literal (m h k : ℕ) (hk : k ≤ h) (hh : h ≤ m) :
-  YangEvenCuts.B26Value k (h - k) (m - h) = ↑(h.choose k) * ↑((m - h + k).choose k) / ↑(m.choose k)
-YangEvenCuts.yang_eq_B26Value (a b c : ℕ) : YangEvenCuts.yang a b c = YangEvenCuts.B26Value a b c
-YangEvenCuts.flat_hodge_complement (r t : ℕ) (e : YangEvenCuts.Frame (2 * (r + t))) :
-  ∃ ζ,
-    ‖ζ‖ = 1 ∧
-      YangEvenCuts.hodge ⋯ (YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) r) =
-        ζ • YangEvenCuts.Q (YangEvenCuts.flatTwoForm e) t
-'YangEvenCuts.sharp_yang_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_all_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_wedge_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_wedge_all_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_B26' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_B26_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.sharp_yang_physical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.physicalCut_trace_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.physicalCut_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.physicalCut_nonzero_eigenvalue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.physicalCut_rankOne_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.B26Value_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.yang_eq_B26Value' depends on axioms: [propext, Classical.choice, Quot.sound]
-'YangEvenCuts.flat_hodge_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+                        Matrix (DetIndex (2 * (a + b + c)) (2 * a + 2 * b)) (DetIndex (2 * (a + b + c)) (2 * a + 2 * b))
+                          ℂ)
+                      (hp : ρ.PosSemidef) (ht : ρ.trace = 1) (j : TensorIndex (2 * (a + b + c)) (2 * a)),
+                      ⋯.eigenvalues j ≤ B26Value a b c
+YangEvenCuts.v3PairMode_leading_planes_eventual :
+  ∃ N,
+    1 ≤ N ∧
+      ∀ (r s t : ℕ),
+        N ≤ r →
+          r ≤ s →
+            s ≤ t →
+              ∀ (x : HilbertForm (2 * (r + s + t)) (2 * r)) (y : HilbertForm (2 * (r + s + t)) (2 * s))
+                (z : HilbertForm (2 * (r + s + t)) (2 * t)),
+                ‖x‖ = 1 →
+                  ‖y‖ = 1 →
+                    ‖z‖ = 1 →
+                      volume3 x.ofLp y.ofLp z.ofLp = ↑(maxVolume (2 * (r + s + t)) (2 * r) (2 * s) (2 * t)) →
+                        ∃ i₀,
+                          ↑i₀ = 0 ∧
+                            have w := leadingPairForm (particleR (r + s + t) s) (gradeEmbed y.ofLp) i₀;
+                            have μ := ‖(normalizedLower (particleR (r + s + t) s) w) (gradeEmbed y.ofLp)‖ ^ 2;
+                            1 - 2 * pairModeErrC * ↑r ^ (-(1 / 1100)) ≤ μ ∧
+                              ∃ e b,
+                                (∀ (j : Fin (r + s + t)), 0 ≤ b j) ∧
+                                  ∑ j, b j ^ 2 = 1 ∧
+                                    (∀ (K : DetIndex (2 * (r + s + t)) 2),
+                                        w K = ∑ j, ↑(b j) * wedge (e.vec (evenCoord j)) (e.vec (oddCoord j)) K) ∧
+                                      ∀ (j : Fin (r + s + t)), b j ^ 2 ≤ 4 / ↑s
+YangEvenCuts.v3_primitive_window_scale (p q L i k : ℝ) (hp : 216 ≤ p) (hpq : p ≤ q) (_hL : 0 ≤ L)
+  (hLp : L ≤ p ^ (1 / 3)) (hi : 0 ≤ i) (hiL : i ≤ 3 * L) (hk : k ≤ 2 * i) :
+  k ≤ 6 * L ∧ 6 * L ≤ q / 2 ∧ 8 * i ^ 2 / q ≤ 72 * p ^ (-(1 / 3))
+YangEvenCuts.v3_inverse_loss_scale (B q : ℝ) {J k : ℕ} (hq : 0 < q) (hB : q / 4 ≤ B) (hJ : 1 ≤ J) (hk : 2 ≤ k)
+  (hkJ : k ≤ 2 * J) (he : Even k) :
+  8 * ↑J * wickT B J (k - 1) * wickT B J 1 + (8 * ↑J) ^ 2 * wickT B J (k - 2) ≤ wickT B J k * (272 * ↑J ^ 3 * √(↑J / q))
+YangEvenCuts.v3_pairKappa_ratio (n p : ℕ) (hp : 0 < p) (hpn : p < n) :
+  pairKappa n (p + 1) / pairKappa n p = (1 + 1 / ↑p) / (1 + 1 / (↑n - ↑p))
+YangEvenCuts.v3_lattice_density_sum.{u_1} {ι : Type u_1} (G : Finset ι) (p g : ι → ℝ) (δ : ℝ) (hδ : δ ≤ 1 / 2)
+  (hg : ∀ i ∈ G, 0 ≤ g i) (hp : ∑ i ∈ G, p i ≤ 1) (hcompare : ∀ i ∈ G, |p i - g i| ≤ δ * g i) : ∑ i ∈ G, g i ≤ 2
+'YangEvenCuts.sharp_yang_v3_B26_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3PairMode_leading_planes_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3_primitive_window_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3_inverse_loss_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3_pairKappa_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangEvenCuts.v3_lattice_density_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
